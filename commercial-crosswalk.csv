@@ -1,0 +1,1193 @@
+acs_code,area,task,task_title,type,element,status,planned_modules,reuse_private_lessons
+CA.I.A.K1,I,A,Pilot Qualifications,Knowledge,"Certification requirements, recent flight experience, and recordkeeping.",required,CG01;CG10,G01;G09;G27
+CA.I.A.K2,I,A,Pilot Qualifications,Knowledge,Privileges and limitations.,required,CG01;CG10,G01;G09;G27
+CA.I.A.K3,I,A,Pilot Qualifications,Knowledge,"Medical certificates: class, expiration, privileges, temporary disqualifications.",required,CG01;CG10,G01;G09;G27
+CA.I.A.K4,I,A,Pilot Qualifications,Knowledge,Documents required to exercise commercial pilot privileges.,required,CG01;CG10,G01;G09;G27
+CA.I.A.K5,I,A,Pilot Qualifications,Knowledge,Part 68 BasicMed privileges and limitations.,required,CG01;CG10,G01;G09;G27
+CA.I.A.R1,I,A,Pilot Qualifications,Risk Management,Proficiency versus currency.,required,CG01;CG10,G01;G09;G27
+CA.I.A.R2,I,A,Pilot Qualifications,Risk Management,Flying unfamiliar aircraft or operating with unfamiliar flight display systems and avionics.,required,CG01;CG10,G01;G09;G27
+CA.I.A.S1,I,A,Pilot Qualifications,Skill,Apply requirements to act as pilot-in-command (PIC) under Visual Flight Rules (VFR) in a scenario given by the evaluator.,required,CG01;CG10,G01;G09;G27
+CA.I.B.K1,I,B,Airworthiness Requirements,Knowledge,"General airworthiness requirements and compliance for airplanes, including:",required,CG02,G02;G04;G14;G15
+CA.I.B.K1a,I,B,Airworthiness Requirements,Knowledge,a. Location and expiration dates of required aircraft certificates,required,CG02,G02;G04;G14;G15
+CA.I.B.K1b,I,B,Airworthiness Requirements,Knowledge,b. Required inspections and airplane logbook documentation,required,CG02,G02;G04;G14;G15
+CA.I.B.K1c,I,B,Airworthiness Requirements,Knowledge,c. Airworthiness Directives and Special Airworthiness Information Bulletins,required,CG02,G02;G04;G14;G15
+CA.I.B.K1d,I,B,Airworthiness Requirements,Knowledge,d. Purpose and procedure for obtaining a special flight permit,required,CG02,G02;G04;G14;G15
+CA.I.B.K2,I,B,Airworthiness Requirements,Knowledge,Pilot-performed preventive maintenance.,required,CG02,G02;G04;G14;G15
+CA.I.B.K3,I,B,Airworthiness Requirements,Knowledge,"Equipment requirements for day and night VFR flight, including:",required,CG02,G02;G04;G14;G15
+CA.I.B.K3a,I,B,Airworthiness Requirements,Knowledge,a. Flying with inoperative equipment,required,CG02,G02;G04;G14;G15
+CA.I.B.K3b,I,B,Airworthiness Requirements,Knowledge,b. Using an approved Minimum Equipment List (MEL),required,CG02,G02;G04;G14;G15
+CA.I.B.K3c,I,B,Airworthiness Requirements,Knowledge,c. Kinds of Operation Equipment List (KOEL),required,CG02,G02;G04;G14;G15
+CA.I.B.K3d,I,B,Airworthiness Requirements,Knowledge,d. Required discrepancy records or placards,required,CG02,G02;G04;G14;G15
+CA.I.B.K4,I,B,Airworthiness Requirements,Knowledge,"Special airworthiness certificate aircraft operating limitations, if applicable.",required,CG02,G02;G04;G14;G15
+CA.I.B.R1,I,B,Airworthiness Requirements,Risk Management,Inoperative equipment discovered prior to flight.,required,CG02,G02;G04;G14;G15
+CA.I.B.S1,I,B,Airworthiness Requirements,Skill,Locate and describe airplane airworthiness and registration information.,required,CG02,G02;G04;G14;G15
+CA.I.B.S2,I,B,Airworthiness Requirements,Skill,Determine the airplane is airworthy in the scenario given by the evaluator.,required,CG02,G02;G04;G14;G15
+CA.I.B.S3,I,B,Airworthiness Requirements,Skill,Apply appropriate procedures for operating with inoperative equipment in the scenario given by the evaluator.,required,CG02,G02;G04;G14;G15
+CA.I.C.K1,I,C,Weather Information,Knowledge,"Sources of weather data (e.g., National Weather Service, Flight Service) for flight planning purposes.",required,CG03,G06;G07;G08;G10
+CA.I.C.K2,I,C,Weather Information,Knowledge,"Acceptable weather products and resources required for preflight planning, current and forecast weather for departure, en route, and arrival phases of flight such as:",required,CG03,G06;G07;G08;G10
+CA.I.C.K2a,I,C,Weather Information,Knowledge,a. Airport Observations (METAR and SPECI) and Pilot Observations (PIREP),required,CG03,G06;G07;G08;G10
+CA.I.C.K2b,I,C,Weather Information,Knowledge,"b. Surface Analysis Chart, Ceiling and Visibility Chart (CVA)",required,CG03,G06;G07;G08;G10
+CA.I.C.K2c,I,C,Weather Information,Knowledge,c. Terminal Aerodrome Forecasts (TAF),required,CG03,G06;G07;G08;G10
+CA.I.C.K2d,I,C,Weather Information,Knowledge,d. Graphical Forecasts for Aviation (GFA),required,CG03,G06;G07;G08;G10
+CA.I.C.K2e,I,C,Weather Information,Knowledge,e. Wind and Temperature Aloft Forecast (FB),required,CG03,G06;G07;G08;G10
+CA.I.C.K2f,I,C,Weather Information,Knowledge,f. Convective Outlook (AC),required,CG03,G06;G07;G08;G10
+CA.I.C.K2g,I,C,Weather Information,Knowledge,"g. Inflight Aviation Weather Advisories including Airmen's Meteorological Information (AIRMET), Significant Meteorological Information (SIGMET), and Convective SIGMET",required,CG03,G06;G07;G08;G10
+CA.I.C.K3,I,C,Weather Information,Knowledge,"Meteorology applicable to the departure, en route, alternate, and destination under visual flight rules (VFR) in Visual Meteorological Conditions (VMC), including expected climate and hazardous conditions such as:",required,CG03,G06;G07;G08;G10
+CA.I.C.K3a,I,C,Weather Information,Knowledge,a. Atmospheric composition and stability,required,CG03,G06;G07;G08;G10
+CA.I.C.K3b,I,C,Weather Information,Knowledge,"b. Wind (e.g., windshear, mountain wave, factors affecting wind, etc.)",required,CG03,G06;G07;G08;G10
+CA.I.C.K3c,I,C,Weather Information,Knowledge,c. Temperature and heat exchange,required,CG03,G06;G07;G08;G10
+CA.I.C.K3d,I,C,Weather Information,Knowledge,d. Moisture/precipitation,required,CG03,G06;G07;G08;G10
+CA.I.C.K3e,I,C,Weather Information,Knowledge,"e. Weather system formation, including air masses and fronts",required,CG03,G06;G07;G08;G10
+CA.I.C.K3f,I,C,Weather Information,Knowledge,f. Clouds,required,CG03,G06;G07;G08;G10
+CA.I.C.K3g,I,C,Weather Information,Knowledge,g. Turbulence,required,CG03,G06;G07;G08;G10
+CA.I.C.K3h,I,C,Weather Information,Knowledge,h. Thunderstorms and microbursts,required,CG03,G06;G07;G08;G10
+CA.I.C.K3i,I,C,Weather Information,Knowledge,i. Icing and freezing level information,required,CG03,G06;G07;G08;G10
+CA.I.C.K3j,I,C,Weather Information,Knowledge,j. Fog/mist,required,CG03,G06;G07;G08;G10
+CA.I.C.K3k,I,C,Weather Information,Knowledge,k. Frost,required,CG03,G06;G07;G08;G10
+CA.I.C.K3l,I,C,Weather Information,Knowledge,"l. Obstructions to visibility (e.g., smoke, haze, volcanic ash, etc.)",required,CG03,G06;G07;G08;G10
+CA.I.C.K4,I,C,Weather Information,Knowledge,Flight deck instrument displays of digital weather and aeronautical information.,required,CG03,G06;G07;G08;G10
+CA.I.C.R1,I,C,Weather Information,Risk Management,"Making the go/no-go and continue/divert decisions, including:",required,CG03,G06;G07;G08;G10
+CA.I.C.R1a,I,C,Weather Information,Risk Management,a. Circumstances that would make diversion prudent,required,CG03,G06;G07;G08;G10
+CA.I.C.R1b,I,C,Weather Information,Risk Management,b. Personal weather minimums,required,CG03,G06;G07;G08;G10
+CA.I.C.R1c,I,C,Weather Information,Risk Management,"c. Hazardous weather conditions, including known or forecast icing or turbulence aloft",required,CG03,G06;G07;G08;G10
+CA.I.C.R2,I,C,Weather Information,Risk Management,Use and limitations of:,required,CG03,G06;G07;G08;G10
+CA.I.C.R2a,I,C,Weather Information,Risk Management,a. Installed onboard weather equipment,required,CG03,G06;G07;G08;G10
+CA.I.C.R2b,I,C,Weather Information,Risk Management,b. Aviation weather reports and forecasts,required,CG03,G06;G07;G08;G10
+CA.I.C.R2c,I,C,Weather Information,Risk Management,c. Inflight weather resources,required,CG03,G06;G07;G08;G10
+CA.I.C.S1,I,C,Weather Information,Skill,Use available aviation weather resources to obtain an adequate weather briefing.,required,CG03,G06;G07;G08;G10
+CA.I.C.S2,I,C,Weather Information,Skill,"Analyze the implications of at least three of the conditions listed in K3a through K3l, using actual weather or weather conditions provided by the evaluator.",required,CG03,G06;G07;G08;G10
+CA.I.C.S3,I,C,Weather Information,Skill,Correlate weather information to make a go/no-go decision.,required,CG03,G06;G07;G08;G10
+CA.I.D.K1,I,D,Cross-Country Flight Planning,Knowledge,"Route planning, including consideration of different classes and special use airspace (SUA) and selection of appropriate and available navigation/communication systems and facilities.",required,CG03,G06;G07;G08;G10
+CA.I.D.K1a,I,D,Cross-Country Flight Planning,Knowledge,"a. Use of an electronic flight bag (EFB), if used",required,CG03,G06;G07;G08;G10
+CA.I.D.K2,I,D,Cross-Country Flight Planning,Knowledge,"Altitude selection accounting for terrain and obstacles, glide distance of airplane, VFR cruising altitudes, and effect of wind.",required,CG03,G06;G07;G08;G10
+CA.I.D.K3,I,D,Cross-Country Flight Planning,Knowledge,Calculating:,required,CG03,G06;G07;G08;G10
+CA.I.D.K3a,I,D,Cross-Country Flight Planning,Knowledge,"a. Time, climb and descent rates, course, distance, heading, true airspeed, and groundspeed",required,CG03,G06;G07;G08;G10
+CA.I.D.K3b,I,D,Cross-Country Flight Planning,Knowledge,"b. Estimated time of arrival, including conversion to universal coordinated time (UTC)",required,CG03,G06;G07;G08;G10
+CA.I.D.K3c,I,D,Cross-Country Flight Planning,Knowledge,"c. Fuel requirements, including reserve",required,CG03,G06;G07;G08;G10
+CA.I.D.K4,I,D,Cross-Country Flight Planning,Knowledge,Elements of a VFR flight plan.,required,CG03,G06;G07;G08;G10
+CA.I.D.K5,I,D,Cross-Country Flight Planning,Knowledge,"Procedures for filing, activating, and closing a VFR flight plan.",required,CG03,G06;G07;G08;G10
+CA.I.D.K6,I,D,Cross-Country Flight Planning,Knowledge,Inflight intercept procedures.,required,CG03,G06;G07;G08;G10
+CA.I.D.R1,I,D,Cross-Country Flight Planning,Risk Management,Pilot.,required,CG03,G06;G07;G08;G10
+CA.I.D.R2,I,D,Cross-Country Flight Planning,Risk Management,Aircraft.,required,CG03,G06;G07;G08;G10
+CA.I.D.R3,I,D,Cross-Country Flight Planning,Risk Management,"Environment (e.g., weather, airports, airspace, terrain, obstacles).",required,CG03,G06;G07;G08;G10
+CA.I.D.R4,I,D,Cross-Country Flight Planning,Risk Management,External pressures.,required,CG03,G06;G07;G08;G10
+CA.I.D.R5,I,D,Cross-Country Flight Planning,Risk Management,Limitations of air traffic control (ATC) services.,required,CG03,G06;G07;G08;G10
+CA.I.D.R6,I,D,Cross-Country Flight Planning,Risk Management,Fuel planning.,required,CG03,G06;G07;G08;G10
+CA.I.D.R7,I,D,Cross-Country Flight Planning,Risk Management,"Use of an electronic flight bag (EFB), if used.",required,CG03,G06;G07;G08;G10
+CA.I.D.S1,I,D,Cross-Country Flight Planning,Skill,"Prepare, present, and explain a cross-country flight plan assigned by the evaluator, including a risk analysis based on real-time weather, to the first fuel stop.",required,CG03,G06;G07;G08;G10
+CA.I.D.S2,I,D,Cross-Country Flight Planning,Skill,"Apply pertinent information from appropriate and current aeronautical charts, Chart Supplements; Notices to Air Missions (NOTAMs) relative to airport, runway and taxiway closures; and other flight publications.",required,CG03,G06;G07;G08;G10
+CA.I.D.S3,I,D,Cross-Country Flight Planning,Skill,Create a navigation log and prepare a VFR flight plan.,required,CG03,G06;G07;G08;G10
+CA.I.D.S4,I,D,Cross-Country Flight Planning,Skill,Recalculate fuel reserves based on a scenario provided by the evaluator.,required,CG03,G06;G07;G08;G10
+CA.I.D.S5,I,D,Cross-Country Flight Planning,Skill,"Use an electronic flight bag (EFB), if applicable.",required,CG03,G06;G07;G08;G10
+CA.I.E.K1,I,E,National Airspace System,Knowledge,Airspace classes and associated requirements and limitations.,required,CG01,G01;G09
+CA.I.E.K2,I,E,National Airspace System,Knowledge,Chart symbols.,required,CG01,G01;G09
+CA.I.E.K3,I,E,National Airspace System,Knowledge,"Special use airspace (SUA), special flight rules areas (SFRA), temporary flight restrictions (TFR), and other airspace areas.",required,CG01,G01;G09
+CA.I.E.K4,I,E,National Airspace System,Knowledge,Special visual flight rules (VFR) requirements.,required,CG01,G01;G09
+CA.I.E.R1,I,E,National Airspace System,Risk Management,Various classes and types of airspace.,required,CG01,G01;G09
+CA.I.E.S1,I,E,National Airspace System,Skill,Identify and comply with the requirements for basic VFR weather minimums and flying in particular classes of airspace.,required,CG01,G01;G09
+CA.I.E.S2,I,E,National Airspace System,Skill,Correctly identify airspace and operate in accordance with associated communication and equipment requirements.,required,CG01,G01;G09
+CA.I.E.S3,I,E,National Airspace System,Skill,"Identify the requirements for operating in SUA or within a TFR. Identify and comply with special air traffic rules (SATR) and SFRA operations, if applicable.",required,CG01,G01;G09
+CA.I.F.K1,I,F,Performance and Limitations,Knowledge,"Elements related to performance and limitations by explaining the use of charts, tables, and data to determine performance.",required,CG03,G06;G07;G08;G10
+CA.I.F.K2,I,F,Performance and Limitations,Knowledge,"Factors affecting performance, including:",required,CG03,G06;G07;G08;G10
+CA.I.F.K2a,I,F,Performance and Limitations,Knowledge,a. Atmospheric conditions,required,CG03,G06;G07;G08;G10
+CA.I.F.K2b,I,F,Performance and Limitations,Knowledge,b. Pilot technique,required,CG03,G06;G07;G08;G10
+CA.I.F.K2c,I,F,Performance and Limitations,Knowledge,c. Airplane configuration,required,CG03,G06;G07;G08;G10
+CA.I.F.K2d,I,F,Performance and Limitations,Knowledge,d. Airport environment,required,CG03,G06;G07;G08;G10
+CA.I.F.K2e,I,F,Performance and Limitations,Knowledge,e. Loading and weight and balance,required,CG03,G06;G07;G08;G10
+CA.I.F.K2f,I,F,Performance and Limitations,Knowledge,f. [Archived],archived,,
+CA.I.F.K3,I,F,Performance and Limitations,Knowledge,Aerodynamics.,required,CG03,G06;G07;G08;G10
+CA.I.F.R1,I,F,Performance and Limitations,Risk Management,"Use of performance charts, tables, and data.",required,CG03,G06;G07;G08;G10
+CA.I.F.R2,I,F,Performance and Limitations,Risk Management,Airplane limitations.,required,CG03,G06;G07;G08;G10
+CA.I.F.R3,I,F,Performance and Limitations,Risk Management,Possible differences between calculated performance and actual performance.,required,CG03,G06;G07;G08;G10
+CA.I.F.S1,I,F,Performance and Limitations,Skill,"Compute the weight and balance, correct out-of-CG loading errors and determine if the weight and balance remains within limits during all phases of flight.",required,CG03,G06;G07;G08;G10
+CA.I.F.S2,I,F,Performance and Limitations,Skill,"Use the appropriate airplane performance charts, tables, and data.",required,CG03,G06;G07;G08;G10
+CA.I.G.K1,I,G,Operation of Systems,Knowledge,"Airplane systems, including:",required,CG02,G02;G04;G14;G15
+CA.I.G.K1a,I,G,Operation of Systems,Knowledge,a. Primary flight controls,required,CG02,G02;G04;G14;G15
+CA.I.G.K1b,I,G,Operation of Systems,Knowledge,b. Secondary flight controls,required,CG02,G02;G04;G14;G15
+CA.I.G.K1c,I,G,Operation of Systems,Knowledge,c. Powerplant and propeller,required,CG02,G02;G04;G14;G15
+CA.I.G.K1d,I,G,Operation of Systems,Knowledge,d. Landing gear,required,CG02,G02;G04;G14;G15
+CA.I.G.K1e,I,G,Operation of Systems,Knowledge,"e. Fuel, oil, and hydraulic",required,CG02,G02;G04;G14;G15
+CA.I.G.K1f,I,G,Operation of Systems,Knowledge,f. Electrical,required,CG02,G02;G04;G14;G15
+CA.I.G.K1g,I,G,Operation of Systems,Knowledge,g. Avionics,required,CG02,G02;G04;G14;G15
+CA.I.G.K1h,I,G,Operation of Systems,Knowledge,"h. Pitot-static, vacuum/pressure, and associated flight instruments",required,CG02,G02;G04;G14;G15
+CA.I.G.K1i,I,G,Operation of Systems,Knowledge,i. Environmental,required,CG02,G02;G04;G14;G15
+CA.I.G.K1j,I,G,Operation of Systems,Knowledge,j. Deicing and anti-icing,required,CG02,G02;G04;G14;G15
+CA.I.G.K1k,I,G,Operation of Systems,Knowledge,"k. Water rudders (ASES, AMES)",n/a-class,,
+CA.I.G.K1l,I,G,Operation of Systems,Knowledge,l. Oxygen system,required,CG02,G02;G04;G14;G15
+CA.I.G.K2,I,G,Operation of Systems,Knowledge,Indications of and procedures for managing system abnormalities or failures.,required,CG02,G02;G04;G14;G15
+CA.I.G.R1,I,G,Operation of Systems,Risk Management,Detection of system malfunctions or failures.,required,CG02,G02;G04;G14;G15
+CA.I.G.R2,I,G,Operation of Systems,Risk Management,Management of a system failure.,required,CG02,G02;G04;G14;G15
+CA.I.G.R3,I,G,Operation of Systems,Risk Management,Monitoring and management of automated systems.,required,CG02,G02;G04;G14;G15
+CA.I.G.S1,I,G,Operation of Systems,Skill,Operate at least three of the systems listed in K1a through K1l appropriately.,required,CG02,G02;G04;G14;G15
+CA.I.G.S2,I,G,Operation of Systems,Skill,Complete the appropriate checklist(s).,required,CG02,G02;G04;G14;G15
+CA.I.H.K1,I,H,Human Factors,Knowledge,"Symptoms, recognition, causes, effects, and corrective actions associated with aeromedical and physiological issues, including:",required,CG04,G12;G13
+CA.I.H.K1a,I,H,Human Factors,Knowledge,a. Hypoxia,required,CG04,G12;G13
+CA.I.H.K1b,I,H,Human Factors,Knowledge,b. Hyperventilation,required,CG04,G12;G13
+CA.I.H.K1c,I,H,Human Factors,Knowledge,c. Middle ear and sinus problems,required,CG04,G12;G13
+CA.I.H.K1d,I,H,Human Factors,Knowledge,d. Spatial disorientation,required,CG04,G12;G13
+CA.I.H.K1e,I,H,Human Factors,Knowledge,e. Motion sickness,required,CG04,G12;G13
+CA.I.H.K1f,I,H,Human Factors,Knowledge,f. Carbon monoxide poisoning,required,CG04,G12;G13
+CA.I.H.K1g,I,H,Human Factors,Knowledge,g. Stress,required,CG04,G12;G13
+CA.I.H.K1h,I,H,Human Factors,Knowledge,h. Fatigue,required,CG04,G12;G13
+CA.I.H.K1i,I,H,Human Factors,Knowledge,i. Dehydration and nutrition,required,CG04,G12;G13
+CA.I.H.K1j,I,H,Human Factors,Knowledge,j. Hypothermia,required,CG04,G12;G13
+CA.I.H.K1k,I,H,Human Factors,Knowledge,k. Optical illusions,required,CG04,G12;G13
+CA.I.H.K1l,I,H,Human Factors,Knowledge,l. Dissolved nitrogen in the bloodstream after scuba dives,required,CG04,G12;G13
+CA.I.H.K2,I,H,Human Factors,Knowledge,Regulations regarding use of alcohol and drugs.,required,CG04,G12;G13
+CA.I.H.K3,I,H,Human Factors,Knowledge,"Effects of alcohol, drugs, and over-the-counter medications.",required,CG04,G12;G13
+CA.I.H.K4,I,H,Human Factors,Knowledge,"Aeronautical Decision-Making (ADM) to include using Crew Resource Management (CRM) or Single- Pilot Resource Management (SRM), as appropriate.",required,CG04,G12;G13
+CA.I.H.R1,I,H,Human Factors,Risk Management,Aeromedical and physiological issues.,required,CG04,G12;G13
+CA.I.H.R2,I,H,Human Factors,Risk Management,Hazardous attitudes.,required,CG04,G12;G13
+CA.I.H.R3,I,H,Human Factors,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG04,G12;G13
+CA.I.H.R4,I,H,Human Factors,Risk Management,Confirmation and expectation bias.,required,CG04,G12;G13
+CA.I.H.S1,I,H,Human Factors,Skill,Associate the symptoms and effects for at least three of the conditions listed in K1a through K1l with the cause(s) and corrective action(s).,required,CG04,G12;G13
+CA.I.H.S2,I,H,Human Factors,Skill,"Perform self-assessment, including fitness for flight and personal minimums, for actual flight or a scenario given by the evaluator.",required,CG04,G12;G13
+CA.I.I.K1,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,"The characteristics of a water surface as affected by features, such as:",n/a-class,,
+CA.I.I.K1a,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,a. Size and location,n/a-class,,
+CA.I.I.K1b,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,b. Protected and unprotected areas,n/a-class,,
+CA.I.I.K1c,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,c. Surface wind,n/a-class,,
+CA.I.I.K1d,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,d. Direction and strength of water current,n/a-class,,
+CA.I.I.K1e,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,e. Floating and partially submerged debris,n/a-class,,
+CA.I.I.K1f,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,"f. Sandbars, islands, and shoals",n/a-class,,
+CA.I.I.K1g,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,g. Vessel traffic and wakes,n/a-class,,
+CA.I.I.K1h,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,h. Other characteristics specific to the area,n/a-class,,
+CA.I.I.K1i,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,i. Direction and height of waves,n/a-class,,
+CA.I.I.K2,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,"Float and hull construction, and its effect on seaplane performance.",n/a-class,,
+CA.I.I.K3,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,"Causes of porpoising and skipping, and the pilot action needed to prevent or correct these occurrences.",n/a-class,,
+CA.I.I.K4,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,How to locate and identify seaplane bases on charts or in directories.,n/a-class,,
+CA.I.I.K5,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,Operating restrictions at various bases.,n/a-class,,
+CA.I.I.K6,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,"Right-of-way, steering, and sailing rules pertinent to seaplane operation.",n/a-class,,
+CA.I.I.K7,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,"Marine navigation aids, such as buoys, beacons, lights, sound signals, and range markers.",n/a-class,,
+CA.I.I.K8,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,Naval vessel protection zones.,n/a-class,,
+CA.I.I.K9,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Knowledge,No wake zones.,n/a-class,,
+CA.I.I.R1,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Risk Management,Local conditions.,n/a-class,,
+CA.I.I.R2,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Risk Management,Impact of marine traffic.,n/a-class,,
+CA.I.I.R3,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Risk Management,Right-of-way and sailing rules pertinent to seaplane operations.,n/a-class,,
+CA.I.I.R4,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Risk Management,Limited services and assistance available at seaplane bases.,n/a-class,,
+CA.I.I.S1,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Skill,Assess the water surface characteristics for the proposed flight.,n/a-class,,
+CA.I.I.S2,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Skill,Identify restrictions at local seaplane bases.,n/a-class,,
+CA.I.I.S3,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Skill,Identify marine navigation aids.,n/a-class,,
+CA.I.I.S4,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Skill,"Describe correct right-of-way, steering, and sailing operations.",n/a-class,,
+CA.I.I.S5,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Skill,Explain how float and hull construction can affect seaplane performance.,n/a-class,,
+CA.I.I.S6,I,I,"Water and Seaplane Characteristics, Seaplane Bases, Maritime Rules, and Aids to Marine Navigation (ASES, AMES)",Skill,Describe how to correct for porpoising and skipping.,n/a-class,,
+CA.II.A.K1,II,A,Preflight Assessment,Knowledge,Pilot self-assessment.,required,CG02,G02;G04;G14;G15
+CA.II.A.K2,II,A,Preflight Assessment,Knowledge,Determining that the airplane to be used is appropriate and airworthy.,required,CG02,G02;G04;G14;G15
+CA.II.A.K3,II,A,Preflight Assessment,Knowledge,"Airplane preflight inspection, including:",required,CG02,G02;G04;G14;G15
+CA.II.A.K3a,II,A,Preflight Assessment,Knowledge,a. Which items should be inspected,required,CG02,G02;G04;G14;G15
+CA.II.A.K3b,II,A,Preflight Assessment,Knowledge,b. The reasons for checking each item,required,CG02,G02;G04;G14;G15
+CA.II.A.K3c,II,A,Preflight Assessment,Knowledge,c. How to detect possible defects,required,CG02,G02;G04;G14;G15
+CA.II.A.K3d,II,A,Preflight Assessment,Knowledge,d. The associated regulations,required,CG02,G02;G04;G14;G15
+CA.II.A.K4,II,A,Preflight Assessment,Knowledge,"Environmental factors, including weather, terrain, route selection, and obstructions.",required,CG02,G02;G04;G14;G15
+CA.II.A.R1,II,A,Preflight Assessment,Risk Management,Pilot.,required,CG02,G02;G04;G14;G15
+CA.II.A.R2,II,A,Preflight Assessment,Risk Management,Aircraft.,required,CG02,G02;G04;G14;G15
+CA.II.A.R3,II,A,Preflight Assessment,Risk Management,"Environment (e.g., weather, airports, airspace, terrain, obstacles).",required,CG02,G02;G04;G14;G15
+CA.II.A.R4,II,A,Preflight Assessment,Risk Management,External pressures.,required,CG02,G02;G04;G14;G15
+CA.II.A.R5,II,A,Preflight Assessment,Risk Management,Aviation security concerns.,required,CG02,G02;G04;G14;G15
+CA.II.A.S1,II,A,Preflight Assessment,Skill,Inspect the airplane with reference to an appropriate checklist.,required,CG02,G02;G04;G14;G15
+CA.II.A.S2,II,A,Preflight Assessment,Skill,Verify the airplane is in condition for safe flight and conforms to its type design.,required,CG02,G02;G04;G14;G15
+CA.II.A.S3,II,A,Preflight Assessment,Skill,Perform self-assessment.,required,CG02,G02;G04;G14;G15
+CA.II.A.S4,II,A,Preflight Assessment,Skill,Continue to assess the environment for safe flight.,required,CG02,G02;G04;G14;G15
+CA.II.B.K1,II,B,Flight Deck Management,Knowledge,"Passenger briefing requirements, including operation and required use of safety restraint systems.",required,CG02,G02;G04;G14;G15
+CA.II.B.K2,II,B,Flight Deck Management,Knowledge,Use of appropriate checklists.,required,CG02,G02;G04;G14;G15
+CA.II.B.K3,II,B,Flight Deck Management,Knowledge,Requirements for current and appropriate navigation data.,required,CG02,G02;G04;G14;G15
+CA.II.B.K4,II,B,Flight Deck Management,Knowledge,Securing items and cargo.,required,CG02,G02;G04;G14;G15
+CA.II.B.R1,II,B,Flight Deck Management,Risk Management,"Use of systems or equipment, including automation and portable electronic devices.",required,CG02,G02;G04;G14;G15
+CA.II.B.R2,II,B,Flight Deck Management,Risk Management,Inoperative equipment.,required,CG02,G02;G04;G14;G15
+CA.II.B.R3,II,B,Flight Deck Management,Risk Management,Passenger distractions.,required,CG02,G02;G04;G14;G15
+CA.II.B.S1,II,B,Flight Deck Management,Skill,Secure all items in the aircraft.,required,CG02,G02;G04;G14;G15
+CA.II.B.S2,II,B,Flight Deck Management,Skill,"Conduct an appropriate passenger briefing, including identifying the pilot-in-command (PIC), use of safety belts, shoulder harnesses, doors, passenger conduct, sterile aircraft, propeller blade avoidance, and emergency procedures.",required,CG02,G02;G04;G14;G15
+CA.II.B.S3,II,B,Flight Deck Management,Skill,"Properly program and manage the aircraft’s automation, as applicable.",required,CG02,G02;G04;G14;G15
+CA.II.B.S4,II,B,Flight Deck Management,Skill,"Appropriately manage risks by utilizing ADM, including SRM/CRM.",required,CG02,G02;G04;G14;G15
+CA.II.C.K1,II,C,Engine Starting,Knowledge,Starting under various conditions.,required,CG02,G02;G04;G14;G15
+CA.II.C.K2,II,C,Engine Starting,Knowledge,Starting the engine(s) by use of external power.,required,CG02,G02;G04;G14;G15
+CA.II.C.K3,II,C,Engine Starting,Knowledge,Engine limitations as they relate to starting.,required,CG02,G02;G04;G14;G15
+CA.II.C.R1,II,C,Engine Starting,Risk Management,Propeller safety.,required,CG02,G02;G04;G14;G15
+CA.II.C.S1,II,C,Engine Starting,Skill,"Position the airplane properly considering structures, other aircraft, wind, and the safety of nearby persons and property.",required,CG02,G02;G04;G14;G15
+CA.II.C.S2,II,C,Engine Starting,Skill,Complete the appropriate checklist(s).,required,CG02,G02;G04;G14;G15
+CA.II.D.K1,II,D,"Taxiing (ASEL, AMEL)",Knowledge,"Current airport aeronautical references and information resources such as the Chart Supplement, airport diagram, and Notices to Air Missions (NOTAMs).",required,CG02,G02;G04;G14;G15
+CA.II.D.K2,II,D,"Taxiing (ASEL, AMEL)",Knowledge,Taxi instructions/clearances.,required,CG02,G02;G04;G14;G15
+CA.II.D.K3,II,D,"Taxiing (ASEL, AMEL)",Knowledge,"Airport markings, signs, and lights.",required,CG02,G02;G04;G14;G15
+CA.II.D.K4,II,D,"Taxiing (ASEL, AMEL)",Knowledge,Visual indicators for wind.,required,CG02,G02;G04;G14;G15
+CA.II.D.K5,II,D,"Taxiing (ASEL, AMEL)",Knowledge,"Aircraft lighting, as appropriate.",required,CG02,G02;G04;G14;G15
+CA.II.D.K6,II,D,"Taxiing (ASEL, AMEL)",Knowledge,Procedures for:,required,CG02,G02;G04;G14;G15
+CA.II.D.K6a,II,D,"Taxiing (ASEL, AMEL)",Knowledge,"a. Appropriate flight deck activities prior to taxi, including route planning and identifying the location of Hot Spots",required,CG02,G02;G04;G14;G15
+CA.II.D.K6b,II,D,"Taxiing (ASEL, AMEL)",Knowledge,b. Radio communications at towered and nontowered airports,required,CG02,G02;G04;G14;G15
+CA.II.D.K6c,II,D,"Taxiing (ASEL, AMEL)",Knowledge,c. Entering or crossing runways,required,CG02,G02;G04;G14;G15
+CA.II.D.K6d,II,D,"Taxiing (ASEL, AMEL)",Knowledge,d. Night taxi operations,required,CG02,G02;G04;G14;G15
+CA.II.D.K6e,II,D,"Taxiing (ASEL, AMEL)",Knowledge,e. Low visibility taxi operations,required,CG02,G02;G04;G14;G15
+CA.II.D.R1,II,D,"Taxiing (ASEL, AMEL)",Risk Management,Activities and distractions.,required,CG02,G02;G04;G14;G15
+CA.II.D.R2,II,D,"Taxiing (ASEL, AMEL)",Risk Management,Confirmation or expectation bias as related to taxi instructions.,required,CG02,G02;G04;G14;G15
+CA.II.D.R3,II,D,"Taxiing (ASEL, AMEL)",Risk Management,A taxi route or departure runway change.,required,CG02,G02;G04;G14;G15
+CA.II.D.R4,II,D,"Taxiing (ASEL, AMEL)",Risk Management,Runway incursion.,required,CG02,G02;G04;G14;G15
+CA.II.D.S1,II,D,"Taxiing (ASEL, AMEL)",Skill,"Receive and correctly read back clearances/instructions, if applicable.",required,CG02,G02;G04;G14;G15
+CA.II.D.S2,II,D,"Taxiing (ASEL, AMEL)",Skill,"Use an airport diagram or taxi chart during taxi, if published, and maintain situational awareness.",required,CG02,G02;G04;G14;G15
+CA.II.D.S3,II,D,"Taxiing (ASEL, AMEL)",Skill,"Position the flight controls for the existing wind, if applicable.",required,CG02,G02;G04;G14;G15
+CA.II.D.S4,II,D,"Taxiing (ASEL, AMEL)",Skill,Complete the appropriate checklist(s).,required,CG02,G02;G04;G14;G15
+CA.II.D.S5,II,D,"Taxiing (ASEL, AMEL)",Skill,Perform a brake check immediately after the airplane begins moving.,required,CG02,G02;G04;G14;G15
+CA.II.D.S6,II,D,"Taxiing (ASEL, AMEL)",Skill,Maintain positive control of the airplane during ground operations by controlling direction and speed without excessive use of brakes.,required,CG02,G02;G04;G14;G15
+CA.II.D.S7,II,D,"Taxiing (ASEL, AMEL)",Skill,"Comply with airport/taxiway markings, signals, and air traffic control (ATC) clearances and instructions.",required,CG02,G02;G04;G14;G15
+CA.II.D.S8,II,D,"Taxiing (ASEL, AMEL)",Skill,Position the airplane properly relative to hold lines.,required,CG02,G02;G04;G14;G15
+CA.II.E.K1,II,E,"Taxiing and Sailing (ASES, AMES)",Knowledge,"Airport information resources, including Chart Supplements, airport diagram, and appropriate references.",n/a-class,,
+CA.II.E.K2,II,E,"Taxiing and Sailing (ASES, AMES)",Knowledge,Taxi instructions/clearances.,n/a-class,,
+CA.II.E.K3,II,E,"Taxiing and Sailing (ASES, AMES)",Knowledge,"Airport/seaplane base markings, signs, and lights.",n/a-class,,
+CA.II.E.K4,II,E,"Taxiing and Sailing (ASES, AMES)",Knowledge,Visual indicators for wind.,n/a-class,,
+CA.II.E.K5,II,E,"Taxiing and Sailing (ASES, AMES)",Knowledge,Airplane lighting.,n/a-class,,
+CA.II.E.K6,II,E,"Taxiing and Sailing (ASES, AMES)",Knowledge,Procedures for:,n/a-class,,
+CA.II.E.K6a,II,E,"Taxiing and Sailing (ASES, AMES)",Knowledge,a. Appropriate flight deck activities during taxiing or sailing,n/a-class,,
+CA.II.E.K6b,II,E,"Taxiing and Sailing (ASES, AMES)",Knowledge,b. Radio communications at towered and nontowered seaplane bases,n/a-class,,
+CA.II.E.R1,II,E,"Taxiing and Sailing (ASES, AMES)",Risk Management,Activities and distractions.,n/a-class,,
+CA.II.E.R2,II,E,"Taxiing and Sailing (ASES, AMES)",Risk Management,Porpoising and skipping.,n/a-class,,
+CA.II.E.R3,II,E,"Taxiing and Sailing (ASES, AMES)",Risk Management,Low visibility taxi and sailing operations.,n/a-class,,
+CA.II.E.R4,II,E,"Taxiing and Sailing (ASES, AMES)",Risk Management,"Other aircraft, vessels, and hazards.",n/a-class,,
+CA.II.E.R5,II,E,"Taxiing and Sailing (ASES, AMES)",Risk Management,Confirmation or expectation bias as related to taxi instructions.,n/a-class,,
+CA.II.E.S1,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,"Receive and correctly read back clearances/instructions, if applicable.",n/a-class,,
+CA.II.E.S2,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,"Use an appropriate airport diagram or taxi chart, if published.",n/a-class,,
+CA.II.E.S3,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,"Comply with seaplane base/airport/taxiway markings, signals, and signs.",n/a-class,,
+CA.II.E.S4,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,"Depart the dock/mooring buoy or beach/ramp in a safe manner, considering wind, current, traffic, and hazards.",n/a-class,,
+CA.II.E.S5,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.II.E.S6,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,"Position the flight controls, flaps, doors, water rudders, and power correctly for the existing conditions to follow the desired course while sailing and to prevent or correct for porpoising and skipping during step taxi.",n/a-class,,
+CA.II.E.S7,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,"Exhibit procedures for steering and maneuvering while maintaining proper situational awareness and desired orientation, path, and position while taxiing using idle, plow, or step taxi technique, as appropriate.",n/a-class,,
+CA.II.E.S8,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,Plan and follow the most favorable taxi or sailing course for current conditions.,n/a-class,,
+CA.II.E.S9,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,"Abide by right-of-way rules, maintain positive airplane control, proper speed, and separation between other aircraft, vessels, and persons.",n/a-class,,
+CA.II.E.S10,II,E,"Taxiing and Sailing (ASES, AMES)",Skill,Comply with applicable taxi elements in Task D if the practical test is conducted in an amphibious airplane.,n/a-class,,
+CA.II.F.K1,II,F,Before Takeoff Check,Knowledge,"Purpose of before takeoff checklist items, including:",required,CG02,G02;G04;G14;G15
+CA.II.F.K1a,II,F,Before Takeoff Check,Knowledge,a. Reasons for checking each item,required,CG02,G02;G04;G14;G15
+CA.II.F.K1b,II,F,Before Takeoff Check,Knowledge,b. Detecting malfunctions,required,CG02,G02;G04;G14;G15
+CA.II.F.K1c,II,F,Before Takeoff Check,Knowledge,c. Ensuring the aircraft is in safe operating condition as recommended by the manufacturer,required,CG02,G02;G04;G14;G15
+CA.II.F.R1,II,F,Before Takeoff Check,Risk Management,Division of attention while conducting before takeoff checks.,required,CG02,G02;G04;G14;G15
+CA.II.F.R2,II,F,Before Takeoff Check,Risk Management,Unexpected runway changes by air traffic control (ATC).,required,CG02,G02;G04;G14;G15
+CA.II.F.R3,II,F,Before Takeoff Check,Risk Management,Wake turbulence.,required,CG02,G02;G04;G14;G15
+CA.II.F.R4,II,F,Before Takeoff Check,Risk Management,"Potential powerplant failure during takeoff or other malfunction considering operational factors such as airplane characteristics, runway/takeoff path length, surface conditions, environmental conditions, and obstructions.",required,CG02,G02;G04;G14;G15
+CA.II.F.S1,II,F,Before Takeoff Check,Skill,Review takeoff performance.,required,CG02,G02;G04;G14;G15
+CA.II.F.S2,II,F,Before Takeoff Check,Skill,Complete the appropriate checklist(s).,required,CG02,G02;G04;G14;G15
+CA.II.F.S3,II,F,Before Takeoff Check,Skill,"Position the airplane appropriately considering wind direction and the presence of any aircraft, vessels, or buildings as applicable.",required,CG02,G02;G04;G14;G15
+CA.II.F.S4,II,F,Before Takeoff Check,Skill,Divide attention inside and outside the flight deck.,required,CG02,G02;G04;G14;G15
+CA.II.F.S5,II,F,Before Takeoff Check,Skill,Verify that engine parameters and airplane configuration are suitable.,required,CG02,G02;G04;G14;G15
+CA.III.A.K1,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,How to obtain appropriate radio frequencies.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.K2,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,Proper radio communication procedures and air traffic control (ATC) phraseology.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.K3,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,ATC light signal recognition.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.K4,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,Appropriate use of transponder(s).,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.K5,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,Lost communication procedures.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.K6,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,Equipment issues that could cause loss of communication.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.K7,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,Radar assistance.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.K8,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,National Transportation Safety Board (NTSB) accident/incident reporting.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.K9,III,A,"Communications, Light Signals, and Runway Lighting Systems",Knowledge,Runway Status Lighting Systems.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.R1,III,A,"Communications, Light Signals, and Runway Lighting Systems",Risk Management,Communication.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.R2,III,A,"Communications, Light Signals, and Runway Lighting Systems",Risk Management,Deciding if and when to declare an emergency.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.R3,III,A,"Communications, Light Signals, and Runway Lighting Systems",Risk Management,Use of non-standard phraseology.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.S1,III,A,"Communications, Light Signals, and Runway Lighting Systems",Skill,Select and activate appropriate frequencies.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.S2,III,A,"Communications, Light Signals, and Runway Lighting Systems",Skill,Transmit using standard phraseology and procedures as specified in the Aeronautical Information Manual (AIM) and Pilot/Controller Glossary.,required,CG05,G16;G17;G18;G19;G20
+CA.III.A.S3,III,A,"Communications, Light Signals, and Runway Lighting Systems",Skill,Acknowledge radio communications and comply with ATC instructions or as directed by the evaluator.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.K1,III,B,Traffic Patterns,Knowledge,Towered and nontowered airport operations.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.K2,III,B,Traffic Patterns,Knowledge,Traffic pattern selection for the current conditions.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.K3,III,B,Traffic Patterns,Knowledge,Right-of-way rules.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.K4,III,B,Traffic Patterns,Knowledge,Use of automated weather and airport information.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.R1,III,B,Traffic Patterns,Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.R2,III,B,Traffic Patterns,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.III.B.R3,III,B,Traffic Patterns,Risk Management,Windshear and wake turbulence.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.S1,III,B,Traffic Patterns,Skill,"Identify and interpret airport/seaplane base runways, taxiways, markings, signs, and lighting.",required,CG05,G16;G17;G18;G19;G20
+CA.III.B.S2,III,B,Traffic Patterns,Skill,Comply with recommended traffic pattern procedures.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.S3,III,B,Traffic Patterns,Skill,Correct for wind drift to maintain the proper ground track.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.S4,III,B,Traffic Patterns,Skill,Maintain orientation with the runway/landing area in use.,required,CG05,G16;G17;G18;G19;G20
+CA.III.B.S5,III,B,Traffic Patterns,Skill,"Maintain traffic pattern altitude, ±100 feet, and the appropriate airspeed, ±10 knots.",required,CG05,G16;G17;G18;G19;G20
+CA.III.B.S6,III,B,Traffic Patterns,Skill,Maintain situational awareness and proper spacing from other aircraft in the traffic pattern.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.K1,IV,A,Normal Takeoff and Climb,Knowledge,"Effects of atmospheric conditions, including wind, on takeoff and climb performance.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.K2,IV,A,Normal Takeoff and Climb,Knowledge,Best angle of climb speed (VX) and best rate of climb speed (VY).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.K3,IV,A,Normal Takeoff and Climb,Knowledge,Appropriate airplane configuration.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R1,IV,A,Normal Takeoff and Climb,Risk Management,"Selection of runway or takeoff path based on aircraft performance and limitations, available distance, and wind.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R2,IV,A,Normal Takeoff and Climb,Risk Management,Effects of:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R2a,IV,A,Normal Takeoff and Climb,Risk Management,a. Crosswind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R2b,IV,A,Normal Takeoff and Climb,Risk Management,b. Windshear,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R2c,IV,A,Normal Takeoff and Climb,Risk Management,c. Tailwind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R2d,IV,A,Normal Takeoff and Climb,Risk Management,d. Wake turbulence,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R2e,IV,A,Normal Takeoff and Climb,Risk Management,e. Takeoff surface/condition,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R3,IV,A,Normal Takeoff and Climb,Risk Management,"Abnormal operations, including planning for:",required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R3a,IV,A,Normal Takeoff and Climb,Risk Management,a. Rejected takeoff,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R3b,IV,A,Normal Takeoff and Climb,Risk Management,b. Potential engine failure in takeoff/climb phase of flight,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R4,IV,A,Normal Takeoff and Climb,Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R5,IV,A,Normal Takeoff and Climb,Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R6,IV,A,Normal Takeoff and Climb,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.R7,IV,A,Normal Takeoff and Climb,Risk Management,Runway incursion.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S1,IV,A,Normal Takeoff and Climb,Skill,Complete the appropriate checklist(s).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S2,IV,A,Normal Takeoff and Climb,Skill,Make radio calls as appropriate.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S3,IV,A,Normal Takeoff and Climb,Skill,Verify assigned/correct runway or takeoff path.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S4,IV,A,Normal Takeoff and Climb,Skill,Determine wind direction with or without visible wind direction indicators.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S5,IV,A,Normal Takeoff and Climb,Skill,"Position the flight controls for the existing wind, if applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S6,IV,A,Normal Takeoff and Climb,Skill,"Clear the area, taxi into takeoff position, and align the airplane on the runway centerline (ASEL, AMEL) or takeoff path (ASES, AMES).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S6a,IV,A,Normal Takeoff and Climb,Skill,"a. Retract the water rudders, as appropriate (ASES, AMES)",n/a-class,,
+CA.IV.A.S7,IV,A,Normal Takeoff and Climb,Skill,Advance the throttle smoothly to takeoff power and confirm proper engine and flight instrument indications prior to rotation.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S7a,IV,A,Normal Takeoff and Climb,Skill,"a. Establish and maintain the most efficient planing/lift-off attitude, and correct for porpoising or skipping (ASES, AMES)",n/a-class,,
+CA.IV.A.S8,IV,A,Normal Takeoff and Climb,Skill,"Avoid excessive water spray on the propeller(s) (ASES, AMES).",n/a-class,,
+CA.IV.A.S9,IV,A,Normal Takeoff and Climb,Skill,Rotate and lift off at the recommended airspeed and accelerate to VY.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S10,IV,A,Normal Takeoff and Climb,Skill,[Archived],archived,,
+CA.IV.A.S11,IV,A,Normal Takeoff and Climb,Skill,"Establish a pitch attitude to maintain the manufacturer’s recommended speed or VY, ±5 knots.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S12,IV,A,Normal Takeoff and Climb,Skill,Configure the airplane in accordance with manufacturer’s guidance.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S13,IV,A,Normal Takeoff and Climb,Skill,Maintain VY ±5 knots to a safe maneuvering altitude.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S14,IV,A,Normal Takeoff and Climb,Skill,Maintain directional control and proper wind-drift correction throughout takeoff and climb.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.A.S15,IV,A,Normal Takeoff and Climb,Skill,"Comply with noise abatement procedures, as applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.K1,IV,B,Normal Approach and Landing,Knowledge,"A stabilized approach, including energy management concepts.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.K2,IV,B,Normal Approach and Landing,Knowledge,"Effects of atmospheric conditions, including wind, on approach and landing performance.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.K3,IV,B,Normal Approach and Landing,Knowledge,Wind correction techniques on approach and landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R1,IV,B,Normal Approach and Landing,Risk Management,"Selection of runway/landing surface, approach path, and touchdown area based on pilot capability, aircraft performance and limitations, available distance, and wind.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R2,IV,B,Normal Approach and Landing,Risk Management,Effects of:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R2a,IV,B,Normal Approach and Landing,Risk Management,a. Crosswind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R2b,IV,B,Normal Approach and Landing,Risk Management,b. Windshear,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R2c,IV,B,Normal Approach and Landing,Risk Management,c. Tailwind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R2d,IV,B,Normal Approach and Landing,Risk Management,d. Wake turbulence,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R2e,IV,B,Normal Approach and Landing,Risk Management,e. Landing surface/condition,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R3,IV,B,Normal Approach and Landing,Risk Management,Planning for:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R3a,IV,B,Normal Approach and Landing,Risk Management,a. Rejected landing and go-around,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R3b,IV,B,Normal Approach and Landing,Risk Management,b. Land and hold short operations (LAHSO),required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R4,IV,B,Normal Approach and Landing,Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R5,IV,B,Normal Approach and Landing,Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.R6,IV,B,Normal Approach and Landing,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S1,IV,B,Normal Approach and Landing,Skill,Complete the appropriate checklist(s).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S2,IV,B,Normal Approach and Landing,Skill,Make radio calls as appropriate.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S3,IV,B,Normal Approach and Landing,Skill,Ensure the airplane is aligned with the correct/assigned runway or landing surface.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S4,IV,B,Normal Approach and Landing,Skill,Scan the runway or landing surface and adjoining area for traffic and obstructions.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S5,IV,B,Normal Approach and Landing,Skill,"Select and aim for a suitable touchdown point considering the wind conditions, landing surface, and obstructions.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S6,IV,B,Normal Approach and Landing,Skill,"Establish the recommended approach and landing configuration, airspeed, and trim, and adjust pitch attitude and power as required to maintain a stabilized approach.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S7,IV,B,Normal Approach and Landing,Skill,"Maintain manufacturer’s published approach airspeed or in its absence not more than 1.3 times the stalling speed or the minimum steady flight speed in the landing configuration (VSO), ±5 knots with gust factor applied.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S8,IV,B,Normal Approach and Landing,Skill,Maintain directional control and appropriate crosswind correction throughout the approach and landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S9,IV,B,Normal Approach and Landing,Skill,"Make smooth, timely, and correct control application during round out and touchdown.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S10,IV,B,Normal Approach and Landing,Skill,"Touch down at a proper pitch attitude, within 200 feet beyond or on the specified point, with no side drift, and with the airplane’s longitudinal axis aligned with and over the runway center/landing path.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S11,IV,B,Normal Approach and Landing,Skill,Execute a timely go-around if the approach cannot be made within the tolerances specified above or for any other condition that may result in an unsafe approach or landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.B.S12,IV,B,Normal Approach and Landing,Skill,"Use runway incursion avoidance procedures, if applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.K1,IV,C,Soft-Field Takeoff and Climb (ASEL),Knowledge,"Effects of atmospheric conditions, including wind, on takeoff and climb performance.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.K2,IV,C,Soft-Field Takeoff and Climb (ASEL),Knowledge,Best angle of climb speed (VX) and best rate of climb speed (VY).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.K3,IV,C,Soft-Field Takeoff and Climb (ASEL),Knowledge,Appropriate airplane configuration.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.K4,IV,C,Soft-Field Takeoff and Climb (ASEL),Knowledge,Ground effect.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.K5,IV,C,Soft-Field Takeoff and Climb (ASEL),Knowledge,Importance of weight transfer from wheels to wings.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.K6,IV,C,Soft-Field Takeoff and Climb (ASEL),Knowledge,Left turning tendencies.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R1,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,"Selection of runway based on pilot capability, airplane performance and limitations, available distance, and wind.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R2,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,Effects of:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R2a,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,a. Crosswind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R2b,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,b. Windshear,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R2c,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,c. Tailwind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R2d,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,d. Wake turbulence,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R2e,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,e. Takeoff surface/condition,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R3,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,"Abnormal operations, including planning for:",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R3a,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,a. Rejected takeoff,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R3b,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,b. Potential engine failure in takeoff/climb phase of flight,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R4,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R5,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.R6,IV,C,Soft-Field Takeoff and Climb (ASEL),Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S1,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,Complete the appropriate checklist(s).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S2,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,Make radio calls as appropriate.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S3,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,Verify assigned/correct runway.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S4,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,Determine wind direction with or without visible wind direction indicators.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S5,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,"Position the flight controls for the existing wind, if applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S6,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,"Clear the area, maintain necessary flight control inputs, taxi into takeoff position and align the airplane on the runway centerline without stopping, while advancing the throttle smoothly to takeoff power.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S7,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,Confirm takeoff power and proper engine and flight instrument indications.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S8,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,Establish and maintain a pitch attitude that transfers the weight of the airplane from the wheels to the wings as rapidly as possible.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S9,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,"Lift off at the lowest possible airspeed and remain in ground effect while accelerating to VX or VY, as appropriate.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S10,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,"Establish a pitch attitude for VX or VY, as appropriate, and maintain selected airspeed ±5 knots during the climb.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S11,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,Configure the airplane after a positive rate of climb has been verified or in accordance with airplane manufacturer’s instructions.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S12,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,"Maintain VX or VY, as appropriate, ±5 knots to a safe maneuvering altitude.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S13,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,Maintain directional control and proper wind-drift correction throughout takeoff and climb.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.C.S14,IV,C,Soft-Field Takeoff and Climb (ASEL),Skill,"Comply with noise abatement procedures, as applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.K1,IV,D,Soft-Field Approach and Landing (ASEL),Knowledge,"A stabilized approach, including energy management concepts.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.K2,IV,D,Soft-Field Approach and Landing (ASEL),Knowledge,"Effects of atmospheric conditions, including wind, on approach and landing performance.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.K3,IV,D,Soft-Field Approach and Landing (ASEL),Knowledge,Wind correction techniques on approach and landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R1,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,"Selection of runway based on pilot capability, airplane performance and limitations, available distance, and wind.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R2,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,Effects of:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R2a,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,a. Crosswind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R2b,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,b. Windshear,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R2c,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,c. Tailwind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R2d,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,d. Wake turbulence,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R2e,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,e. Landing surface/condition,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R3,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,Planning for:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R3a,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,a. Rejected landing and go-around,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R3b,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,b. Land and hold short operations (LAHSO),required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R4,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R5,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.R6,IV,D,Soft-Field Approach and Landing (ASEL),Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S1,IV,D,Soft-Field Approach and Landing (ASEL),Skill,Complete the appropriate checklist(s).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S2,IV,D,Soft-Field Approach and Landing (ASEL),Skill,Make radio calls as appropriate.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S3,IV,D,Soft-Field Approach and Landing (ASEL),Skill,Ensure the airplane is aligned with the correct/assigned runway.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S4,IV,D,Soft-Field Approach and Landing (ASEL),Skill,Scan the landing runway and adjoining area for traffic and obstructions.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S5,IV,D,Soft-Field Approach and Landing (ASEL),Skill,"Select and aim for a suitable touchdown point considering the wind conditions, landing surface, and obstructions.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S6,IV,D,Soft-Field Approach and Landing (ASEL),Skill,"Establish the recommended approach and landing configuration, airspeed, and trim, and adjust pitch attitude and power as required to maintain a stabilized approach.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S7,IV,D,Soft-Field Approach and Landing (ASEL),Skill,"Maintain manufacturer’s published approach airspeed or in its absence not more than 1.3 times the stalling speed or the minimum steady flight speed in the landing configuration (VSO), ±5 knots with gust factor applied.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S8,IV,D,Soft-Field Approach and Landing (ASEL),Skill,Maintain directional control and appropriate crosswind correction throughout the approach and landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S9,IV,D,Soft-Field Approach and Landing (ASEL),Skill,"Make smooth, timely, and correct control inputs during the round out and touchdown, and, for tricycle gear airplanes, keep the nose wheel off the surface until loss of elevator effectiveness.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S10,IV,D,Soft-Field Approach and Landing (ASEL),Skill,"Touch down at a proper pitch attitude with minimum sink rate, no side drift, and with the airplane’s longitudinal axis aligned with the center of the runway.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S11,IV,D,Soft-Field Approach and Landing (ASEL),Skill,Maintain elevator as recommended by manufacturer during rollout and exit the “soft” area at a speed that would preclude sinking into the surface.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S12,IV,D,Soft-Field Approach and Landing (ASEL),Skill,Execute a timely go-around if the approach cannot be made within the tolerances specified above or for any other condition that may result in an unsafe approach or landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.D.S13,IV,D,Soft-Field Approach and Landing (ASEL),Skill,Maintain proper position of the flight controls and sufficient speed to taxi while on the soft surface.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.K1,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Knowledge,"Effects of atmospheric conditions, including wind, on takeoff and climb performance.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.K2,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Knowledge,Best angle of climb speed (VX) and best rate of climb speed (VY).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.K3,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Knowledge,Appropriate airplane configuration.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R1,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,"Selection of runway based on pilot capability, airplane performance and limitations, available distance, and wind.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R2,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,Effects of:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R2a,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,a. Crosswind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R2b,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,b. Windshear,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R2c,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,c. Tailwind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R2d,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,d. Wake turbulence,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R2e,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,e. Takeoff surface/condition,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R3,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,"Abnormal operations, including planning for:",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R3a,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,a. Rejected takeoff,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R3b,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,b. Potential engine failure in takeoff/climb phase of flight,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R4,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R5,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.R6,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S1,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Complete the appropriate checklist(s).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S2,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Make radio calls as appropriate.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S3,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Verify assigned/correct runway.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S4,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Determine wind direction with or without visible wind direction indicators.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S5,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,"Position the flight controls for the existing wind, if applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S6,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,"Clear the area, taxi into takeoff position, and align the airplane on the runway centerline utilizing maximum available takeoff area.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S7,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Apply brakes while setting engine power to achieve maximum performance.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S8,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Confirm takeoff power prior to brake release and verify proper engine and flight instrument indications prior to rotation.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S9,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,"Rotate and lift off at the recommended airspeed and accelerate to the recommended obstacle clearance airspeed or VX, ±5 knots.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S10,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,"Establish a pitch attitude to maintain the recommended obstacle clearance airspeed or VX, ±5 knots until the obstacle is cleared or until the airplane is 50 feet above the surface.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S11,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Establish a pitch attitude for VY and accelerate to VY ±5 knots after clearing the obstacle or at 50 feet above ground level (AGL) if simulating an obstacle.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S12,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Configure the airplane in accordance with the manufacturer’s guidance after a positive rate of climb has been verified.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S13,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Maintain VY ±5 knots to a safe maneuvering altitude.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S14,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,Maintain directional control and proper wind-drift correction throughout takeoff and climb.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.E.S15,IV,E,"Short-Field Takeoff and Maximum Performance Climb (ASEL, AMEL)",Skill,"Comply with noise abatement procedures, as applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.K1,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Knowledge,"A stabilized approach, including energy management concepts.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.K2,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Knowledge,"Effects of atmospheric conditions, including wind, on approach and landing performance.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.K3,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Knowledge,Wind correction techniques on approach and landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R1,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,"Selection of runway based on pilot capability, airplane performance and limitations, available distance, and wind.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R2,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,Effects of:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R2a,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,a. Crosswind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R2b,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,b. Windshear,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R2c,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,c. Tailwind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R2d,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,d. Wake turbulence,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R2e,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,e. Landing surface/condition,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R3,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,Planning for:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R3a,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,a. Rejected landing and go-around,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R3b,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,b. Land and hold short operations (LAHSO),required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R4,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R5,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.R6,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S1,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,Complete the appropriate checklist(s).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S2,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,Make radio calls as appropriate.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S3,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,Ensure the airplane is aligned with the correct/assigned runway.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S4,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,Scan the landing runway and adjoining area for traffic and obstructions.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S5,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,"Select and aim for a suitable touchdown point considering the wind conditions, landing surface, and obstructions.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S6,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,"Establish the recommended approach and landing configuration, airspeed, and trim, and adjust pitch attitude and power as required to maintain a stabilized approach.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S7,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,"Maintain manufacturer’s published approach airspeed or in its absence not more than 1.3 times the stalling speed or the minimum steady flight speed in the landing configuration (VSO), ±5 knots with gust factor applied.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S8,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,Maintain directional control and appropriate crosswind correction throughout the approach and landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S9,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,"Make smooth, timely, and correct control application before, during, and after touchdown.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S10,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,"Touch down at a proper pitch attitude within 100 feet beyond or on the specified point, threshold markings, or runway numbers, with no side drift, minimum float, and with the airplane’s longitudinal axis aligned with and over the runway centerline.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S11,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,Use manufacturer’s recommended procedures for airplane configuration and braking.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S12,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,Execute a timely go-around if the approach cannot be made within the tolerances specified above or for any other condition that may result in an unsafe approach or landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.F.S13,IV,F,"Short-Field Approach and Landing (ASEL, AMEL)",Skill,"Use runway incursion avoidance procedures, if applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.G.K1,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Knowledge,"Effects of atmospheric conditions, including wind, on takeoff and climb performance.",n/a-class,,
+CA.IV.G.K2,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Knowledge,Best angle of climb speed (VX) and best rate of climb speed (VY).,n/a-class,,
+CA.IV.G.K3,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Knowledge,Appropriate airplane configuration.,n/a-class,,
+CA.IV.G.K4,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Knowledge,Effects of water surface.,n/a-class,,
+CA.IV.G.R1,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,"Selection of takeoff path based on pilot capability, airplane performance and limitations, available distance, and wind.",n/a-class,,
+CA.IV.G.R2,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,Effects of:,n/a-class,,
+CA.IV.G.R2a,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,a. Crosswind,n/a-class,,
+CA.IV.G.R2b,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,b. Windshear,n/a-class,,
+CA.IV.G.R2c,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,c. Tailwind,n/a-class,,
+CA.IV.G.R2d,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,d. Wake turbulence,n/a-class,,
+CA.IV.G.R2e,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,e. Water surface/condition,n/a-class,,
+CA.IV.G.R3,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,"Abnormal operations, including planning for:",n/a-class,,
+CA.IV.G.R3a,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,a. Rejected takeoff,n/a-class,,
+CA.IV.G.R3b,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,b. Potential engine failure in takeoff/climb phase of flight,n/a-class,,
+CA.IV.G.R4,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.IV.G.R5,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.IV.G.R6,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IV.G.S1,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.IV.G.S2,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Make radio calls as appropriate.,n/a-class,,
+CA.IV.G.S3,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Verify assigned/correct takeoff path.,n/a-class,,
+CA.IV.G.S4,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Determine wind direction with or without visible wind direction indicators.,n/a-class,,
+CA.IV.G.S5,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,"Position the flight controls for the existing wind, if applicable.",n/a-class,,
+CA.IV.G.S6,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,"Clear the area, taxi into takeoff position utilizing maximum available takeoff area, and align the airplane on the takeoff path.",n/a-class,,
+CA.IV.G.S6a,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,"a. Retract the water rudders, as appropriate",n/a-class,,
+CA.IV.G.S7,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Advance the throttle smoothly to takeoff power and confirm proper engine and flight instrument indications prior to rotation.,n/a-class,,
+CA.IV.G.S8,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Establish a pitch attitude that maintains the most efficient planing/lift-off attitude and correct for porpoising and skipping.,n/a-class,,
+CA.IV.G.S9,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Avoid excessive water spray on the propeller(s).,n/a-class,,
+CA.IV.G.S10,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,"Rotate and lift off at the recommended airspeed, and accelerate to the recommended obstacle clearance airspeed or VX.",n/a-class,,
+CA.IV.G.S11,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,"Establish a pitch attitude to maintain the recommended obstacle clearance airspeed or VX, ±5 knots until the obstacle is cleared or until the airplane is 50 feet above the surface.",n/a-class,,
+CA.IV.G.S12,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Establish a pitch attitude for VY and accelerate to VY ±5 knots after clearing the obstacle or at 50 feet above ground level (AGL) if simulating an obstacle.,n/a-class,,
+CA.IV.G.S13,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,"Retract flaps, if extended, after a positive rate of climb has been verified or in accordance with airplane manufacturer’s guidance.",n/a-class,,
+CA.IV.G.S14,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Maintain VY ±5 knots to a safe maneuvering altitude.,n/a-class,,
+CA.IV.G.S15,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,Maintain directional control and proper wind-drift correction throughout takeoff and climb.,n/a-class,,
+CA.IV.G.S16,IV,G,"Confined Area Takeoff and Maximum Performance Climb (ASES, AMES)",Skill,"Comply with noise abatement procedures, as applicable.",n/a-class,,
+CA.IV.H.K1,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Knowledge,"A stabilized approach, including energy management concepts.",n/a-class,,
+CA.IV.H.K2,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Knowledge,"Effects of atmospheric conditions, including wind, on approach and landing performance.",n/a-class,,
+CA.IV.H.K3,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Knowledge,Wind correction techniques on approach and landing.,n/a-class,,
+CA.IV.H.R1,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,"Selection of approach path and touchdown area based on pilot capability, airplane performance and limitations, available distance, and wind.",n/a-class,,
+CA.IV.H.R2,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,Effects of:,n/a-class,,
+CA.IV.H.R2a,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,a. Crosswind,n/a-class,,
+CA.IV.H.R2b,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,b. Windshear,n/a-class,,
+CA.IV.H.R2c,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,c. Tailwind,n/a-class,,
+CA.IV.H.R2d,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,d. Wake turbulence,n/a-class,,
+CA.IV.H.R2e,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,e. Water surface/condition,n/a-class,,
+CA.IV.H.R3,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,Planning for a go-around and rejected landing.,n/a-class,,
+CA.IV.H.R4,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.IV.H.R5,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.IV.H.R6,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IV.H.S1,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.IV.H.S2,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,Make radio calls as appropriate.,n/a-class,,
+CA.IV.H.S3,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,Ensure the airplane is aligned for an approach to the correct/assigned landing surface.,n/a-class,,
+CA.IV.H.S4,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,Scan the landing area for traffic and obstructions.,n/a-class,,
+CA.IV.H.S5,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,"Select and aim for a suitable touchdown point considering the wind conditions, landing surface, and obstructions.",n/a-class,,
+CA.IV.H.S6,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,"Establish the recommended approach and landing configuration, airspeed, and trim, and adjust pitch attitude and power as required to maintain a stabilized approach.",n/a-class,,
+CA.IV.H.S7,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,"Maintain manufacturer’s published approach airspeed or in its absence not more than 1.3 VSO, +10/-5 knots with gust factor applied.",n/a-class,,
+CA.IV.H.S8,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,Maintain directional control and appropriate crosswind correction throughout the approach and landing.,n/a-class,,
+CA.IV.H.S9,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,"Make smooth, timely, and correct control application before, during, and after touchdown.",n/a-class,,
+CA.IV.H.S10,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,Contact the water at the recommended airspeed with a proper pitch attitude for the surface conditions.,n/a-class,,
+CA.IV.H.S11,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,"Touch down at a proper pitch attitude, within 100 feet beyond or on the specified point, with no side drift, minimum float, and with the airplane’s longitudinal axis aligned with the projected landing path.",n/a-class,,
+CA.IV.H.S12,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,Execute a timely go-around if the approach cannot be made within the tolerances specified above or for any other condition that may result in an unsafe approach or landing.,n/a-class,,
+CA.IV.H.S13,IV,H,"Confined Area Approach and Landing (ASES, AMES)",Skill,Apply elevator control as necessary to stop in the shortest distance consistent with safety.,n/a-class,,
+CA.IV.I.K1,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Knowledge,"Effects of atmospheric conditions, including wind, on takeoff and climb performance.",n/a-class,,
+CA.IV.I.K2,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Knowledge,Best angle of climb speed (VX) and best rate of climb speed (VY).,n/a-class,,
+CA.IV.I.K3,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Knowledge,Appropriate airplane configuration.,n/a-class,,
+CA.IV.I.K4,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Knowledge,Appropriate use of glassy water takeoff and climb technique.,n/a-class,,
+CA.IV.I.R1,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,"Selection of takeoff path based on pilot capability, airplane performance and limitations, and available distance.",n/a-class,,
+CA.IV.I.R2,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,Water surface/condition.,n/a-class,,
+CA.IV.I.R3,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,"Abnormal operations, including planning for:",n/a-class,,
+CA.IV.I.R3a,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,a. Rejected takeoff,n/a-class,,
+CA.IV.I.R3b,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,b. Potential engine failure in takeoff/climb phase of flight,n/a-class,,
+CA.IV.I.R4,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.IV.I.R5,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.IV.I.R6,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IV.I.R7,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Risk Management,Gear position in an amphibious airplane.,n/a-class,,
+CA.IV.I.S1,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.IV.I.S2,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Make radio calls as appropriate.,n/a-class,,
+CA.IV.I.S3,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Position flight controls and configure the aircraft for the existing conditions.,n/a-class,,
+CA.IV.I.S4,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,"Clear the area, select appropriate takeoff path considering surface hazards or vessels and surface conditions.",n/a-class,,
+CA.IV.I.S4a,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,"a. Retract the water rudders, as appropriate",n/a-class,,
+CA.IV.I.S4b,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,b. Advance the throttle smoothly to takeoff power and confirm proper engine and flight instrument indications prior to rotation,n/a-class,,
+CA.IV.I.S5,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,[Archived],archived,,
+CA.IV.I.S6,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,"Establish and maintain an appropriate planing attitude, directional control, and correct for porpoising, skipping, and increase in water drag.",n/a-class,,
+CA.IV.I.S7,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Avoid excessive water spray on the propeller(s).,n/a-class,,
+CA.IV.I.S8,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Use appropriate techniques to lift seaplane from the water considering surface conditions.,n/a-class,,
+CA.IV.I.S9,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Establish proper attitude/airspeed and accelerate to VY ±5 knots during the climb.,n/a-class,,
+CA.IV.I.S10,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Configure the airplane after a positive rate of climb has been verified or in accordance with airplane manufacturer’s instructions.,n/a-class,,
+CA.IV.I.S11,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Maintain VY ±5 knots to a safe maneuvering altitude.,n/a-class,,
+CA.IV.I.S12,IV,I,"Glassy Water Takeoff and Climb (ASES, AMES)",Skill,Maintain directional control throughout takeoff and climb.,n/a-class,,
+CA.IV.J.K1,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Knowledge,"A stabilized approach, including energy management concepts.",n/a-class,,
+CA.IV.J.K2,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Knowledge,"Effects of atmospheric conditions, including wind, on approach and landing performance.",n/a-class,,
+CA.IV.J.K3,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Knowledge,When and why glassy water techniques are used.,n/a-class,,
+CA.IV.J.K4,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Knowledge,How a glassy water approach and landing is executed.,n/a-class,,
+CA.IV.J.R1,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Risk Management,"Selection of approach path and touchdown area based on pilot capability, airplane performance and limitations, and available distance.",n/a-class,,
+CA.IV.J.R2,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Risk Management,Water surface/condition.,n/a-class,,
+CA.IV.J.R3,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Risk Management,Planning for a go-around and rejected landing.,n/a-class,,
+CA.IV.J.R4,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.IV.J.R5,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.IV.J.R6,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IV.J.R7,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Risk Management,Gear position in an amphibious airplane.,n/a-class,,
+CA.IV.J.S1,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.IV.J.S2,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,Make radio calls as appropriate.,n/a-class,,
+CA.IV.J.S3,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,Scan the landing area for traffic and obstructions.,n/a-class,,
+CA.IV.J.S4,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,"Select a proper approach and landing path considering the landing surface, visual attitude references, water depth, and collision hazards.",n/a-class,,
+CA.IV.J.S5,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,"Establish the recommended approach and landing configuration, airspeed, and trim, and adjust pitch attitude and power as required to maintain a stabilized approach.",n/a-class,,
+CA.IV.J.S6,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,"Maintain manufacturer’s published approach airspeed or in its absence not more than 1.3 VSO, ±5 knots.",n/a-class,,
+CA.IV.J.S7,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,"Make smooth, timely, and correct power and control adjustments to maintain proper pitch attitude and rate of descent to touchdown.",n/a-class,,
+CA.IV.J.S8,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,"Contact the water in a proper pitch attitude, and slow to idle taxi speed.",n/a-class,,
+CA.IV.J.S9,IV,J,"Glassy Water Approach and Landing (ASES, AMES)",Skill,Maintain directional control throughout the approach and landing.,n/a-class,,
+CA.IV.K.K1,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Knowledge,"Effects of atmospheric conditions, including wind, on takeoff and climb performance.",n/a-class,,
+CA.IV.K.K2,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Knowledge,Best angle of climb speed (VX) and best rate of climb speed (VY).,n/a-class,,
+CA.IV.K.K3,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Knowledge,Appropriate airplane configuration.,n/a-class,,
+CA.IV.K.K4,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Knowledge,Appropriate use of rough water takeoff and climb technique.,n/a-class,,
+CA.IV.K.R1,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,"Selection of takeoff path based on pilot capability, airplane performance and limitations, available distance, and wind.",n/a-class,,
+CA.IV.K.R2,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,Effects of:,n/a-class,,
+CA.IV.K.R2a,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,a. Crosswind,n/a-class,,
+CA.IV.K.R2b,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,b. Windshear,n/a-class,,
+CA.IV.K.R2c,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,c. Tailwind,n/a-class,,
+CA.IV.K.R2d,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,d. Wake turbulence,n/a-class,,
+CA.IV.K.R2e,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,e. Water surface/condition,n/a-class,,
+CA.IV.K.R3,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,"Abnormal operations, including planning for:",n/a-class,,
+CA.IV.K.R3a,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,a. Rejected takeoff,n/a-class,,
+CA.IV.K.R3b,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,b. Potential engine failure in takeoff/climb phase of flight,n/a-class,,
+CA.IV.K.R4,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.IV.K.R5,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.IV.K.R6,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IV.K.R7,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Risk Management,Gear position in an amphibious airplane.,n/a-class,,
+CA.IV.K.S1,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.IV.K.S2,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Make radio calls as appropriate.,n/a-class,,
+CA.IV.K.S3,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Verify assigned/correct takeoff path.,n/a-class,,
+CA.IV.K.S4,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Determine wind direction with or without visible wind direction indicators.,n/a-class,,
+CA.IV.K.S5,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Position flight controls and configure the airplane for the existing conditions.,n/a-class,,
+CA.IV.K.S6,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,"Clear the area, select an appropriate takeoff path considering wind, swells, surface hazards, or vessels.",n/a-class,,
+CA.IV.K.S6a,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,"a. Retract the water rudders, as appropriate",n/a-class,,
+CA.IV.K.S6b,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,b. Advance the throttle smoothly to takeoff power and confirm proper engine and flight instrument indications prior to rotation,n/a-class,,
+CA.IV.K.S7,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,[Archived],archived,,
+CA.IV.K.S8,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,"Establish and maintain an appropriate planing attitude, directional control, and correct for porpoising, skipping, and increase in water drag.",n/a-class,,
+CA.IV.K.S9,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Avoid excessive water spray on the propeller(s).,n/a-class,,
+CA.IV.K.S10,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Lift off at minimum airspeed and accelerate to VY ±5 knots before leaving ground effect.,n/a-class,,
+CA.IV.K.S11,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Configure the airplane after a positive rate of climb has been verified or in accordance with airplane manufacturer’s instructions.,n/a-class,,
+CA.IV.K.S12,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Maintain VY ±5 knots to a safe maneuvering altitude.,n/a-class,,
+CA.IV.K.S13,IV,K,"Rough Water Takeoff and Climb (ASES, AMES)",Skill,Maintain directional control and proper wind-drift correction throughout takeoff and climb.,n/a-class,,
+CA.IV.L.K1,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Knowledge,"A stabilized approach, including energy management concepts.",n/a-class,,
+CA.IV.L.K2,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Knowledge,"Effects of atmospheric conditions, including wind, on approach and landing performance.",n/a-class,,
+CA.IV.L.K3,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Knowledge,Wind correction techniques on approach and landing.,n/a-class,,
+CA.IV.L.K4,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Knowledge,When and why rough water techniques are used.,n/a-class,,
+CA.IV.L.K5,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Knowledge,How to perform a proper rough water approach and landing.,n/a-class,,
+CA.IV.L.R1,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,"Selection of approach path and touchdown area based on pilot capability, airplane performance and limitations, available distance, and wind.",n/a-class,,
+CA.IV.L.R2,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,Effects of:,n/a-class,,
+CA.IV.L.R2a,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,a. Crosswind,n/a-class,,
+CA.IV.L.R2b,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,b. Windshear,n/a-class,,
+CA.IV.L.R2c,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,c. Tailwind,n/a-class,,
+CA.IV.L.R2d,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,d. Wake turbulence,n/a-class,,
+CA.IV.L.R2e,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,e. Water surface/condition,n/a-class,,
+CA.IV.L.R3,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,Planning for a go-around and rejected landing.,n/a-class,,
+CA.IV.L.R4,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.IV.L.R5,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.IV.L.R6,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IV.L.R7,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Risk Management,Gear position in an amphibious airplane.,n/a-class,,
+CA.IV.L.S1,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.IV.L.S2,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,Make radio calls as appropriate.,n/a-class,,
+CA.IV.L.S3,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,Ensure the airplane is aligned with the correct/assigned waterway.,n/a-class,,
+CA.IV.L.S4,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,Scan the landing area for traffic and obstructions.,n/a-class,,
+CA.IV.L.S5,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,"Select and aim for a suitable touchdown point considering the wind conditions, landing surface, and obstructions.",n/a-class,,
+CA.IV.L.S6,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,"Establish the recommended approach and landing configuration, airspeed, and trim, and adjust pitch attitude and power as required to maintain a stabilized approach.",n/a-class,,
+CA.IV.L.S7,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,"Maintain manufacturer’s published approach airspeed or in its absence not more than 1.3 times the stalling speed or the minimum steady flight speed in the landing configuration (VSO), ±5 knots with gust factor applied.",n/a-class,,
+CA.IV.L.S8,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,Maintain directional control and appropriate crosswind correction throughout the approach and landing.,n/a-class,,
+CA.IV.L.S9,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,"Make smooth, timely, and correct power and control adjustments to maintain proper pitch attitude and rate of descent to touchdown.",n/a-class,,
+CA.IV.L.S10,IV,L,"Rough Water Approach and Landing (ASES, AMES)",Skill,"Contact the water in a proper pitch attitude, considering the type of rough water.",n/a-class,,
+CA.IV.M.K1,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Knowledge,"A stabilized approach, including energy management concepts.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.K2,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Knowledge,"Effects of atmospheric conditions, including wind, on approach and landing.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.K3,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Knowledge,Wind correction techniques on approach and landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.K4,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Knowledge,Purpose of power-off accuracy approach.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R1,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,"Selection of runway/landing surface, approach path, and touchdown area based on pilot capability, aircraft performance and limitations, available distance, and wind.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R2,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,Effects of:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R2a,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,a. Crosswind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R2b,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,b. Windshear,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R2c,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,c. Tailwind,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R2d,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,d. Wake turbulence,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R2e,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,e. Landing surface/condition,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R3,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,Planning for:,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R3a,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,a. Rejected landing and go-around,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R3b,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,b. Land and hold short operations (LAHSO),required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R4,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R5,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R6,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.R7,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Risk Management,"Forward slip operations, including fuel flowage, tail stalls with flaps, and airspeed control.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.S1,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Skill,Complete the appropriate checklist(s).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.S2,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Skill,Make radio calls as appropriate.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.S3,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Skill,"Plan and follow a flightpath to the selected landing area considering altitude, wind, terrain, and obstructions.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.S4,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Skill,"Select the most suitable touchdown point based on wind, landing surface, obstructions, and aircraft limitations.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.S5,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Skill,"Position airplane on downwind leg, parallel to landing runway.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.S6,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Skill,Correctly configure the airplane.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.S7,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Skill,"As necessary, correlate crosswind with direction of forward slip and transition to side slip before touchdown.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.M.S8,IV,M,"Power-Off 180° Accuracy Approach and Landing (ASEL, ASES)",Skill,"Touch down at a proper pitch attitude, within 200 feet beyond or on the specified point with no side drift and with the airplane’s longitudinal axis aligned with and over the runway centerline or landing path, as applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.K1,IV,N,Go-Around/Rejected Landing,Knowledge,"A stabilized approach, including energy management concepts.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.K2,IV,N,Go-Around/Rejected Landing,Knowledge,"Effects of atmospheric conditions, including wind and density altitude, on a go-around or rejected landing.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.K3,IV,N,Go-Around/Rejected Landing,Knowledge,Wind correction techniques on takeoff/departure and approach/landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.K4,IV,N,Go-Around/Rejected Landing,Knowledge,"Go-around/rejected landing procedures, the importance of a timely decision, and appropriate airspeeds for the maneuver.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R1,IV,N,Go-Around/Rejected Landing,Risk Management,Delayed recognition of the need for a go-around/rejected landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R2,IV,N,Go-Around/Rejected Landing,Risk Management,Delayed performance of a go-around at low altitude.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R3,IV,N,Go-Around/Rejected Landing,Risk Management,Power application.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R4,IV,N,Go-Around/Rejected Landing,Risk Management,Configuring the airplane.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R5,IV,N,Go-Around/Rejected Landing,Risk Management,Collision hazards.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R6,IV,N,Go-Around/Rejected Landing,Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R7,IV,N,Go-Around/Rejected Landing,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R8,IV,N,Go-Around/Rejected Landing,Risk Management,Runway incursion.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.R9,IV,N,Go-Around/Rejected Landing,Risk Management,Managing a go-around/rejected landing after accepting a LAHSO clearance.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S1,IV,N,Go-Around/Rejected Landing,Skill,Complete the appropriate checklist(s).,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S2,IV,N,Go-Around/Rejected Landing,Skill,Make radio calls as appropriate.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S3,IV,N,Go-Around/Rejected Landing,Skill,Make a timely decision to discontinue the approach to landing.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S4,IV,N,Go-Around/Rejected Landing,Skill,Apply takeoff power immediately and transition to climb pitch attitude for VX or VY as appropriate ±5 knots.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S5,IV,N,Go-Around/Rejected Landing,Skill,Configure the airplane after a positive rate of climb has been verified or in accordance with airplane manufacturer’s instructions.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S6,IV,N,Go-Around/Rejected Landing,Skill,Maneuver to the side of the runway/landing area when necessary to clear and avoid conflicting traffic.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S7,IV,N,Go-Around/Rejected Landing,Skill,Maintain VY ±5 knots to a safe maneuvering altitude.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S8,IV,N,Go-Around/Rejected Landing,Skill,Maintain directional control and proper wind-drift correction throughout the climb.,required,CG05,G16;G17;G18;G19;G20
+CA.IV.N.S9,IV,N,Go-Around/Rejected Landing,Skill,"Use runway incursion avoidance procedures, if applicable.",required,CG05,G16;G17;G18;G19;G20
+CA.V.A.K1,V,A,Steep Turns,Knowledge,How to conduct a proper steep turn.,required,CG06,G21
+CA.V.A.K2,V,A,Steep Turns,Knowledge,"Aerodynamics associated with steep turns, including:",required,CG06,G21
+CA.V.A.K2a,V,A,Steep Turns,Knowledge,a. Maintaining coordinated flight,required,CG06,G21
+CA.V.A.K2b,V,A,Steep Turns,Knowledge,b. Overbanking tendencies,required,CG06,G21
+CA.V.A.K2c,V,A,Steep Turns,Knowledge,"c. Maneuvering speed, including the impact of weight changes",required,CG06,G21
+CA.V.A.K2d,V,A,Steep Turns,Knowledge,d. Load factor and accelerated stalls,required,CG06,G21
+CA.V.A.K2e,V,A,Steep Turns,Knowledge,e. Rate and radius of turn,required,CG06,G21
+CA.V.A.R1,V,A,Steep Turns,Risk Management,Division of attention between aircraft control and orientation.,required,CG06,G21
+CA.V.A.R2,V,A,Steep Turns,Risk Management,Collision hazards.,required,CG06,G21
+CA.V.A.R3,V,A,Steep Turns,Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG06,G21
+CA.V.A.R4,V,A,Steep Turns,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG06,G21
+CA.V.A.R5,V,A,Steep Turns,Risk Management,Uncoordinated flight.,required,CG06,G21
+CA.V.A.S1,V,A,Steep Turns,Skill,Clear the area.,required,CG06,G21
+CA.V.A.S2,V,A,Steep Turns,Skill,"Establish the manufacturer's recommended airspeed; or if one is not available, an airspeed not to exceed maneuvering speed (VA).",required,CG06,G21
+CA.V.A.S3,V,A,Steep Turns,Skill,Roll into a coordinated 360° steep turn with approximately a 50° bank.,required,CG06,G21
+CA.V.A.S4,V,A,Steep Turns,Skill,Perform the Task in the opposite direction.,required,CG06,G21
+CA.V.A.S5,V,A,Steep Turns,Skill,"Maintain the entry altitude ±100 feet, airspeed ±10 knots, bank ±5°, and roll out on the entry heading ±10°.",required,CG06,G21
+CA.V.B.K1,V,B,"Steep Spiral (ASEL, ASES)",Knowledge,Relationship to emergency landing procedures.,required,CG06,G21
+CA.V.B.K2,V,B,"Steep Spiral (ASEL, ASES)",Knowledge,Maintaining a constant radius about a point.,required,CG06,G21
+CA.V.B.K3,V,B,"Steep Spiral (ASEL, ASES)",Knowledge,Effects of wind on ground track and relation to a ground reference.,required,CG06,G21
+CA.V.B.R1,V,B,"Steep Spiral (ASEL, ASES)",Risk Management,Division of attention between aircraft control and orientation.,required,CG06,G21
+CA.V.B.R2,V,B,"Steep Spiral (ASEL, ASES)",Risk Management,Collision hazards.,required,CG06,G21
+CA.V.B.R3,V,B,"Steep Spiral (ASEL, ASES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG06,G21
+CA.V.B.R4,V,B,"Steep Spiral (ASEL, ASES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG06,G21
+CA.V.B.R5,V,B,"Steep Spiral (ASEL, ASES)",Risk Management,Uncoordinated flight.,required,CG06,G21
+CA.V.B.R6,V,B,"Steep Spiral (ASEL, ASES)",Risk Management,Effects of wind.,required,CG06,G21
+CA.V.B.R7,V,B,"Steep Spiral (ASEL, ASES)",Risk Management,Airframe or airspeed limitations.,required,CG06,G21
+CA.V.B.S1,V,B,"Steep Spiral (ASEL, ASES)",Skill,Clear the area.,required,CG06,G21
+CA.V.B.S2,V,B,"Steep Spiral (ASEL, ASES)",Skill,"Select an altitude sufficient to continue through a series of at least three, 360° turns.",required,CG06,G21
+CA.V.B.S3,V,B,"Steep Spiral (ASEL, ASES)",Skill,"Establish and maintain a steep spiral, not to exceed 60° angle of bank, to maintain a constant radius about a suitable ground reference point.",required,CG06,G21
+CA.V.B.S4,V,B,"Steep Spiral (ASEL, ASES)",Skill,Apply wind-drift correction to track a constant radius circle around selected reference point with bank not to exceed 60° a steepest point in turn.,required,CG06,G21
+CA.V.B.S5,V,B,"Steep Spiral (ASEL, ASES)",Skill,"Divide attention between airplane control, traffic avoidance and the ground track while maintaining coordinated flight.",required,CG06,G21
+CA.V.B.S6,V,B,"Steep Spiral (ASEL, ASES)",Skill,"Maintain the specified airspeed, ±10 knots and roll out toward an object or specified heading, ±10°, and complete the maneuver no lower than 1,500 feet above ground level (AGL).",required,CG06,G21
+CA.V.C.K1,V,C,"Chandelles (ASEL, ASES)",Knowledge,How to conduct proper chandelles.,required,CG06,G21
+CA.V.C.K2,V,C,"Chandelles (ASEL, ASES)",Knowledge,"Aerodynamics associated with chandelles, including:",required,CG06,G21
+CA.V.C.K2a,V,C,"Chandelles (ASEL, ASES)",Knowledge,a. Maintaining coordinated flight,required,CG06,G21
+CA.V.C.K2b,V,C,"Chandelles (ASEL, ASES)",Knowledge,b. Overbanking tendencies,required,CG06,G21
+CA.V.C.K2c,V,C,"Chandelles (ASEL, ASES)",Knowledge,"c. Maneuvering speed, including the impact of weight changes",required,CG06,G21
+CA.V.C.K2d,V,C,"Chandelles (ASEL, ASES)",Knowledge,d. Accelerated stalls,required,CG06,G21
+CA.V.C.K3,V,C,"Chandelles (ASEL, ASES)",Knowledge,Appropriate airplane configuration for maximum performance climb.,required,CG06,G21
+CA.V.C.K4,V,C,"Chandelles (ASEL, ASES)",Knowledge,Proper pitch control required for continuously decreasing airspeed.,required,CG06,G21
+CA.V.C.R1,V,C,"Chandelles (ASEL, ASES)",Risk Management,Division of attention between aircraft control and orientation.,required,CG06,G21
+CA.V.C.R2,V,C,"Chandelles (ASEL, ASES)",Risk Management,Collision hazards.,required,CG06,G21
+CA.V.C.R3,V,C,"Chandelles (ASEL, ASES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG06,G21
+CA.V.C.R4,V,C,"Chandelles (ASEL, ASES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG06,G21
+CA.V.C.R5,V,C,"Chandelles (ASEL, ASES)",Risk Management,Uncoordinated flight.,required,CG06,G21
+CA.V.C.R6,V,C,"Chandelles (ASEL, ASES)",Risk Management,Energy management.,required,CG06,G21
+CA.V.C.R7,V,C,"Chandelles (ASEL, ASES)",Risk Management,Rate and radius of turn with confined area operations.,required,CG06,G21
+CA.V.C.S1,V,C,"Chandelles (ASEL, ASES)",Skill,Clear the area.,required,CG06,G21
+CA.V.C.S2,V,C,"Chandelles (ASEL, ASES)",Skill,"Select an altitude that allows the maneuver to be performed no lower than 1,500 feet above ground level (AGL).",required,CG06,G21
+CA.V.C.S3,V,C,"Chandelles (ASEL, ASES)",Skill,"Establish the appropriate entry configuration, power, and airspeed.",required,CG06,G21
+CA.V.C.S4,V,C,"Chandelles (ASEL, ASES)",Skill,Establish the angle of bank at approximately 30°.,required,CG06,G21
+CA.V.C.S5,V,C,"Chandelles (ASEL, ASES)",Skill,"Simultaneously apply power and pitch to maintain a smooth, coordinated climbing turn, in either direction, to the 90° point, with a constant bank and continuously decreasing airspeed.",required,CG06,G21
+CA.V.C.S6,V,C,"Chandelles (ASEL, ASES)",Skill,Begin a coordinated constant rate rollout from the 90° point to the 180° point maintaining power and a constant pitch attitude.,required,CG06,G21
+CA.V.C.S7,V,C,"Chandelles (ASEL, ASES)",Skill,"Complete rollout at the 180° point, ±10° just above a stall airspeed, and maintaining that airspeed momentarily avoiding a stall.",required,CG06,G21
+CA.V.C.S8,V,C,"Chandelles (ASEL, ASES)",Skill,Resume a straight-and-level flight with minimum loss of altitude.,required,CG06,G21
+CA.V.D.K1,V,D,"Lazy Eights (ASEL, ASES)",Knowledge,How to conduct proper lazy eights.,required,CG06,G21
+CA.V.D.K2,V,D,"Lazy Eights (ASEL, ASES)",Knowledge,"Aerodynamics associated with lazy eights, including how to maintain coordinated flight.",required,CG06,G21
+CA.V.D.K3,V,D,"Lazy Eights (ASEL, ASES)",Knowledge,Performance and airspeed limitations.,required,CG06,G21
+CA.V.D.K4,V,D,"Lazy Eights (ASEL, ASES)",Knowledge,Phases of the lazy eight maneuver from entry to recovery.,required,CG06,G21
+CA.V.D.R1,V,D,"Lazy Eights (ASEL, ASES)",Risk Management,Division of attention between aircraft control and orientation.,required,CG06,G21
+CA.V.D.R2,V,D,"Lazy Eights (ASEL, ASES)",Risk Management,Collision hazards.,required,CG06,G21
+CA.V.D.R3,V,D,"Lazy Eights (ASEL, ASES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG06,G21
+CA.V.D.R4,V,D,"Lazy Eights (ASEL, ASES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG06,G21
+CA.V.D.R5,V,D,"Lazy Eights (ASEL, ASES)",Risk Management,Uncoordinated flight.,required,CG06,G21
+CA.V.D.R6,V,D,"Lazy Eights (ASEL, ASES)",Risk Management,Energy management.,required,CG06,G21
+CA.V.D.R7,V,D,"Lazy Eights (ASEL, ASES)",Risk Management,Accelerated stalls.,required,CG06,G21
+CA.V.D.S1,V,D,"Lazy Eights (ASEL, ASES)",Skill,Clear the area.,required,CG06,G21
+CA.V.D.S2,V,D,"Lazy Eights (ASEL, ASES)",Skill,"Select an altitude that allows the maneuver to be performed no lower than 1,500 feet above ground level (AGL).",required,CG06,G21
+CA.V.D.S3,V,D,"Lazy Eights (ASEL, ASES)",Skill,"Establish the recommended entry configuration, power, and airspeed.",required,CG06,G21
+CA.V.D.S4,V,D,"Lazy Eights (ASEL, ASES)",Skill,Maintain coordinated flight throughout the maneuver.,required,CG06,G21
+CA.V.D.S5,V,D,"Lazy Eights (ASEL, ASES)",Skill,Complete the maneuver in accordance with the following:,required,CG06,G21
+CA.V.D.S5a,V,D,"Lazy Eights (ASEL, ASES)",Skill,a. Approximately 30° bank at the steepest point,required,CG06,G21
+CA.V.D.S5b,V,D,"Lazy Eights (ASEL, ASES)",Skill,b. Constant change of pitch and roll rate and airspeed,required,CG06,G21
+CA.V.D.S5c,V,D,"Lazy Eights (ASEL, ASES)",Skill,"c. Altitude at 180° point, ±100 feet from entry altitude",required,CG06,G21
+CA.V.D.S5d,V,D,"Lazy Eights (ASEL, ASES)",Skill,"d. Airspeed at the 180° point, ±10 knots from entry airspeed",required,CG06,G21
+CA.V.D.S5e,V,D,"Lazy Eights (ASEL, ASES)",Skill,"e. Heading at the 180° point, ±10°",required,CG06,G21
+CA.V.D.S6,V,D,"Lazy Eights (ASEL, ASES)",Skill,"Continue the maneuver through the number of symmetrical loops specified, then resume straight-and- level flight.",required,CG06,G21
+CA.V.E.K1,V,E,"Eights on Pylons (ASEL, ASES)",Knowledge,Purpose of eights on pylons.,required,CG06,G21
+CA.V.E.K2,V,E,"Eights on Pylons (ASEL, ASES)",Knowledge,"Aerodynamics associated with the eights on pylons, including coordinated and uncoordinated flight.",required,CG06,G21
+CA.V.E.K3,V,E,"Eights on Pylons (ASEL, ASES)",Knowledge,Pivotal altitude and factors that affect it.,required,CG06,G21
+CA.V.E.K4,V,E,"Eights on Pylons (ASEL, ASES)",Knowledge,Effect of wind on ground track.,required,CG06,G21
+CA.V.E.K5,V,E,"Eights on Pylons (ASEL, ASES)",Knowledge,Phases of the eights on pylons maneuver from entry to recovery.,required,CG06,G21
+CA.V.E.R1,V,E,"Eights on Pylons (ASEL, ASES)",Risk Management,Division of attention between aircraft control and orientation.,required,CG06,G21
+CA.V.E.R2,V,E,"Eights on Pylons (ASEL, ASES)",Risk Management,Collision hazards.,required,CG06,G21
+CA.V.E.R3,V,E,"Eights on Pylons (ASEL, ASES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG06,G21
+CA.V.E.R4,V,E,"Eights on Pylons (ASEL, ASES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG06,G21
+CA.V.E.R5,V,E,"Eights on Pylons (ASEL, ASES)",Risk Management,Uncoordinated flight.,required,CG06,G21
+CA.V.E.R6,V,E,"Eights on Pylons (ASEL, ASES)",Risk Management,Energy management.,required,CG06,G21
+CA.V.E.R7,V,E,"Eights on Pylons (ASEL, ASES)",Risk Management,Emergency landing considerations.,required,CG06,G21
+CA.V.E.S1,V,E,"Eights on Pylons (ASEL, ASES)",Skill,Clear the area.,required,CG06,G21
+CA.V.E.S2,V,E,"Eights on Pylons (ASEL, ASES)",Skill,Determine the approximate pivotal altitude.,required,CG06,G21
+CA.V.E.S3,V,E,"Eights on Pylons (ASEL, ASES)",Skill,Select suitable pylons that permits straight-and-level flight between the pylons.,required,CG06,G21
+CA.V.E.S4,V,E,"Eights on Pylons (ASEL, ASES)",Skill,Enter the maneuver in the correct direction and position using an appropriate altitude and airspeed.,required,CG06,G21
+CA.V.E.S5,V,E,"Eights on Pylons (ASEL, ASES)",Skill,"Establish the correct bank angle for the conditions, not to exceed 40°.",required,CG06,G21
+CA.V.E.S6,V,E,"Eights on Pylons (ASEL, ASES)",Skill,Apply smooth and continuous corrections so that the line-of-sight reference line remains on the pylon.,required,CG06,G21
+CA.V.E.S7,V,E,"Eights on Pylons (ASEL, ASES)",Skill,"Divide attention between accurate, coordinated airplane control and outside visual references.",required,CG06,G21
+CA.V.E.S8,V,E,"Eights on Pylons (ASEL, ASES)",Skill,"Maintain pylon position using appropriate pivotal altitude, avoiding slips and skids.",required,CG06,G21
+CA.VI.A.K1,VI,A,Pilotage and Dead Reckoning,Knowledge,Pilotage and dead reckoning.,required,CG07,G10;G11
+CA.VI.A.K2,VI,A,Pilotage and Dead Reckoning,Knowledge,Magnetic compass errors.,required,CG07,G10;G11
+CA.VI.A.K3,VI,A,Pilotage and Dead Reckoning,Knowledge,Topography.,required,CG07,G10;G11
+CA.VI.A.K4,VI,A,Pilotage and Dead Reckoning,Knowledge,Selection of appropriate:,required,CG07,G10;G11
+CA.VI.A.K4a,VI,A,Pilotage and Dead Reckoning,Knowledge,a. Route,required,CG07,G10;G11
+CA.VI.A.K4b,VI,A,Pilotage and Dead Reckoning,Knowledge,b. Altitude(s),required,CG07,G10;G11
+CA.VI.A.K4c,VI,A,Pilotage and Dead Reckoning,Knowledge,c. Checkpoints,required,CG07,G10;G11
+CA.VI.A.K5,VI,A,Pilotage and Dead Reckoning,Knowledge,"Plotting a course, including:",required,CG07,G10;G11
+CA.VI.A.K5a,VI,A,Pilotage and Dead Reckoning,Knowledge,"a. Determining heading, speed, and course",required,CG07,G10;G11
+CA.VI.A.K5b,VI,A,Pilotage and Dead Reckoning,Knowledge,b. Wind correction angle,required,CG07,G10;G11
+CA.VI.A.K5c,VI,A,Pilotage and Dead Reckoning,Knowledge,"c. Estimating time, speed, and distance",required,CG07,G10;G11
+CA.VI.A.K5d,VI,A,Pilotage and Dead Reckoning,Knowledge,d. True airspeed and density altitude,required,CG07,G10;G11
+CA.VI.A.K6,VI,A,Pilotage and Dead Reckoning,Knowledge,Power setting selection.,required,CG07,G10;G11
+CA.VI.A.K7,VI,A,Pilotage and Dead Reckoning,Knowledge,Planned calculations versus actual results and required corrections.,required,CG07,G10;G11
+CA.VI.A.R1,VI,A,Pilotage and Dead Reckoning,Risk Management,Collision hazards.,required,CG07,G10;G11
+CA.VI.A.R2,VI,A,Pilotage and Dead Reckoning,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG07,G10;G11
+CA.VI.A.R3,VI,A,Pilotage and Dead Reckoning,Risk Management,"Unplanned fuel/power consumption, if applicable.",required,CG07,G10;G11
+CA.VI.A.S1,VI,A,Pilotage and Dead Reckoning,Skill,Prepare and use a flight log.,required,CG07,G10;G11
+CA.VI.A.S2,VI,A,Pilotage and Dead Reckoning,Skill,Navigate by pilotage.,required,CG07,G10;G11
+CA.VI.A.S3,VI,A,Pilotage and Dead Reckoning,Skill,"Navigate by means of pre-computed headings, groundspeeds, elapsed time, and reference to landmarks or checkpoints.",required,CG07,G10;G11
+CA.VI.A.S4,VI,A,Pilotage and Dead Reckoning,Skill,"Use the magnetic direction indicator in navigation, including turns to headings.",required,CG07,G10;G11
+CA.VI.A.S5,VI,A,Pilotage and Dead Reckoning,Skill,Verify position within two nautical miles of the flight-planned route.,required,CG07,G10;G11
+CA.VI.A.S6,VI,A,Pilotage and Dead Reckoning,Skill,Arrive at the en route checkpoints within three minutes of the initial or revised estimated time of arrival (ETA) and provide a destination estimate.,required,CG07,G10;G11
+CA.VI.A.S7,VI,A,Pilotage and Dead Reckoning,Skill,"Maintain the selected altitude, ±100 feet and heading, ±10°.",required,CG07,G10;G11
+CA.VI.B.K1,VI,B,Navigation Systems and Radar Services,Knowledge,"Ground-based navigation (identification, orientation, course determination, equipment, tests, regulations, interference, appropriate use of navigation data, and signal integrity).",required,CG07,G10;G11
+CA.VI.B.K2,VI,B,Navigation Systems and Radar Services,Knowledge,"Satellite-based navigation (e.g., equipment, regulations, authorized use of databases, and Receiver Autonomous Integrity Monitoring (RAIM)).",required,CG07,G10;G11
+CA.VI.B.K3,VI,B,Navigation Systems and Radar Services,Knowledge,"Radar assistance to visual flight rules (VFR) aircraft (e.g., operations, equipment, available services, traffic advisories).",required,CG07,G10;G11
+CA.VI.B.K4,VI,B,Navigation Systems and Radar Services,Knowledge,"Transponder (Mode(s) A, C, and S) and Automatic Dependent Surveillance-Broadcast (ADS-B).",required,CG07,G10;G11
+CA.VI.B.R1,VI,B,Navigation Systems and Radar Services,Risk Management,Management of automated navigation and autoflight systems.,required,CG07,G10;G11
+CA.VI.B.R2,VI,B,Navigation Systems and Radar Services,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG07,G10;G11
+CA.VI.B.R3,VI,B,Navigation Systems and Radar Services,Risk Management,Limitations of the navigation system in use.,required,CG07,G10;G11
+CA.VI.B.R4,VI,B,Navigation Systems and Radar Services,Risk Management,Loss of a navigation signal.,required,CG07,G10;G11
+CA.VI.B.R5,VI,B,Navigation Systems and Radar Services,Risk Management,"Use of an electronic flight bag (EFB), if used.",required,CG07,G10;G11
+CA.VI.B.S1,VI,B,Navigation Systems and Radar Services,Skill,Use an airborne electronic navigation system.,required,CG07,G10;G11
+CA.VI.B.S2,VI,B,Navigation Systems and Radar Services,Skill,Determine the airplane’s position using the navigation system.,required,CG07,G10;G11
+CA.VI.B.S3,VI,B,Navigation Systems and Radar Services,Skill,"Intercept and track a given course, radial, or bearing.",required,CG07,G10;G11
+CA.VI.B.S4,VI,B,Navigation Systems and Radar Services,Skill,Recognize and describe the indication of station or waypoint passage.,required,CG07,G10;G11
+CA.VI.B.S5,VI,B,Navigation Systems and Radar Services,Skill,"Recognize signal loss or interference and take appropriate action, if applicable.",required,CG07,G10;G11
+CA.VI.B.S6,VI,B,Navigation Systems and Radar Services,Skill,Use proper communication procedures when utilizing radar services.,required,CG07,G10;G11
+CA.VI.B.S7,VI,B,Navigation Systems and Radar Services,Skill,"Maintain the appropriate altitude, ±100 feet and heading, ±10°.",required,CG07,G10;G11
+CA.VI.C.K1,VI,C,Diversion,Knowledge,Selecting an alternate destination.,required,CG07,G10;G11
+CA.VI.C.K2,VI,C,Diversion,Knowledge,Situations that require deviations from flight plan or air traffic control (ATC) instructions.,required,CG07,G10;G11
+CA.VI.C.R1,VI,C,Diversion,Risk Management,Collision hazards.,required,CG07,G10;G11
+CA.VI.C.R2,VI,C,Diversion,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG07,G10;G11
+CA.VI.C.R3,VI,C,Diversion,Risk Management,Circumstances that would make diversion prudent.,required,CG07,G10;G11
+CA.VI.C.R4,VI,C,Diversion,Risk Management,Selecting an appropriate airport or seaplane base.,required,CG07,G10;G11
+CA.VI.C.R5,VI,C,Diversion,Risk Management,"Using available resources (e.g., automation, ATC, and flight deck planning aids).",required,CG07,G10;G11
+CA.VI.C.S1,VI,C,Diversion,Skill,Select a suitable destination and route for diversion.,required,CG07,G10;G11
+CA.VI.C.S2,VI,C,Diversion,Skill,"Make a reasonable estimate of heading, groundspeed, arrival time, and fuel required to the “divert to” destination.",required,CG07,G10;G11
+CA.VI.C.S3,VI,C,Diversion,Skill,"Maintain the appropriate altitude, ±100 feet and heading, ±10°.",required,CG07,G10;G11
+CA.VI.C.S4,VI,C,Diversion,Skill,Update/interpret weather in flight.,required,CG07,G10;G11
+CA.VI.C.S5,VI,C,Diversion,Skill,"Use displays of digital weather and aeronautical information, as applicable to maintain situational awareness.",required,CG07,G10;G11
+CA.VI.C.S6,VI,C,Diversion,Skill,Promptly divert toward the destination.,required,CG07,G10;G11
+CA.VI.D.K1,VI,D,Lost Procedures,Knowledge,Methods to determine position.,required,CG07,G10;G11
+CA.VI.D.K2,VI,D,Lost Procedures,Knowledge,"Assistance available if lost (e.g., radar services, communication procedures).",required,CG07,G10;G11
+CA.VI.D.R1,VI,D,Lost Procedures,Risk Management,Collision hazards.,required,CG07,G10;G11
+CA.VI.D.R2,VI,D,Lost Procedures,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG07,G10;G11
+CA.VI.D.R3,VI,D,Lost Procedures,Risk Management,Recording times over waypoints.,required,CG07,G10;G11
+CA.VI.D.R4,VI,D,Lost Procedures,Risk Management,When to seek assistance or declare an emergency in a deteriorating situation.,required,CG07,G10;G11
+CA.VI.D.S1,VI,D,Lost Procedures,Skill,Use an appropriate method to determine position.,required,CG07,G10;G11
+CA.VI.D.S2,VI,D,Lost Procedures,Skill,Maintain an appropriate heading and climb as necessary.,required,CG07,G10;G11
+CA.VI.D.S3,VI,D,Lost Procedures,Skill,Identify prominent landmarks.,required,CG07,G10;G11
+CA.VI.D.S4,VI,D,Lost Procedures,Skill,Use navigation systems/facilities or contact an ATC facility for assistance.,required,CG07,G10;G11
+CA.VI.D.S5,VI,D,Lost Procedures,Skill,Select an appropriate course of action.,required,CG07,G10;G11
+CA.VII.A.K1,VII,A,Maneuvering During Slow Flight,Knowledge,"Aerodynamics associated with slow flight in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",required,CG08,G22
+CA.VII.A.R1,VII,A,Maneuvering During Slow Flight,Risk Management,"Inadvertent slow flight and flight with a stall warning, which could lead to loss of control.",required,CG08,G22
+CA.VII.A.R2,VII,A,Maneuvering During Slow Flight,Risk Management,"Range and limitations of stall warning indicators (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.A.R3,VII,A,Maneuvering During Slow Flight,Risk Management,Uncoordinated flight.,required,CG08,G22
+CA.VII.A.R4,VII,A,Maneuvering During Slow Flight,Risk Management,"Effect of environmental elements on airplane performance (e.g., turbulence, microbursts, and high- density altitude).",required,CG08,G22
+CA.VII.A.R5,VII,A,Maneuvering During Slow Flight,Risk Management,Collision hazards.,required,CG08,G22
+CA.VII.A.R6,VII,A,Maneuvering During Slow Flight,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG08,G22
+CA.VII.A.S1,VII,A,Maneuvering During Slow Flight,Skill,Clear the area.,required,CG08,G22
+CA.VII.A.S2,VII,A,Maneuvering During Slow Flight,Skill,"Select an entry altitude that allows the Task to be completed no lower than 1,500 feet above ground level (AGL) (ASEL, ASES) or 3,000 feet AGL (AMEL, AMES).",required,CG08,G22
+CA.VII.A.S3,VII,A,Maneuvering During Slow Flight,Skill,"Establish and maintain an airspeed at which any further increase in angle of attack, increase in load factor, or reduction in power, would result in a stall warning (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.A.S4,VII,A,Maneuvering During Slow Flight,Skill,"Accomplish coordinated straight-and-level flight, turns, climbs, and descents with the aircraft configured as specified by the evaluator without a stall warning (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.A.S5,VII,A,Maneuvering During Slow Flight,Skill,"Maintain the specified altitude, ±50 feet; specified heading, ±10°; airspeed, +5/-0 knots; and specified angle of bank, ±5°.",required,CG08,G22
+CA.VII.B.K1,VII,B,Power-Off Stalls,Knowledge,"Aerodynamics associated with stalls in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",required,CG08,G22
+CA.VII.B.K2,VII,B,Power-Off Stalls,Knowledge,"Stall characteristics as they relate to airplane design, and recognition impending stall and full stall indications using sight, sound, or feel.",required,CG08,G22
+CA.VII.B.K3,VII,B,Power-Off Stalls,Knowledge,Factors and situations that can lead to a power-off stall and actions that can be taken to prevent it.,required,CG08,G22
+CA.VII.B.K4,VII,B,Power-Off Stalls,Knowledge,Fundamentals of stall recovery.,required,CG08,G22
+CA.VII.B.R1,VII,B,Power-Off Stalls,Risk Management,"Factors and situations that could lead to an inadvertent power-off stall, spin, and loss of control.",required,CG08,G22
+CA.VII.B.R2,VII,B,Power-Off Stalls,Risk Management,"Range and limitations of stall warning indicators (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.B.R3,VII,B,Power-Off Stalls,Risk Management,Stall warning(s) during normal operations.,required,CG08,G22
+CA.VII.B.R4,VII,B,Power-Off Stalls,Risk Management,Stall recovery procedure.,required,CG08,G22
+CA.VII.B.R5,VII,B,Power-Off Stalls,Risk Management,"Secondary stalls, accelerated stalls, and cross-control stalls.",required,CG08,G22
+CA.VII.B.R6,VII,B,Power-Off Stalls,Risk Management,"Effect of environmental elements on airplane performance related to power-off stalls (e.g., turbulence, microbursts, and high-density altitude).",required,CG08,G22
+CA.VII.B.R7,VII,B,Power-Off Stalls,Risk Management,Collision hazards.,required,CG08,G22
+CA.VII.B.R8,VII,B,Power-Off Stalls,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG08,G22
+CA.VII.B.S1,VII,B,Power-Off Stalls,Skill,Clear the area.,required,CG08,G22
+CA.VII.B.S2,VII,B,Power-Off Stalls,Skill,"Select an entry altitude that allows the Task to be completed no lower than 1,500 feet above ground level (AGL) (ASEL, ASES) or 3,000 feet AGL (AMEL, AMES).",required,CG08,G22
+CA.VII.B.S3,VII,B,Power-Off Stalls,Skill,"Configure the airplane in the approach or landing configuration, as specified by the evaluator, and maintain coordinated flight throughout the maneuver.",required,CG08,G22
+CA.VII.B.S4,VII,B,Power-Off Stalls,Skill,Establish a stabilized descent.,required,CG08,G22
+CA.VII.B.S5,VII,B,Power-Off Stalls,Skill,Transition smoothly from the approach or landing attitude to a pitch attitude that induces a stall.,required,CG08,G22
+CA.VII.B.S6,VII,B,Power-Off Stalls,Skill,"Maintain a specified heading, ±10° if in straight flight; maintain a specified angle of bank not to exceed 20°, ±5° if in turning flight, until an impending or full stall occurs, as specified by the evaluator.",required,CG08,G22
+CA.VII.B.S7,VII,B,Power-Off Stalls,Skill,"Acknowledge the cues at the first indication of a stall (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.B.S8,VII,B,Power-Off Stalls,Skill,"Recover at the first indication of a stall or after a full stall has occurred, as specified by the evaluator.",required,CG08,G22
+CA.VII.B.S9,VII,B,Power-Off Stalls,Skill,"Configure the airplane as recommended by the manufacturer, and accelerate to best angle of climb speed (VX) or best rate of climb speed (VY).",required,CG08,G22
+CA.VII.B.S10,VII,B,Power-Off Stalls,Skill,"Return to the altitude, heading, and airspeed specified by the evaluator.",required,CG08,G22
+CA.VII.C.K1,VII,C,Power-On Stalls,Knowledge,"Aerodynamics associated with stalls in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",required,CG08,G22
+CA.VII.C.K2,VII,C,Power-On Stalls,Knowledge,"Stall characteristics as they relate to airplane design, and recognition impending stall and full stall indications using sight, sound, or feel.",required,CG08,G22
+CA.VII.C.K3,VII,C,Power-On Stalls,Knowledge,Factors and situations that can lead to a power-on stall and actions that can be taken to prevent it.,required,CG08,G22
+CA.VII.C.K4,VII,C,Power-On Stalls,Knowledge,Fundamentals of stall recovery.,required,CG08,G22
+CA.VII.C.R1,VII,C,Power-On Stalls,Risk Management,"Factors and situations that could lead to an inadvertent power-on stall, spin, and loss of control.",required,CG08,G22
+CA.VII.C.R2,VII,C,Power-On Stalls,Risk Management,"Range and limitations of stall warning indicators (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.C.R3,VII,C,Power-On Stalls,Risk Management,Stall warning(s) during normal operations.,required,CG08,G22
+CA.VII.C.R4,VII,C,Power-On Stalls,Risk Management,Stall recovery procedure.,required,CG08,G22
+CA.VII.C.R5,VII,C,Power-On Stalls,Risk Management,"Secondary stalls, accelerated stalls, elevator trim stalls, and cross-control stalls.",required,CG08,G22
+CA.VII.C.R6,VII,C,Power-On Stalls,Risk Management,"Effect of environmental elements on airplane performance related to power-on stalls (e.g., turbulence, microbursts, and high-density altitude).",required,CG08,G22
+CA.VII.C.R7,VII,C,Power-On Stalls,Risk Management,Collision hazards.,required,CG08,G22
+CA.VII.C.R8,VII,C,Power-On Stalls,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG08,G22
+CA.VII.C.S1,VII,C,Power-On Stalls,Skill,Clear the area.,required,CG08,G22
+CA.VII.C.S2,VII,C,Power-On Stalls,Skill,"Select an entry altitude that allows the Task to be completed no lower than 1,500 feet above ground level (AGL) (ASEL, ASES) or 3,000 feet AGL (AMEL, AMES).",required,CG08,G22
+CA.VII.C.S3,VII,C,Power-On Stalls,Skill,"Establish the takeoff, departure, or cruise configuration, as specified by the evaluator, and maintain coordinated flight throughout the maneuver.",required,CG08,G22
+CA.VII.C.S4,VII,C,Power-On Stalls,Skill,Set power to no less than 65 percent power.,required,CG08,G22
+CA.VII.C.S5,VII,C,Power-On Stalls,Skill,Transition smoothly from the takeoff or departure attitude to the pitch attitude that induces a stall.,required,CG08,G22
+CA.VII.C.S6,VII,C,Power-On Stalls,Skill,"Maintain a specified heading ±10° if in straight flight; maintain a specified angle of bank not to exceed 20°, ±10° if in turning flight, until an impending or full stall is reached, as specified by the evaluator.",required,CG08,G22
+CA.VII.C.S7,VII,C,Power-On Stalls,Skill,"Acknowledge the cues at the first indication of a stall (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.C.S8,VII,C,Power-On Stalls,Skill,"Recover at the first indication of a stall or after a full stall has occurred, as specified by the evaluator.",required,CG08,G22
+CA.VII.C.S9,VII,C,Power-On Stalls,Skill,"Configure the airplane as recommended by the manufacturer, and accelerate to best angle of climb speed (VX) or best rate of climb speed (VY).",required,CG08,G22
+CA.VII.C.S10,VII,C,Power-On Stalls,Skill,"Return to the altitude, heading, and airspeed specified by the evaluator.",required,CG08,G22
+CA.VII.D.K1,VII,D,Accelerated Stalls,Knowledge,"Aerodynamics associated with accelerated stalls in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",required,CG08,G22
+CA.VII.D.K2,VII,D,Accelerated Stalls,Knowledge,"Stall characteristics as they relate to airplane design, and recognition impending stall and full stall indications using sight, sound, or feel.",required,CG08,G22
+CA.VII.D.K3,VII,D,Accelerated Stalls,Knowledge,Factors leading to an accelerated stall and preventive actions.,required,CG08,G22
+CA.VII.D.K4,VII,D,Accelerated Stalls,Knowledge,Fundamentals of stall recovery.,required,CG08,G22
+CA.VII.D.R1,VII,D,Accelerated Stalls,Risk Management,"Factors and situations that could lead to an inadvertent accelerated stall, spin, and loss of control.",required,CG08,G22
+CA.VII.D.R2,VII,D,Accelerated Stalls,Risk Management,"Range and limitations of stall warning indicators (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.D.R3,VII,D,Accelerated Stalls,Risk Management,Stall warning(s) during normal operations.,required,CG08,G22
+CA.VII.D.R4,VII,D,Accelerated Stalls,Risk Management,Stall recovery procedure.,required,CG08,G22
+CA.VII.D.R5,VII,D,Accelerated Stalls,Risk Management,"Secondary stalls, cross-control stalls, and spins.",required,CG08,G22
+CA.VII.D.R6,VII,D,Accelerated Stalls,Risk Management,"Effect of environmental elements on airplane performance related to accelerated stalls (e.g., turbulence, microbursts, and high-density altitude).",required,CG08,G22
+CA.VII.D.R7,VII,D,Accelerated Stalls,Risk Management,Collision hazards.,required,CG08,G22
+CA.VII.D.R8,VII,D,Accelerated Stalls,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG08,G22
+CA.VII.D.S1,VII,D,Accelerated Stalls,Skill,Clear the area.,required,CG08,G22
+CA.VII.D.S2,VII,D,Accelerated Stalls,Skill,"Select an entry altitude that allows the Task to be completed no lower than 3,000 feet above ground level (AGL).",required,CG08,G22
+CA.VII.D.S3,VII,D,Accelerated Stalls,Skill,Establish the configuration as specified by the evaluator.,required,CG08,G22
+CA.VII.D.S4,VII,D,Accelerated Stalls,Skill,"Set power appropriate for the configuration, such that the airspeed does not exceed the maneuvering speed (VA) or any other applicable Pilot's Operating Handbook (POH)/Airplane Flight Manual (AFM) limitation.",required,CG08,G22
+CA.VII.D.S5,VII,D,Accelerated Stalls,Skill,"Establish and maintain a coordinated turn in a 45° bank, increasing elevator back pressure smoothly and firmly until an impending stall is reached.",required,CG08,G22
+CA.VII.D.S6,VII,D,Accelerated Stalls,Skill,"Acknowledge the cues at the first indication of a stall (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.D.S7,VII,D,Accelerated Stalls,Skill,Execute a stall recovery in accordance with procedures set forth in the Pilot's Operating Handbook (POH)/Flight Manual (FM).,required,CG08,G22
+CA.VII.D.S8,VII,D,Accelerated Stalls,Skill,"Configure the airplane as recommended by the manufacturer, and accelerate to best angle of climb speed (VX) or best rate of climb speed (VY).",required,CG08,G22
+CA.VII.D.S9,VII,D,Accelerated Stalls,Skill,"Return to the altitude, heading, and airspeed specified by the evaluator.",required,CG08,G22
+CA.VII.E.K1,VII,E,Spin Awareness,Knowledge,"Aerodynamics associated with spins in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",required,CG08,G22
+CA.VII.E.K2,VII,E,Spin Awareness,Knowledge,"What causes a spin and how to identify the entry, incipient, and developed phases of a spin.",required,CG08,G22
+CA.VII.E.K3,VII,E,Spin Awareness,Knowledge,Spin recovery procedure.,required,CG08,G22
+CA.VII.E.R1,VII,E,Spin Awareness,Risk Management,Factors and situations that could lead to inadvertent spin and loss of control.,required,CG08,G22
+CA.VII.E.R2,VII,E,Spin Awareness,Risk Management,"Range and limitations of stall warning indicators (e.g., aircraft buffet, stall horn, etc.).",required,CG08,G22
+CA.VII.E.R3,VII,E,Spin Awareness,Risk Management,Spin recovery procedure.,required,CG08,G22
+CA.VII.E.R4,VII,E,Spin Awareness,Risk Management,"Effect of environmental elements on airplane performance related to spins (e.g., turbulence, microbursts, and high-density altitude).",required,CG08,G22
+CA.VII.E.R5,VII,E,Spin Awareness,Risk Management,Collision hazards.,required,CG08,G22
+CA.VII.E.R6,VII,E,Spin Awareness,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG08,G22
+CA.VIII.A.K1,VIII,A,Supplemental Oxygen,Knowledge,Regulatory requirements for supplemental oxygen use by flight crew and passengers.,required,CG04,G12;G13
+CA.VIII.A.K2,VIII,A,Supplemental Oxygen,Knowledge,"Physiological factors, including:",required,CG04,G12;G13
+CA.VIII.A.K2a,VIII,A,Supplemental Oxygen,Knowledge,a. Impairment,required,CG04,G12;G13
+CA.VIII.A.K2b,VIII,A,Supplemental Oxygen,Knowledge,b. Symptoms of hypoxia,required,CG04,G12;G13
+CA.VIII.A.K2c,VIII,A,Supplemental Oxygen,Knowledge,c. Time of useful consciousness (TUC),required,CG04,G12;G13
+CA.VIII.A.K3,VIII,A,Supplemental Oxygen,Knowledge,"Operational factors, including:",required,CG04,G12;G13
+CA.VIII.A.K3a,VIII,A,Supplemental Oxygen,Knowledge,"a. Characteristics, limitations, and applicability of continuous flow, demand, and pressure- demand oxygen systems",required,CG04,G12;G13
+CA.VIII.A.K3b,VIII,A,Supplemental Oxygen,Knowledge,b. Differences between and identification of “aviator’s breathing oxygen” and other types of oxygen,required,CG04,G12;G13
+CA.VIII.A.K3c,VIII,A,Supplemental Oxygen,Knowledge,c. Precautions when using supplemental oxygen systems,required,CG04,G12;G13
+CA.VIII.A.R1,VIII,A,Supplemental Oxygen,Risk Management,High altitude flight.,required,CG04,G12;G13
+CA.VIII.A.R2,VIII,A,Supplemental Oxygen,Risk Management,Use of supplemental oxygen.,required,CG04,G12;G13
+CA.VIII.A.R3,VIII,A,Supplemental Oxygen,Risk Management,Management of compressed gas containers.,required,CG04,G12;G13
+CA.VIII.A.R4,VIII,A,Supplemental Oxygen,Risk Management,Combustion hazards in an oxygen-rich environment.,required,CG04,G12;G13
+CA.VIII.A.S1,VIII,A,Supplemental Oxygen,Skill,Determine the quantity of supplemental oxygen required in a scenario given by the evaluator.,required,CG04,G12;G13
+CA.VIII.A.S2,VIII,A,Supplemental Oxygen,Skill,"Operate or simulate operation of the installed or portable oxygen equipment in the airplane, if installed or available.",required,CG04,G12;G13
+CA.VIII.A.S3,VIII,A,Supplemental Oxygen,Skill,Brief passengers on use of supplemental oxygen equipment in a scenario given by the evaluator.,required,CG04,G12;G13
+CA.VIII.A.S4,VIII,A,Supplemental Oxygen,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,CG04,G12;G13
+CA.VIII.B.K1,VIII,B,Pressurization,Knowledge,"Fundamental concepts of aircraft pressurization system, including failure modes.",required,CG04,G12;G13
+CA.VIII.B.K2,VIII,B,Pressurization,Knowledge,"Physiological factors, including:",required,CG04,G12;G13
+CA.VIII.B.K2a,VIII,B,Pressurization,Knowledge,a. Impairment,required,CG04,G12;G13
+CA.VIII.B.K2b,VIII,B,Pressurization,Knowledge,b. Symptoms of hypoxia,required,CG04,G12;G13
+CA.VIII.B.K2c,VIII,B,Pressurization,Knowledge,c. Time of useful consciousness (TUC),required,CG04,G12;G13
+CA.VIII.B.K2d,VIII,B,Pressurization,Knowledge,d. Effects of rapid decompression on crew and passengers,required,CG04,G12;G13
+CA.VIII.B.R1,VIII,B,Pressurization,Risk Management,High altitude flight.,required,CG04,G12;G13
+CA.VIII.B.R2,VIII,B,Pressurization,Risk Management,"Malfunction of pressurization system, if equipment is installed.",required,CG04,G12;G13
+CA.VIII.B.S1,VIII,B,Pressurization,Skill,"Operate the pressurization system, if equipment is installed.",required,CG04,G12;G13
+CA.VIII.B.S2,VIII,B,Pressurization,Skill,"Respond appropriately to simulated pressurization malfunctions, if equipment is installed.",required,CG04,G12;G13
+CA.VIII.B.S3,VIII,B,Pressurization,Skill,"Brief passengers on use of supplemental oxygen in the case of pressurization malfunction, if equipment is installed.",required,CG04,G12;G13
+CA.VIII.B.S4,VIII,B,Pressurization,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,CG04,G12;G13
+CA.IX.A.K1,IX,A,Emergency Descent,Knowledge,"Situations that would require an emergency descent (e.g., depressurization, smoke, or engine fire).",required,CG09,G24;G26
+CA.IX.A.K2,IX,A,Emergency Descent,Knowledge,Immediate action items and emergency procedures.,required,CG09,G24;G26
+CA.IX.A.K3,IX,A,Emergency Descent,Knowledge,"Airspeed, including airspeed limitations.",required,CG09,G24;G26
+CA.IX.A.K4,IX,A,Emergency Descent,Knowledge,Aircraft performance and limitations.,required,CG09,G24;G26
+CA.IX.A.R1,IX,A,Emergency Descent,Risk Management,"Altitude, wind, terrain, obstructions, gliding distance, and available landing distance considerations.",required,CG09,G24;G26
+CA.IX.A.R2,IX,A,Emergency Descent,Risk Management,Collision hazards.,required,CG09,G24;G26
+CA.IX.A.R3,IX,A,Emergency Descent,Risk Management,Configuring the airplane.,required,CG09,G24;G26
+CA.IX.A.R4,IX,A,Emergency Descent,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG09,G24;G26
+CA.IX.A.S1,IX,A,Emergency Descent,Skill,Clear the area.,required,CG09,G24;G26
+CA.IX.A.S2,IX,A,Emergency Descent,Skill,Establish and maintain the appropriate airspeed and configuration appropriate to the scenario specified by the evaluator and as covered in Pilot's Operating Handbook (POH)/Airplane Flight Manual (AFM) for the emergency descent.,required,CG09,G24;G26
+CA.IX.A.S3,IX,A,Emergency Descent,Skill,"Maintain orientation, divide attention appropriately, and plan and execute a smooth recovery.",required,CG09,G24;G26
+CA.IX.A.S4,IX,A,Emergency Descent,Skill,Use bank angle between 30° and 45° to maintain positive load factors during the descent.,required,CG09,G24;G26
+CA.IX.A.S5,IX,A,Emergency Descent,Skill,"Maintain appropriate airspeed +0/-10 knots, and level off at a specified altitude ±100 feet.",required,CG09,G24;G26
+CA.IX.A.S6,IX,A,Emergency Descent,Skill,Complete the appropriate checklist(s).,required,CG09,G24;G26
+CA.IX.A.S7,IX,A,Emergency Descent,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,CG09,G24;G26
+CA.IX.B.K1,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,Immediate action items and emergency procedures.,required,CG09,G24;G26
+CA.IX.B.K2,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,"Airspeed, including:",required,CG09,G24;G26
+CA.IX.B.K2a,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,a. Importance of best glide speed and its relationship to distance,required,CG09,G24;G26
+CA.IX.B.K2b,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,b. Difference between best glide speed and minimum sink speed,required,CG09,G24;G26
+CA.IX.B.K2c,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,c. Effects of wind on glide distance,required,CG09,G24;G26
+CA.IX.B.K3,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,Effects of atmospheric conditions on emergency approach and landing.,required,CG09,G24;G26
+CA.IX.B.K4,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,"A stabilized approach, including energy management concepts.",required,CG09,G24;G26
+CA.IX.B.K5,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,Emergency Locator Transmitters (ELTs) and other emergency locating devices.,required,CG09,G24;G26
+CA.IX.B.K6,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Knowledge,Air traffic control (ATC) services to aircraft in distress.,required,CG09,G24;G26
+CA.IX.B.R1,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Risk Management,"Altitude, wind, terrain, obstructions, gliding distance, and available landing distance considerations.",required,CG09,G24;G26
+CA.IX.B.R2,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Risk Management,Following or changing the planned flightpath to the selected landing area.,required,CG09,G24;G26
+CA.IX.B.R3,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Risk Management,Collision hazards.,required,CG09,G24;G26
+CA.IX.B.R4,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Risk Management,Configuring the airplane.,required,CG09,G24;G26
+CA.IX.B.R5,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,CG09,G24;G26
+CA.IX.B.R6,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG09,G24;G26
+CA.IX.B.S1,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Skill,"Establish and maintain the recommended best glide airspeed, ±10 knots.",required,CG09,G24;G26
+CA.IX.B.S2,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Skill,Configure the airplane in accordance with the Pilot's Operating Handbook (POH)\Airplane Flight Manual (AFM) and existing conditions.,required,CG09,G24;G26
+CA.IX.B.S3,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Skill,"Select a suitable landing area considering altitude, wind, terrain, obstructions, and available glide distance.",required,CG09,G24;G26
+CA.IX.B.S4,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Skill,"Plan and follow a flightpath to the selected landing area considering altitude, wind, terrain, and obstructions.",required,CG09,G24;G26
+CA.IX.B.S5,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Skill,Prepare for landing as specified by the evaluator.,required,CG09,G24;G26
+CA.IX.B.S6,IX,B,"Emergency Approach and Landing (Simulated) (ASEL, ASES)",Skill,Complete the appropriate checklist(s).,required,CG09,G24;G26
+CA.IX.C.K1,IX,C,Systems and Equipment Malfunctions,Knowledge,Causes of partial or complete power loss related to the specific type of powerplant(s).,required,CG09,G24;G26
+CA.IX.C.K1a,IX,C,Systems and Equipment Malfunctions,Knowledge,a. [Archived],archived,,
+CA.IX.C.K1b,IX,C,Systems and Equipment Malfunctions,Knowledge,b. [Archived],archived,,
+CA.IX.C.K1c,IX,C,Systems and Equipment Malfunctions,Knowledge,c. [Archived],archived,,
+CA.IX.C.K1d,IX,C,Systems and Equipment Malfunctions,Knowledge,d. [Archived],archived,,
+CA.IX.C.K2,IX,C,Systems and Equipment Malfunctions,Knowledge,"System and equipment malfunctions specific to the aircraft, including:",required,CG09,G24;G26
+CA.IX.C.K2a,IX,C,Systems and Equipment Malfunctions,Knowledge,a. Electrical malfunction,required,CG09,G24;G26
+CA.IX.C.K2b,IX,C,Systems and Equipment Malfunctions,Knowledge,b. Vacuum/pressure and associated flight instrument malfunctions,required,CG09,G24;G26
+CA.IX.C.K2c,IX,C,Systems and Equipment Malfunctions,Knowledge,c. Pitot-static system malfunction,required,CG09,G24;G26
+CA.IX.C.K2d,IX,C,Systems and Equipment Malfunctions,Knowledge,d. Electronic flight deck display malfunction,required,CG09,G24;G26
+CA.IX.C.K2e,IX,C,Systems and Equipment Malfunctions,Knowledge,e. Landing gear or flap malfunction,required,CG09,G24;G26
+CA.IX.C.K2f,IX,C,Systems and Equipment Malfunctions,Knowledge,f. Inoperative trim,required,CG09,G24;G26
+CA.IX.C.K3,IX,C,Systems and Equipment Malfunctions,Knowledge,Causes and remedies for smoke or fire onboard the aircraft.,required,CG09,G24;G26
+CA.IX.C.K4,IX,C,Systems and Equipment Malfunctions,Knowledge,"Any other system specific to the aircraft (e.g., supplemental oxygen, deicing).",required,CG09,G24;G26
+CA.IX.C.K5,IX,C,Systems and Equipment Malfunctions,Knowledge,Inadvertent door or window opening.,required,CG09,G24;G26
+CA.IX.C.R1,IX,C,Systems and Equipment Malfunctions,Risk Management,Checklist usage for a system or equipment malfunction.,required,CG09,G24;G26
+CA.IX.C.R2,IX,C,Systems and Equipment Malfunctions,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,CG09,G24;G26
+CA.IX.C.R3,IX,C,Systems and Equipment Malfunctions,Risk Management,Undesired aircraft state.,required,CG09,G24;G26
+CA.IX.C.R4,IX,C,Systems and Equipment Malfunctions,Risk Management,Startle response.,required,CG09,G24;G26
+CA.IX.C.S1,IX,C,Systems and Equipment Malfunctions,Skill,"Determine appropriate action for simulated emergencies specified by the evaluator, from at least three of the elements or sub-elements listed in K1 through K5.",required,CG09,G24;G26
+CA.IX.C.S2,IX,C,Systems and Equipment Malfunctions,Skill,Complete the appropriate checklist(s).,required,CG09,G24;G26
+CA.IX.D.K1,IX,D,Emergency Equipment and Survival Gear,Knowledge,"Emergency Locator Transmitter (ELT) operations, limitations, and testing requirements.",required,CG09,G24;G26
+CA.IX.D.K2,IX,D,Emergency Equipment and Survival Gear,Knowledge,Fire extinguisher operations and limitations.,required,CG09,G24;G26
+CA.IX.D.K3,IX,D,Emergency Equipment and Survival Gear,Knowledge,Emergency equipment and survival gear needed for:,required,CG09,G24;G26
+CA.IX.D.K3a,IX,D,Emergency Equipment and Survival Gear,Knowledge,a. Climate extremes (hot/cold),required,CG09,G24;G26
+CA.IX.D.K3b,IX,D,Emergency Equipment and Survival Gear,Knowledge,b. Mountainous terrain,required,CG09,G24;G26
+CA.IX.D.K3c,IX,D,Emergency Equipment and Survival Gear,Knowledge,c. Overwater operations,required,CG09,G24;G26
+CA.IX.D.K4,IX,D,Emergency Equipment and Survival Gear,Knowledge,"When to deploy a ballistic parachute and associated passenger briefings, if equipped.",required,CG09,G24;G26
+CA.IX.D.K5,IX,D,Emergency Equipment and Survival Gear,Knowledge,"When to activate an emergency auto-land system and brief passengers, if equipped.",required,CG09,G24;G26
+CA.IX.D.R1,IX,D,Emergency Equipment and Survival Gear,Risk Management,"Survival gear (water, clothing, shelter) for 48 to 72 hours.",required,CG09,G24;G26
+CA.IX.D.R2,IX,D,Emergency Equipment and Survival Gear,Risk Management,Use of a ballistic parachute system.,required,CG09,G24;G26
+CA.IX.D.R3,IX,D,Emergency Equipment and Survival Gear,Risk Management,"Use of an emergency auto-land system, if installed.",required,CG09,G24;G26
+CA.IX.D.S1,IX,D,Emergency Equipment and Survival Gear,Skill,Identify appropriate equipment and personal gear.,required,CG09,G24;G26
+CA.IX.D.S2,IX,D,Emergency Equipment and Survival Gear,Skill,Brief passengers on proper use of on-board emergency equipment and survival gear.,required,CG09,G24;G26
+CA.IX.D.S3,IX,D,Emergency Equipment and Survival Gear,Skill,"Simulate ballistic parachute deployment procedures, if equipped.",required,CG09,G24;G26
+CA.IX.E.K1,IX,E,"Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",Knowledge,Factors affecting minimum controllable speed (VMC).,n/a-class,,
+CA.IX.E.K2,IX,E,"Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",Knowledge,VMC (red line) and best single-engine rate of climb airspeed (VYSE) (blue line).,n/a-class,,
+CA.IX.E.K3,IX,E,"Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",Knowledge,Accelerate/stop distance.,n/a-class,,
+CA.IX.E.R1,IX,E,"Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",Risk Management,Potential engine failure during takeoff.,n/a-class,,
+CA.IX.E.R2,IX,E,"Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",Risk Management,Configuring the airplane.,n/a-class,,
+CA.IX.E.R3,IX,E,"Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IX.E.S1,IX,E,"Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",Skill,Close the throttles smoothly and promptly when a simulated engine failure occurs.,n/a-class,,
+CA.IX.E.S2,IX,E,"Engine Failure During Takeoff Before VMC (Simulated) (AMEL, AMES)",Skill,"Maintain directional control and apply brakes (AMEL), or flight controls (AMES), as necessary.",n/a-class,,
+CA.IX.F.K1,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Knowledge,Factors affecting minimum controllable speed (VMC).,n/a-class,,
+CA.IX.F.K2,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Knowledge,"VMC (red line), VYSE (blue line), and safe single-engine speed (VSSE).",n/a-class,,
+CA.IX.F.K3,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Knowledge,Accelerate/stop and accelerate/go distances.,n/a-class,,
+CA.IX.F.K4,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Knowledge,"How to identify, verify, feather, and secure an inoperative engine.",n/a-class,,
+CA.IX.F.K5,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Knowledge,"Importance of drag reduction, including propeller feathering, gear and flap retraction, the manufacturer’s recommended control input and its relation to zero sideslip.",n/a-class,,
+CA.IX.F.K6,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Knowledge,Simulated propeller feathering and the evaluator’s zero-thrust procedures and responsibilities.,n/a-class,,
+CA.IX.F.R1,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Risk Management,Potential engine failure after lift-off.,n/a-class,,
+CA.IX.F.R2,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.IX.F.R3,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Risk Management,Configuring the airplane.,n/a-class,,
+CA.IX.F.R4,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.IX.F.R5,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IX.F.S1,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,"Promptly recognize an engine failure, maintain control, and use appropriate emergency procedures.",n/a-class,,
+CA.IX.F.S2,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,"Establish VYSE; if obstructions are present, establish best single-engine angle of climb speed (VXSE) or VMC +5 knots, whichever is greater, until obstructions are cleared. Then transition to VYSE.",n/a-class,,
+CA.IX.F.S3,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,Reduce drag by retracting landing gear and flaps in accordance with the manufacturer’s guidance.,n/a-class,,
+CA.IX.F.S4,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,Simulate feathering the propeller on the inoperative engine (evaluator should then establish zero thrust on the inoperative engine).,n/a-class,,
+CA.IX.F.S5,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,"Use flight controls in the proper combination as recommended by the manufacturer, or as required to maintain best performance, and trim as required.",n/a-class,,
+CA.IX.F.S6,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,Monitor the operating engine and aircraft systems and make adjustments as necessary.,n/a-class,,
+CA.IX.F.S7,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,"Recognize the airplane’s performance capabilities. If a climb is not possible at VYSE, maintain VYSE and return to the departure airport for landing, or initiate an approach to the most suitable landing area available.",n/a-class,,
+CA.IX.F.S8,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,Simulate securing the inoperative engine.,n/a-class,,
+CA.IX.F.S9,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,Maintain heading ±10° and airspeed ±5 knots.,n/a-class,,
+CA.IX.F.S10,IX,F,"Engine Failure After Liftoff (Simulated) (AMEL, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.IX.G.K1,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Knowledge,Factors affecting minimum controllable speed (VMC).,n/a-class,,
+CA.IX.G.K2,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Knowledge,VMC (red line) and best single-engine rate of climb airspeed (VYSE) (blue line).,n/a-class,,
+CA.IX.G.K3,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Knowledge,"How to identify, verify, feather, and secure an inoperative engine.",n/a-class,,
+CA.IX.G.K4,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Knowledge,"Importance of drag reduction, including propeller feathering, gear and flap retraction, the manufacturer’s recommended control input and its relation to zero sideslip.",n/a-class,,
+CA.IX.G.K5,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Knowledge,Applicant responsibilities during simulated feathering.,n/a-class,,
+CA.IX.G.R1,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Risk Management,Potential engine failure inflight or during an approach.,n/a-class,,
+CA.IX.G.R2,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.IX.G.R3,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Risk Management,Configuring the airplane.,n/a-class,,
+CA.IX.G.R4,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.IX.G.R5,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.IX.G.R6,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Risk Management,Possible single-engine go-around.,n/a-class,,
+CA.IX.G.S1,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,Promptly recognize an engine failure and maintain positive aircraft control.,n/a-class,,
+CA.IX.G.S2,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,"Set the engine controls, reduce drag, identify and verify the inoperative engine, and simulate feathering of the propeller on the inoperative engine (evaluator should then establish zero thrust on the inoperative engine).",n/a-class,,
+CA.IX.G.S3,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,"Use flight controls in the proper combination as recommended by the manufacturer, or as required to maintain best performance, and trim as required.",n/a-class,,
+CA.IX.G.S4,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,Follow the manufacturer’s recommended emergency procedures and complete the appropriate checklist.,n/a-class,,
+CA.IX.G.S5,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,Monitor the operating engine and aircraft systems and make adjustments as necessary.,n/a-class,,
+CA.IX.G.S6,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,"Maintain the manufacturer's recommended approach airspeed ±5 knots in the landing configuration with a stabilized approach, until landing is assured.",n/a-class,,
+CA.IX.G.S7,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,"Make smooth, timely, and correct control application before, during, and after touchdown.",n/a-class,,
+CA.IX.G.S8,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,"Touch down on the first one-third of available runway/landing surface, with no drift, and the airplane’s longitudinal axis aligned with and over the runway center or landing path.",n/a-class,,
+CA.IX.G.S9,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,Maintain directional control and appropriate crosswind correction throughout the approach and landing.,n/a-class,,
+CA.IX.G.S10,IX,G,"Approach and Landing with an Inoperative Engine (Simulated)(AMEL, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.X.A.K1,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Knowledge,Factors affecting minimum controllable speed (VMC).,n/a-class,,
+CA.X.A.K2,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Knowledge,VMC (red line) and best single-engine rate of climb airspeed (VYSE) (blue line).,n/a-class,,
+CA.X.A.K3,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Knowledge,"How to identify, verify, feather, and secure an inoperative engine.",n/a-class,,
+CA.X.A.K4,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Knowledge,"Importance of drag reduction, including propeller feathering, gear and flap retraction, the manufacturer's recommended control input and its relation to zero sideslip.",n/a-class,,
+CA.X.A.K5,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Knowledge,"Feathering, securing, unfeathering, and restarting.",n/a-class,,
+CA.X.A.R1,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Risk Management,Potential engine failure during flight.,n/a-class,,
+CA.X.A.R2,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.X.A.R3,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Risk Management,Configuring the airplane.,n/a-class,,
+CA.X.A.R4,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.X.A.R5,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.X.A.S1,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Skill,"Recognize an engine failure, maintain control, use manufacturer’s memory item procedures, and use appropriate emergency procedures.",n/a-class,,
+CA.X.A.S2,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Skill,"Set the engine controls, identify and verify the inoperative engine, and feather the appropriate propeller.",n/a-class,,
+CA.X.A.S3,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Skill,"Use flight controls in the proper combination as recommended by the manufacturer, or as required to maintain best performance, and trim as required.",n/a-class,,
+CA.X.A.S4,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Skill,Attempt to determine and resolve the reason for the engine failure.,n/a-class,,
+CA.X.A.S5,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Skill,Secure the inoperative engine and monitor the operating engine and make necessary adjustments.,n/a-class,,
+CA.X.A.S6,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Skill,Restart the inoperative engine using manufacturer’s restart procedures.,n/a-class,,
+CA.X.A.S7,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Skill,"Maintain altitude ±100 feet or minimum sink rate if applicable, airspeed ±10 knots, and selected headings ±10°.",n/a-class,,
+CA.X.A.S8,X,A,"Maneuvering with One Engine Inoperative (AMEL, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.X.B.K1,X,B,"VMC Demonstration (AMEL, AMES)",Knowledge,Factors affecting VMC and how VMC differs from stall speed (VS).,n/a-class,,
+CA.X.B.K2,X,B,"VMC Demonstration (AMEL, AMES)",Knowledge,"VMC (red line), VYSE (blue line), and safe single-engine speed (VSSE).",n/a-class,,
+CA.X.B.K3,X,B,"VMC Demonstration (AMEL, AMES)",Knowledge,Cause of loss of directional control at airspeeds below VMC.,n/a-class,,
+CA.X.B.K4,X,B,"VMC Demonstration (AMEL, AMES)",Knowledge,Proper procedures for maneuver entry and safe recovery.,n/a-class,,
+CA.X.B.R1,X,B,"VMC Demonstration (AMEL, AMES)",Risk Management,Configuring the airplane.,n/a-class,,
+CA.X.B.R2,X,B,"VMC Demonstration (AMEL, AMES)",Risk Management,Maneuvering with one engine inoperative.,n/a-class,,
+CA.X.B.R3,X,B,"VMC Demonstration (AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.X.B.S1,X,B,"VMC Demonstration (AMEL, AMES)",Skill,"Configure the airplane in accordance with the manufacturer’s recommendations, in the absence of the manufacturer’s recommendations, then at safe single-engine speed (VSSE/VYSE), as appropriate, and:",n/a-class,,
+CA.X.B.S1a,X,B,"VMC Demonstration (AMEL, AMES)",Skill,a. Landing gear retracted,n/a-class,,
+CA.X.B.S1b,X,B,"VMC Demonstration (AMEL, AMES)",Skill,b. Flaps set for takeoff,n/a-class,,
+CA.X.B.S1c,X,B,"VMC Demonstration (AMEL, AMES)",Skill,c. Cowl flaps set for takeoff,n/a-class,,
+CA.X.B.S1d,X,B,"VMC Demonstration (AMEL, AMES)",Skill,d. Trim set for takeoff,n/a-class,,
+CA.X.B.S1e,X,B,"VMC Demonstration (AMEL, AMES)",Skill,e. Propellers set for high revolutions per minute (rpm),n/a-class,,
+CA.X.B.S1f,X,B,"VMC Demonstration (AMEL, AMES)",Skill,f. Power on critical engine reduced to idle and propeller windmilling,n/a-class,,
+CA.X.B.S1g,X,B,"VMC Demonstration (AMEL, AMES)",Skill,g. Power on operating engine set to takeoff or maximum available power,n/a-class,,
+CA.X.B.S2,X,B,"VMC Demonstration (AMEL, AMES)",Skill,Establish a single-engine climb attitude with the airspeed at approximately 10 knots above VSSE.,n/a-class,,
+CA.X.B.S3,X,B,"VMC Demonstration (AMEL, AMES)",Skill,"Establish a bank angle not to exceed 5° toward the operating engine, as required for best performance and controllability.",n/a-class,,
+CA.X.B.S4,X,B,"VMC Demonstration (AMEL, AMES)",Skill,Increase the pitch attitude slowly to reduce the airspeed at approximately 1 knot per second while applying increased rudder pressure as needed to maintain directional control.,n/a-class,,
+CA.X.B.S5,X,B,"VMC Demonstration (AMEL, AMES)",Skill,"Recognize and recover at the first indication of loss of directional control, stall warning, or buffet.",n/a-class,,
+CA.X.B.S6,X,B,"VMC Demonstration (AMEL, AMES)",Skill,"Recover promptly by simultaneously reducing power sufficiently on the operating engine, decreasing the angle of attack as necessary to regain airspeed and directional control, and without adding power on the simulated failed engine.",n/a-class,,
+CA.X.B.S7,X,B,"VMC Demonstration (AMEL, AMES)",Skill,Recover within 20° of entry heading.,n/a-class,,
+CA.X.B.S8,X,B,"VMC Demonstration (AMEL, AMES)",Skill,"Advance power smoothly on the operating engine and accelerate to VSSE/VYSE, as appropriate, ±5 knots during recovery.",n/a-class,,
+CA.X.C.K1,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Knowledge,Procedures used if engine failure occurs during straight-and-level flight and turns while on instruments.,n/a-class,,
+CA.X.C.R1,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Risk Management,Identification of the inoperative engine.,n/a-class,,
+CA.X.C.R2,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Risk Management,Inability to climb or maintain altitude with an inoperative engine.,n/a-class,,
+CA.X.C.R3,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.X.C.R4,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.X.C.R5,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Risk Management,Fuel management during single-engine operation.,n/a-class,,
+CA.X.C.S1,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,Promptly recognize an engine failure and maintain positive aircraft control.,n/a-class,,
+CA.X.C.S2,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,"Set the engine controls, reduce drag, identify and verify the inoperative engine, and simulate feathering of the propeller on the inoperative engine (evaluator should then establish zero thrust on the inoperative engine).",n/a-class,,
+CA.X.C.S3,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,Establish the best engine-inoperative airspeed and trim the airplane.,n/a-class,,
+CA.X.C.S4,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,"Use flight controls in the proper combination as recommended by the manufacturer, or as required to maintain best performance, and trim as required.",n/a-class,,
+CA.X.C.S5,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,Verify the prescribed checklist procedures used for securing the inoperative engine.,n/a-class,,
+CA.X.C.S6,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,Attempt to determine and resolve the reason for the engine failure.,n/a-class,,
+CA.X.C.S7,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,Monitor engine functions and make necessary adjustments.,n/a-class,,
+CA.X.C.S8,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,"Maintain the specified altitude ±100 feet or minimum sink rate if applicable, airspeed ±10 knots, and the specified heading ±10°.",n/a-class,,
+CA.X.C.S9,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,Assess the aircraft’s performance capability and decide an appropriate action to ensure a safe landing.,n/a-class,,
+CA.X.C.S10,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,Avoid loss of airplane control or attempted flight contrary to the engine-inoperative operating limitations of the airplane.,n/a-class,,
+CA.X.C.S11,X,C,"One Engine Inoperative (Simulated) (solely by Reference to Instruments) During Straight-and- Level Flight and Turns (AMEL, AMES)",Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",n/a-class,,
+CA.X.D.K1,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Knowledge,Instrument approach procedures with one engine inoperative.,n/a-class,,
+CA.X.D.R1,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,Potential engine failure during approach and landing.,n/a-class,,
+CA.X.D.R2,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,Collision hazards.,n/a-class,,
+CA.X.D.R3,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,Configuring the airplane.,n/a-class,,
+CA.X.D.R4,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+CA.X.D.R5,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+CA.X.D.R6,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,Performing a go-around/rejected landing with an engine failure.,n/a-class,,
+CA.X.D.S1,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Promptly recognize an engine failure and maintain positive aircraft control.,n/a-class,,
+CA.X.D.S2,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Set the engine controls, reduce drag, identify and verify the inoperative engine, and simulate feathering of the propeller on the inoperative engine (evaluator should then establish zero thrust on the inoperative engine).",n/a-class,,
+CA.X.D.S3,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Use flight controls in the proper combination as recommended by the manufacturer, or as required to maintain best performance, and trim as required.",n/a-class,,
+CA.X.D.S4,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Follow the manufacturer’s recommended emergency procedures and complete the appropriate checklist.,n/a-class,,
+CA.X.D.S5,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Monitor the operating engine and aircraft systems and make adjustments as necessary.,n/a-class,,
+CA.X.D.S6,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Request and follow an actual or a simulated air traffic control (ATC) clearance for an instrument approach.,n/a-class,,
+CA.X.D.S7,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Maintain altitude ±100 feet or minimum sink rate if applicable, airspeed ±10 knots, and selected heading ±10°.",n/a-class,,
+CA.X.D.S8,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Establish a rate of descent that ensures arrival at the minimum descent altitude (MDA) or decision altitude (DA)/decision height (DH) with the airplane in a position from which a descent to a landing on the intended runway can be made, either straight in or circling as appropriate.",n/a-class,,
+CA.X.D.S9,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"On final approach segment, maintain vertical (as applicable) and lateral guidance within ¾-scale deflection.",n/a-class,,
+CA.X.D.S10,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Avoid loss of airplane control or attempted flight contrary to the operating limitations of the airplane.,n/a-class,,
+CA.X.D.S11,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Comply with the published criteria for the aircraft approach category if circling.,n/a-class,,
+CA.X.D.S12,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Execute a landing.,n/a-class,,
+CA.X.D.S13,X,D,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.XI.A.K1,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Knowledge,"Airplane shutdown, securing, and postflight inspection.",required,CG09,G24;G26
+CA.XI.A.K2,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Knowledge,Documenting in-flight/postflight discrepancies.,required,CG09,G24;G26
+CA.XI.A.R1,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Risk Management,Activities and distractions.,required,CG09,G24;G26
+CA.XI.A.R2,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Risk Management,[Archived],archived,,
+CA.XI.A.R3,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Risk Management,Airport specific security procedures.,required,CG09,G24;G26
+CA.XI.A.R4,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Risk Management,Disembarking passengers safely on the ramp and monitoring passenger movement while on the ramp.,required,CG09,G24;G26
+CA.XI.A.S1,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Skill,[Archived],archived,,
+CA.XI.A.S2,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Skill,"Park in an appropriate area, considering the safety of nearby persons and property.",required,CG09,G24;G26
+CA.XI.A.S3,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Skill,Complete the appropriate checklist(s).,required,CG09,G24;G26
+CA.XI.A.S4,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Skill,"Conduct a postflight inspection and document discrepancies and servicing requirements, if any.",required,CG09,G24;G26
+CA.XI.A.S5,XI,A,"After Landing, Parking, and Securing (ASEL, AMEL)",Skill,Secure the airplane.,required,CG09,G24;G26
+CA.XI.B.K1,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Knowledge,Mooring.,n/a-class,,
+CA.XI.B.K2,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Knowledge,Docking.,n/a-class,,
+CA.XI.B.K3,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Knowledge,Anchoring.,n/a-class,,
+CA.XI.B.K4,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Knowledge,Beaching/ramping.,n/a-class,,
+CA.XI.B.K5,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Knowledge,"Postflight inspection, recording of in-flight/postflight discrepancies.",n/a-class,,
+CA.XI.B.R1,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Risk Management,Activities and distractions.,n/a-class,,
+CA.XI.B.R2,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Risk Management,[Archived],archived,,
+CA.XI.B.R3,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Risk Management,"Seaplane base specific security procedures, if applicable.",n/a-class,,
+CA.XI.B.R4,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Risk Management,Disembarking passengers safely on the ramp and monitoring passenger movement while on the ramp.,n/a-class,,
+CA.XI.B.S1,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Skill,"If anchoring, select a suitable area considering seaplane movement, water depth, tide, wind, and weather changes. Use an adequate number of anchors and lines of sufficient strength and length to ensure the seaplane’s security.",n/a-class,,
+CA.XI.B.S2,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Skill,"If not anchoring, approach the dock/mooring buoy or beach/ramp in the proper direction and at a safe speed, considering water depth, tide, current, and wind.",n/a-class,,
+CA.XI.B.S3,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+CA.XI.B.S4,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Skill,"Conduct a postflight inspection and document discrepancies and servicing requirements, if any.",n/a-class,,
+CA.XI.B.S5,XI,B,"Seaplane Post-Landing Procedures (ASES, AMES)",Skill,"Secure the seaplane considering the effect of wind, waves, and changes in water level, or comply with applicable after landing, parking, and securing procedures if operating an amphibious airplane on land.",n/a-class,,

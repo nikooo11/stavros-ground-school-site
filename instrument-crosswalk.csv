@@ -1,0 +1,339 @@
+acs_code,area,task,task_title,type,element,status,planned_modules,reuse_private_lessons
+IR.I.A.K1,I,A,Pilot Qualifications,Knowledge,"Certification requirements, recency of experience, and recordkeeping.",required,IG01,G01
+IR.I.A.K2,I,A,Pilot Qualifications,Knowledge,Privileges and limitations.,required,IG01,G01
+IR.I.A.K3,I,A,Pilot Qualifications,Knowledge,Part 68 BasicMed privileges and limitations.,required,IG01,G01
+IR.I.A.R1,I,A,Pilot Qualifications,Risk Management,Proficiency versus currency.,required,IG01,G01
+IR.I.A.R2,I,A,Pilot Qualifications,Risk Management,Personal minimums.,required,IG01,G01
+IR.I.A.R3,I,A,Pilot Qualifications,Risk Management,Fitness for flight and physiological factors that might affect the pilot’s ability to fly under instrument conditions.,required,IG01,G01
+IR.I.A.R4,I,A,Pilot Qualifications,Risk Management,Flying unfamiliar aircraft or operating with unfamiliar flight display systems and avionics.,required,IG01,G01
+IR.I.A.S1,I,A,Pilot Qualifications,Skill,Apply requirements to act as pilot-in-command (PIC) under Instrument Flight Rules (IFR) in a scenario given by the evaluator.,required,IG01,G01
+IR.I.B.K1,I,B,Weather Information,Knowledge,"Sources of weather data (e.g., National Weather Service, Flight Service) for flight planning purposes.",required,IG02,G07;G08
+IR.I.B.K2,I,B,Weather Information,Knowledge,"Acceptable weather products and resources required for preflight planning, current and forecast weather for departure, en route, and arrival phases of flight such as:",required,IG02,G07;G08
+IR.I.B.K2a,I,B,Weather Information,Knowledge,a. Airport Observations (METAR and SPECI) and Pilot Observations (PIREP),required,IG02,G07;G08
+IR.I.B.K2b,I,B,Weather Information,Knowledge,"b. Surface Analysis Chart, Ceiling and Visibility Chart (CVA)",required,IG02,G07;G08
+IR.I.B.K2c,I,B,Weather Information,Knowledge,c. Terminal Aerodrome Forecasts (TAF),required,IG02,G07;G08
+IR.I.B.K2d,I,B,Weather Information,Knowledge,d. Graphical Forecasts for Aviation (GFA),required,IG02,G07;G08
+IR.I.B.K2e,I,B,Weather Information,Knowledge,e. Wind and Temperature Aloft Forecast (FB),required,IG02,G07;G08
+IR.I.B.K2f,I,B,Weather Information,Knowledge,f. Convective Outlook (AC),required,IG02,G07;G08
+IR.I.B.K2g,I,B,Weather Information,Knowledge,"g. Inflight Aviation Weather Advisories including Airmen's Meteorological Information (AIRMET), Significant Meteorological Information (SIGMET), and Convective SIGMET",required,IG02,G07;G08
+IR.I.B.K3,I,B,Weather Information,Knowledge,"Meteorology applicable to the departure, en route, alternate, and destination for flights conducted under Instrument Flight Rules (IFR) to include expected climate and hazardous conditions such as:",required,IG02,G07;G08
+IR.I.B.K3a,I,B,Weather Information,Knowledge,a. Atmospheric composition and stability,required,IG02,G07;G08
+IR.I.B.K3b,I,B,Weather Information,Knowledge,"b. Wind (e.g., windshear, mountain wave, factors affecting wind, etc.)",required,IG02,G07;G08
+IR.I.B.K3c,I,B,Weather Information,Knowledge,c. Temperature and heat exchange,required,IG02,G07;G08
+IR.I.B.K3d,I,B,Weather Information,Knowledge,d. Moisture/precipitation,required,IG02,G07;G08
+IR.I.B.K3e,I,B,Weather Information,Knowledge,"e. Weather system formation, including air masses and fronts",required,IG02,G07;G08
+IR.I.B.K3f,I,B,Weather Information,Knowledge,f. Clouds,required,IG02,G07;G08
+IR.I.B.K3g,I,B,Weather Information,Knowledge,g. Turbulence,required,IG02,G07;G08
+IR.I.B.K3h,I,B,Weather Information,Knowledge,h. Thunderstorms and microbursts,required,IG02,G07;G08
+IR.I.B.K3i,I,B,Weather Information,Knowledge,i. Icing and freezing level information,required,IG02,G07;G08
+IR.I.B.K3j,I,B,Weather Information,Knowledge,j. Fog/mist,required,IG02,G07;G08
+IR.I.B.K3k,I,B,Weather Information,Knowledge,k. Frost,required,IG02,G07;G08
+IR.I.B.K3l,I,B,Weather Information,Knowledge,"l. Obstructions to visibility (e.g., smoke, haze, volcanic ash, etc.)",required,IG02,G07;G08
+IR.I.B.K4,I,B,Weather Information,Knowledge,Flight deck instrument displays of digital weather and aeronautical information.,required,IG02,G07;G08
+IR.I.B.R1,I,B,Weather Information,Risk Management,"Making the go/no-go and continue/divert decisions, including:",required,IG02,G07;G08
+IR.I.B.R1a,I,B,Weather Information,Risk Management,a. Circumstances that would make diversion prudent,required,IG02,G07;G08
+IR.I.B.R1b,I,B,Weather Information,Risk Management,b. Personal weather minimums,required,IG02,G07;G08
+IR.I.B.R1c,I,B,Weather Information,Risk Management,"c. Hazardous weather conditions, including known or forecast icing or turbulence aloft",required,IG02,G07;G08
+IR.I.B.R2,I,B,Weather Information,Risk Management,Use and limitations of:,required,IG02,G07;G08
+IR.I.B.R2a,I,B,Weather Information,Risk Management,a. Installed onboard weather equipment,required,IG02,G07;G08
+IR.I.B.R2b,I,B,Weather Information,Risk Management,b. Aviation weather reports and forecasts,required,IG02,G07;G08
+IR.I.B.R2c,I,B,Weather Information,Risk Management,c. Inflight weather resources,required,IG02,G07;G08
+IR.I.B.S1,I,B,Weather Information,Skill,Use available aviation weather resources to obtain an adequate weather briefing.,required,IG02,G07;G08
+IR.I.B.S2,I,B,Weather Information,Skill,"Analyze the implications of at least three of the conditions listed in K3a through K3l, using actual weather or weather conditions provided by the evaluator.",required,IG02,G07;G08
+IR.I.B.S3,I,B,Weather Information,Skill,Correlate weather information to make a go/no-go decision.,required,IG02,G07;G08
+IR.I.B.S4,I,B,Weather Information,Skill,"Determine whether an alternate airport is required, and, if required, whether the selected alternate airport meets regulatory requirements.",required,IG02,G07;G08
+IR.I.C.K1,I,C,Cross-Country Flight Planning,Knowledge,"Route planning, including consideration of:",required,IG03,G10
+IR.I.C.K1a,I,C,Cross-Country Flight Planning,Knowledge,a. Available navigational facilities,required,IG03,G10
+IR.I.C.K1b,I,C,Cross-Country Flight Planning,Knowledge,b. Special use airspace,required,IG03,G10
+IR.I.C.K1c,I,C,Cross-Country Flight Planning,Knowledge,c. Preferred routes,required,IG03,G10
+IR.I.C.K1d,I,C,Cross-Country Flight Planning,Knowledge,d. Primary and alternate airports,required,IG03,G10
+IR.I.C.K1e,I,C,Cross-Country Flight Planning,Knowledge,e. Enroute charts,required,IG03,G10
+IR.I.C.K1f,I,C,Cross-Country Flight Planning,Knowledge,f. Chart Supplements,required,IG03,G10
+IR.I.C.K1g,I,C,Cross-Country Flight Planning,Knowledge,g. NOTAMS,required,IG03,G10
+IR.I.C.K1h,I,C,Cross-Country Flight Planning,Knowledge,h. Terminal Procedures Publications (TPP),required,IG03,G10
+IR.I.C.K2,I,C,Cross-Country Flight Planning,Knowledge,"Altitude selection accounting for terrain and obstacles, glide distance of airplane, IFR cruising altitudes, effect of wind, and oxygen requirements.",required,IG03,G10
+IR.I.C.K3,I,C,Cross-Country Flight Planning,Knowledge,Calculating:,required,IG03,G10
+IR.I.C.K3a,I,C,Cross-Country Flight Planning,Knowledge,"a. Time, climb and descent rates, course, distance, heading, true airspeed, and groundspeed",required,IG03,G10
+IR.I.C.K3b,I,C,Cross-Country Flight Planning,Knowledge,"b. Estimated time of arrival, including conversion to universal coordinated time (UTC)",required,IG03,G10
+IR.I.C.K3c,I,C,Cross-Country Flight Planning,Knowledge,"c. Fuel requirements, including reserve",required,IG03,G10
+IR.I.C.K4,I,C,Cross-Country Flight Planning,Knowledge,Elements of an IFR flight plan.,required,IG03,G10
+IR.I.C.K5,I,C,Cross-Country Flight Planning,Knowledge,Procedures for activating and closing an IFR flight plan in controlled and uncontrolled airspace.,required,IG03,G10
+IR.I.C.R1,I,C,Cross-Country Flight Planning,Risk Management,Pilot.,required,IG03,G10
+IR.I.C.R2,I,C,Cross-Country Flight Planning,Risk Management,Aircraft.,required,IG03,G10
+IR.I.C.R3,I,C,Cross-Country Flight Planning,Risk Management,"Environment (e.g., weather, airports, airspace, terrain, obstacles).",required,IG03,G10
+IR.I.C.R4,I,C,Cross-Country Flight Planning,Risk Management,External pressures.,required,IG03,G10
+IR.I.C.R5,I,C,Cross-Country Flight Planning,Risk Management,Limitations of air traffic control (ATC) services.,required,IG03,G10
+IR.I.C.R6,I,C,Cross-Country Flight Planning,Risk Management,Limitations of electronic planning applications and programs.,required,IG03,G10
+IR.I.C.R7,I,C,Cross-Country Flight Planning,Risk Management,Fuel planning.,required,IG03,G10
+IR.I.C.S1,I,C,Cross-Country Flight Planning,Skill,"Prepare, present, and explain a cross-country flight plan assigned by the evaluator including a risk analysis based on real time weather, which includes calculating time en route and fuel considering factors such as power settings, operating altitude, wind, fuel reserve requirements, and weight and balance requirements.",required,IG03,G10
+IR.I.C.S2,I,C,Cross-Country Flight Planning,Skill,Recalculate fuel reserves based on a scenario provided by the evaluator.,required,IG03,G10
+IR.I.C.S3,I,C,Cross-Country Flight Planning,Skill,Create a navigation plan and simulate filing an IFR flight plan.,required,IG03,G10
+IR.I.C.S4,I,C,Cross-Country Flight Planning,Skill,"Interpret departure, arrival, en route, and approach procedures with reference to appropriate and current charts.",required,IG03,G10
+IR.I.C.S5,I,C,Cross-Country Flight Planning,Skill,"Recognize simulated wing contamination due to airframe icing and demonstrate knowledge of the adverse effects of airframe icing during pre-takeoff, takeoff, cruise, and landing phases of flight as well as the corrective actions.",required,IG03,G10
+IR.I.C.S6,I,C,Cross-Country Flight Planning,Skill,"Apply pertinent information from appropriate and current aeronautical charts, Chart Supplements; Notices to Air Missions (NOTAMs) relative to airport, runway and taxiway closures; and other flight publications.",required,IG03,G10
+IR.II.A.K1,II,A,Aircraft Systems Related to Instrument Flight Rules (IFR) Operations,Knowledge,"The general operational characteristics and limitations of applicable anti-icing and deicing systems, including airframe, propeller, intake, fuel, and pitot-static systems.",required,IG04,G04;G05
+IR.II.A.K2,II,A,Aircraft Systems Related to Instrument Flight Rules (IFR) Operations,Knowledge,Flight control systems.,required,IG04,G04;G05
+IR.II.A.R1,II,A,Aircraft Systems Related to Instrument Flight Rules (IFR) Operations,Risk Management,Operations in icing conditions.,required,IG04,G04;G05
+IR.II.A.R2,II,A,Aircraft Systems Related to Instrument Flight Rules (IFR) Operations,Risk Management,Limitations of anti-icing and deicing systems.,required,IG04,G04;G05
+IR.II.A.R3,II,A,Aircraft Systems Related to Instrument Flight Rules (IFR) Operations,Risk Management,Use of automated systems in instrument conditions.,required,IG04,G04;G05
+IR.II.A.S1,II,A,Aircraft Systems Related to Instrument Flight Rules (IFR) Operations,Skill,Demonstrate familiarity with anti- or de-icing procedures or information published by the manufacturer specific to the aircraft used on the practical test.,required,IG04,G04;G05
+IR.II.A.S2,II,A,Aircraft Systems Related to Instrument Flight Rules (IFR) Operations,Skill,"Demonstrate familiarity with the automatic flight control system (AFCS) procedures or information published by the manufacturer specific to the aircraft used on the practical test, if applicable.",required,IG04,G04;G05
+IR.II.B.K1,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,"Operation of the aircraft’s applicable flight instrument system(s), including:",required,IG04,G04;G05
+IR.II.B.K1a,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,a. Pitot-static instrument system and associated instruments,required,IG04,G04;G05
+IR.II.B.K1b,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,b. Gyroscopic/electric/vacuum instrument system and associated instruments,required,IG04,G04;G05
+IR.II.B.K1c,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,"c. Electrical systems, electronic flight instrument displays [primary flight display (PFD), multi- function display (MFD)], transponder and automatic dependent surveillance - broadcast (ADS-B)",required,IG04,G04;G05
+IR.II.B.K1d,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,d. Magnetic compass,required,IG04,G04;G05
+IR.II.B.K2,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,"Operation of the aircraft’s applicable navigation system(s), including:",required,IG04,G04;G05
+IR.II.B.K2a,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,"a. Very high frequency (VHF) Omnidirectional Range (VOR), distance measuring equipment (DME), instrument landing system (ILS), marker beacon receiver/indicators",required,IG04,G04;G05
+IR.II.B.K2b,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,"b. Area navigation (RNAV), global positioning system (GPS), Wide Area Augmentation System (WAAS), flight management system (FMS), autopilot",required,IG04,G04;G05
+IR.II.B.K3,II,B,Aircraft Flight Instruments and Navigation Equipment,Knowledge,"Use of an electronic flight bag (EFB), if used.",required,IG04,G04;G05
+IR.II.B.R1,II,B,Aircraft Flight Instruments and Navigation Equipment,Risk Management,Monitoring and management of automated systems.,required,IG04,G04;G05
+IR.II.B.R2,II,B,Aircraft Flight Instruments and Navigation Equipment,Risk Management,Difference between approved and non-approved navigation devices.,required,IG04,G04;G05
+IR.II.B.R3,II,B,Aircraft Flight Instruments and Navigation Equipment,Risk Management,"Modes of flight and navigation instruments, including failure conditions.",required,IG04,G04;G05
+IR.II.B.R4,II,B,Aircraft Flight Instruments and Navigation Equipment,Risk Management,Use of an electronic flight bag.,required,IG04,G04;G05
+IR.II.B.R5,II,B,Aircraft Flight Instruments and Navigation Equipment,Risk Management,Use of navigation databases.,required,IG04,G04;G05
+IR.II.B.S1,II,B,Aircraft Flight Instruments and Navigation Equipment,Skill,Operate and manage installed instruments and navigation equipment.,required,IG04,G04;G05
+IR.II.B.S2,II,B,Aircraft Flight Instruments and Navigation Equipment,Skill,"Operate and manage an applicant supplied electronic flight bag (EFB), if used.",required,IG04,G04;G05
+IR.II.C.K1,II,C,Instrument Flight Deck Check,Knowledge,Purpose of performing an instrument flight deck check and how to detect possible defects.,required,IG04,G04;G05
+IR.II.C.K2,II,C,Instrument Flight Deck Check,Knowledge,"IFR airworthiness, including aircraft inspection requirements and required equipment for IFR flight.",required,IG04,G04;G05
+IR.II.C.K3,II,C,Instrument Flight Deck Check,Knowledge,"Required procedures, documentation, and limitations of flying with inoperative equipment.",required,IG04,G04;G05
+IR.II.C.R1,II,C,Instrument Flight Deck Check,Risk Management,Operating with inoperative equipment.,required,IG04,G04;G05
+IR.II.C.R2,II,C,Instrument Flight Deck Check,Risk Management,Operating with outdated navigation publications or databases.,required,IG04,G04;G05
+IR.II.C.S1,II,C,Instrument Flight Deck Check,Skill,Perform preflight inspection by following the checklist appropriate to the aircraft and determine if the aircraft is in a condition for safe instrument flight.,required,IG04,G04;G05
+IR.III.A.K1,III,A,Compliance with Air Traffic Control Clearances,Knowledge,"Elements and procedures related to ATC clearances and pilot/controller responsibilities for departure, en route, and arrival phases of flight, including clearance void times.",required,IG05,G16
+IR.III.A.K2,III,A,Compliance with Air Traffic Control Clearances,Knowledge,Pilot-in-Command (PIC) emergency authority.,required,IG05,G16
+IR.III.A.K3,III,A,Compliance with Air Traffic Control Clearances,Knowledge,Lost communication procedures and procedures for flights outside of radar environments.,required,IG05,G16
+IR.III.A.R1,III,A,Compliance with Air Traffic Control Clearances,Risk Management,Less than full understanding of an ATC clearance.,required,IG05,G16
+IR.III.A.R2,III,A,Compliance with Air Traffic Control Clearances,Risk Management,"Inappropriate, incomplete, or incorrect ATC clearances.",required,IG05,G16
+IR.III.A.R3,III,A,Compliance with Air Traffic Control Clearances,Risk Management,ATC clearance inconsistent with aircraft performance or navigation capability.,required,IG05,G16
+IR.III.A.R4,III,A,Compliance with Air Traffic Control Clearances,Risk Management,ATC clearance intended for other aircraft with similar call signs.,required,IG05,G16
+IR.III.A.S1,III,A,Compliance with Air Traffic Control Clearances,Skill,"Correctly copy, read back, interpret, and comply with simulated or actual ATC clearances in a timely manner using standard phraseology as provided in the Aeronautical Information Manual (AIM).",required,IG05,G16
+IR.III.A.S2,III,A,Compliance with Air Traffic Control Clearances,Skill,"Correctly set communication frequencies, navigation systems (identifying when appropriate), and transponder codes in compliance with the ATC clearance.",required,IG05,G16
+IR.III.A.S3,III,A,Compliance with Air Traffic Control Clearances,Skill,Use the current and appropriate paper or electronic navigation publications.,required,IG05,G16
+IR.III.A.S4,III,A,Compliance with Air Traffic Control Clearances,Skill,"Intercept all courses, radials, and bearings appropriate to the procedure, route, or clearance in a timely manner.",required,IG05,G16
+IR.III.A.S5,III,A,Compliance with Air Traffic Control Clearances,Skill,"Maintain the applicable airspeed ±10 knots, headings ±10°, altitude ±100 feet; track a course, radial, or bearing within ¾-scale deflection of the course deviation indicator (CDI).",required,IG05,G16
+IR.III.A.S6,III,A,Compliance with Air Traffic Control Clearances,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG05,G16
+IR.III.A.S7,III,A,Compliance with Air Traffic Control Clearances,Skill,Perform the appropriate checklist items relative to the phase of flight.,required,IG05,G16
+IR.III.B.K1,III,B,Holding Procedures,Knowledge,"Elements related to holding procedures, including reporting criteria, appropriate speeds, and recommended entry procedures for standard, nonstandard, published, and non-published holding patterns.",required,IG06,
+IR.III.B.R1,III,B,Holding Procedures,Risk Management,Recalculating fuel reserves if assigned an unanticipated expect further clearance (EFC) time.,required,IG06,
+IR.III.B.R2,III,B,Holding Procedures,Risk Management,Scenarios and circumstances that could result in minimum fuel or the need to declare an emergency.,required,IG06,
+IR.III.B.R3,III,B,Holding Procedures,Risk Management,"Scenarios that could lead to holding, including deteriorating weather at the planned destination.",required,IG06,
+IR.III.B.R4,III,B,Holding Procedures,Risk Management,Holding entry and wind correction while holding.,required,IG06,
+IR.III.B.S1,III,B,Holding Procedures,Skill,"Use an entry procedure appropriate for a standard, nonstandard, published, or non-published holding pattern.",required,IG06,
+IR.III.B.S2,III,B,Holding Procedures,Skill,"Change to the holding airspeed appropriate for the altitude when 3 minutes or less from, but prior to arriving at, the holding fix and set appropriate power as needed for fuel conservation.",required,IG06,
+IR.III.B.S3,III,B,Holding Procedures,Skill,Recognize arrival at the holding fix and promptly initiate entry into the holding pattern.,required,IG06,
+IR.III.B.S3a,III,B,Holding Procedures,Skill,"a. Comply with the holding pattern leg length and other restrictions, if applicable, associated with the holding pattern",required,IG06,
+IR.III.B.S4,III,B,Holding Procedures,Skill,"Maintain airspeed ±10 knots, altitude ±100 feet, selected headings within ±10°, and track a selected course, radial, or bearing within ¾-scale deflection of the course deviation indicator (CDI).",required,IG06,
+IR.III.B.S5,III,B,Holding Procedures,Skill,Use proper wind correction procedures to maintain the desired pattern and to arrive over the fix as close as possible to a specified time.,required,IG06,
+IR.III.B.S6,III,B,Holding Procedures,Skill,"Use a multi-function display (MFD) and other graphical navigation displays, if installed, to monitor position in relation to the desired flightpath during holding.",required,IG06,
+IR.III.B.S7,III,B,Holding Procedures,Skill,Comply with ATC reporting requirements and restrictions associated with the holding pattern.,required,IG06,
+IR.III.B.S8,III,B,Holding Procedures,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG06,
+IR.IV.A.K1,IV,A,Instrument Flight,Knowledge,"Elements related to attitude instrument flying during straight-and-level flight, climbs, turns, and descents while conducting various instrument flight procedures.",required,IG07,G05;G23
+IR.IV.A.K2,IV,A,Instrument Flight,Knowledge,"Interpretation, operation, and limitations of pitch, bank, and power instruments.",required,IG07,G05;G23
+IR.IV.A.K3,IV,A,Instrument Flight,Knowledge,Normal and abnormal instrument indications and operations.,required,IG07,G05;G23
+IR.IV.A.R1,IV,A,Instrument Flight,Risk Management,Situations that can affect physiology and degrade instrument cross-check.,required,IG07,G05;G23
+IR.IV.A.R2,IV,A,Instrument Flight,Risk Management,Spatial disorientation and optical illusions.,required,IG07,G05;G23
+IR.IV.A.R3,IV,A,Instrument Flight,Risk Management,Flying unfamiliar aircraft or operating with unfamiliar flight display systems and avionics.,required,IG07,G05;G23
+IR.IV.A.S1,IV,A,Instrument Flight,Skill,"Maintain altitude ±100 feet during level flight, selected headings ±10°, airspeed ±10 knots, and bank angles ±5° during turns.",required,IG07,G05;G23
+IR.IV.A.S2,IV,A,Instrument Flight,Skill,"Use proper instrument cross-check and interpretation, and apply the appropriate pitch, bank, power, and trim corrections when applicable.",required,IG07,G05;G23
+IR.IV.B.K1,IV,B,Recovery from Unusual Flight Attitudes,Knowledge,Procedures for recovery from unusual attitudes in flight.,required,IG07,G05;G23
+IR.IV.B.K2,IV,B,Recovery from Unusual Flight Attitudes,Knowledge,"Prevention of unusual attitudes, including flight causal, physiological, and environmental factors, and system and equipment failures.",required,IG07,G05;G23
+IR.IV.B.K3,IV,B,Recovery from Unusual Flight Attitudes,Knowledge,Procedures available to safely regain visual meteorological conditions (VMC) after flight into inadvertent instrument meteorological conditions or unintended instrument meteorological conditions (IIMC)/(UIMC).,required,IG07,G05;G23
+IR.IV.B.K4,IV,B,Recovery from Unusual Flight Attitudes,Knowledge,"Appropriate use of automation, if applicable.",required,IG07,G05;G23
+IR.IV.B.R1,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,"Situations that could lead to loss of control in-flight (LOC-I) or unusual attitudes in-flight (e.g., stress, task saturation, inadequate instrument scan distractions, and spatial disorientation).",required,IG07,G05;G23
+IR.IV.B.R2,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,[Archived],archived,,
+IR.IV.B.R3,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,Operating envelope considerations.,required,IG07,G05;G23
+IR.IV.B.R4,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,Interpreting flight instruments.,required,IG07,G05;G23
+IR.IV.B.R5,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,Assessment of the unusual attitude.,required,IG07,G05;G23
+IR.IV.B.R6,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,"Control input errors, inducing undesired aircraft attitudes.",required,IG07,G05;G23
+IR.IV.B.R7,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,Control application solely by reference to instruments.,required,IG07,G05;G23
+IR.IV.B.R8,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,Collision hazards.,required,IG07,G05;G23
+IR.IV.B.R9,IV,B,Recovery from Unusual Flight Attitudes,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,IG07,G05;G23
+IR.IV.B.S1,IV,B,Recovery from Unusual Flight Attitudes,Skill,"Use proper instrument cross-check and interpretation to identify an unusual attitude (including both nose-high and nose-low) in flight, and apply the appropriate flight control, power input, and aircraft configuration in the correct sequence, to return to a stabilized level flight attitude.",required,IG07,G05;G23
+IR.IV.B.S2,IV,B,Recovery from Unusual Flight Attitudes,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG07,G05;G23
+IR.V.A.K1,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Knowledge,"Ground-based navigation (orientation, course determination, equipment, tests, and regulations), including procedures for intercepting and tracking courses and arcs.",required,IG08,G11
+IR.V.A.K2,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Knowledge,"Satellite-based navigation (orientation, course determination, equipment, tests, regulations, interference, appropriate use of databases, Receiver Autonomous Integrity Monitoring (RAIM), and Wide Area Augmentation System (WAAS)), including procedures for intercepting and tracking courses and arcs.",required,IG08,G11
+IR.V.A.R1,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Risk Management,Management of automated navigation and autoflight systems.,required,IG08,G11
+IR.V.A.R2,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,IG08,G11
+IR.V.A.R3,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Risk Management,Limitations of the navigation system in use.,required,IG08,G11
+IR.V.A.S1,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,Tune and identify the navigation facility/program the navigation system and verify system accuracy as appropriate for the equipment installed in the aircraft.,required,IG08,G11
+IR.V.A.S2,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,Determine aircraft position relative to the navigational facility or waypoint.,required,IG08,G11
+IR.V.A.S3,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,Set and orient to the course to be intercepted.,required,IG08,G11
+IR.V.A.S4,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,"Intercept the specified course at appropriate angle, inbound to or outbound from a navigational facility or waypoint.",required,IG08,G11
+IR.V.A.S5,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,"Maintain airspeed ±10 knots, altitude ±100 feet, and selected headings ±5°.",required,IG08,G11
+IR.V.A.S6,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,"Apply proper correction to maintain a course, allowing no more than ¾-scale deflection of the course deviation indicator (CDI). If a distance measuring equipment (DME) arc is selected, maintain that arc ±1 nautical mile.",required,IG08,G11
+IR.V.A.S7,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,"Recognize navigational system or facility failure, and when required, report the failure to air traffic control (ATC).",required,IG08,G11
+IR.V.A.S8,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,"Use a multi-function display (MFD) and other graphical navigation displays, if installed, to monitor position, track wind drift, and to maintain situational awareness.",required,IG08,G11
+IR.V.A.S9,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,"At the discretion of the evaluator, use the autopilot to make appropriate course intercepts, if installed.",required,IG08,G11
+IR.V.A.S10,V,A,Intercepting and Tracking Navigational Systems and DME Arcs,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG08,G11
+IR.V.B.K1,V,B,"Departure, En Route, and Arrival Operations",Knowledge,"Elements related to ATC routes, including departure procedures (DPs) and associated climb gradients; standard terminal arrival (STAR) procedures and associated constraints.",required,IG08,G11
+IR.V.B.K2,V,B,"Departure, En Route, and Arrival Operations",Knowledge,"Pilot/controller responsibilities, communication procedures, and ATC services available to pilots.",required,IG08,G11
+IR.V.B.R1,V,B,"Departure, En Route, and Arrival Operations",Risk Management,ATC communications and compliance with published procedures.,required,IG08,G11
+IR.V.B.R2,V,B,"Departure, En Route, and Arrival Operations",Risk Management,Limitations of traffic avoidance equipment.,required,IG08,G11
+IR.V.B.R3,V,B,"Departure, En Route, and Arrival Operations",Risk Management,"Responsibility to use ""see and avoid"" techniques when possible.",required,IG08,G11
+IR.V.B.S1,V,B,"Departure, En Route, and Arrival Operations",Skill,"Select, identify (as necessary) and use the appropriate communication and navigation facilities associated with the proposed flight.",required,IG08,G11
+IR.V.B.S2,V,B,"Departure, En Route, and Arrival Operations",Skill,Perform the appropriate checklist items relative to the phase of flight.,required,IG08,G11
+IR.V.B.S3,V,B,"Departure, En Route, and Arrival Operations",Skill,Use the current and appropriate paper or electronic navigation publications.,required,IG08,G11
+IR.V.B.S4,V,B,"Departure, En Route, and Arrival Operations",Skill,"Establish two-way communications with the proper controlling agency, use proper phraseology, and comply in a timely manner with all ATC instructions and airspace restrictions.",required,IG08,G11
+IR.V.B.S5,V,B,"Departure, En Route, and Arrival Operations",Skill,"Intercept all courses, radials, and bearings appropriate to the procedure, route, or clearance in a timely manner.",required,IG08,G11
+IR.V.B.S6,V,B,"Departure, En Route, and Arrival Operations",Skill,Comply with all applicable charted procedures.,required,IG08,G11
+IR.V.B.S7,V,B,"Departure, En Route, and Arrival Operations",Skill,"Maintain airspeed ±10 knots, altitude ±100 feet, and selected headings ±10°, and apply proper correction to maintain a course allowing no more than ¾-scale deflection of the course deviation indicator (CDI).",required,IG08,G11
+IR.V.B.S8,V,B,"Departure, En Route, and Arrival Operations",Skill,Update/interpret weather in flight.,required,IG08,G11
+IR.V.B.S9,V,B,"Departure, En Route, and Arrival Operations",Skill,"Use displays of digital weather and aeronautical information, as applicable to maintain situational awareness.",required,IG08,G11
+IR.V.B.S10,V,B,"Departure, En Route, and Arrival Operations",Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG08,G11
+IR.VI.A.K1,VI,A,Non-precision Approach,Knowledge,"Procedures and limitations associated with a non-precision approach, including the differences between Localizer Performance (LP) and Lateral Navigation (LNAV) approach guidance.",required,IG09,
+IR.VI.A.K2,VI,A,Non-precision Approach,Knowledge,Navigation system indications and annunciations expected during an area navigation (RNAV) approach.,required,IG09,
+IR.VI.A.K3,VI,A,Non-precision Approach,Knowledge,Ground-based and satellite-based navigation systems used for a non-precision approach.,required,IG09,
+IR.VI.A.K4,VI,A,Non-precision Approach,Knowledge,"A stabilized approach, including energy management concepts.",required,IG09,
+IR.VI.A.R1,VI,A,Non-precision Approach,Risk Management,Deviating from the assigned approach procedure.,required,IG09,
+IR.VI.A.R2,VI,A,Non-precision Approach,Risk Management,Selecting a navigation frequency.,required,IG09,
+IR.VI.A.R3,VI,A,Non-precision Approach,Risk Management,Management of automated navigation and autoflight systems.,required,IG09,
+IR.VI.A.R4,VI,A,Non-precision Approach,Risk Management,Aircraft configuration during an approach and missed approach.,required,IG09,
+IR.VI.A.R5,VI,A,Non-precision Approach,Risk Management,"An unstable approach, including excessive descent rates.",required,IG09,
+IR.VI.A.R6,VI,A,Non-precision Approach,Risk Management,Deteriorating weather conditions on approach.,required,IG09,
+IR.VI.A.R7,VI,A,Non-precision Approach,Risk Management,Operating below the minimum descent altitude (MDA) without proper visual references.,required,IG09,
+IR.VI.A.S1,VI,A,Non-precision Approach,Skill,Accomplish the non-precision instrument approaches selected by the evaluator.,required,IG09,
+IR.VI.A.S2,VI,A,Non-precision Approach,Skill,"Establish two-way communications with air traffic control (ATC) appropriate for the phase of flight or approach segment, and use proper communication phraseology.",required,IG09,
+IR.VI.A.S3,VI,A,Non-precision Approach,Skill,"Select, tune, identify, and confirm the operational status of navigation equipment to be used for the approach.",required,IG09,
+IR.VI.A.S4,VI,A,Non-precision Approach,Skill,Comply with all clearances issued by ATC or the evaluator.,required,IG09,
+IR.VI.A.S5,VI,A,Non-precision Approach,Skill,"Recognize if any flight instrumentation is inaccurate or inoperative, and take appropriate action.",required,IG09,
+IR.VI.A.S6,VI,A,Non-precision Approach,Skill,Advise ATC or the evaluator if unable to comply with a clearance.,required,IG09,
+IR.VI.A.S7,VI,A,Non-precision Approach,Skill,Complete the appropriate checklist(s).,required,IG09,
+IR.VI.A.S8,VI,A,Non-precision Approach,Skill,Establish the appropriate aircraft configuration and airspeed considering meteorological and operating conditions.,required,IG09,
+IR.VI.A.S9,VI,A,Non-precision Approach,Skill,"Maintain altitude ±100 feet, selected heading ±10°, airspeed ±10 knots, no more than ¾ scale CDI deflection, and accurately track radials, courses, or bearings, prior to beginning the final approach segment.",required,IG09,
+IR.VI.A.S10,VI,A,Non-precision Approach,Skill,"Adjust the published MDA and visibility criteria for the aircraft approach category, as appropriate, for factors that include Notices of Air Missions (NOTAMs), inoperative aircraft or navigation equipment, or inoperative visual aids associated with the landing environment, etc.",required,IG09,
+IR.VI.A.S11,VI,A,Non-precision Approach,Skill,Establish a stabilized descent to the appropriate altitude.,required,IG09,
+IR.VI.A.S12,VI,A,Non-precision Approach,Skill,"For the final approach segment, maintain no more than ¾ scale CDI deflection, airspeed ±10 knots, and altitude, if applicable, above MDA +100/-0 feet to the Visual Descent Point (VDP) or missed approach point (MAP).",required,IG09,
+IR.VI.A.S13,VI,A,Non-precision Approach,Skill,"Assess if the required visual references are available, and either initiate the missed approach procedure or continue for landing.",required,IG09,
+IR.VI.A.S14,VI,A,Non-precision Approach,Skill,"Use a multi-function display (MFD) and other graphical navigation displays, if installed, to monitor position, track wind drift, and to maintain situational awareness.",required,IG09,
+IR.VI.A.S15,VI,A,Non-precision Approach,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG09,
+IR.VI.B.K1,VI,B,Precision Approach,Knowledge,"Procedures and limitations associated with a precision approach, including determining required descent rates and adjusting minimums in the case of inoperative equipment.",required,IG09,
+IR.VI.B.K2,VI,B,Precision Approach,Knowledge,"Navigation system displays, annunciations, and modes of operation.",required,IG09,
+IR.VI.B.K3,VI,B,Precision Approach,Knowledge,"Ground-based and satellite-based navigation systems (orientation, course determination, equipment, tests and regulations, interference, appropriate use of navigation data, signal integrity).",required,IG09,
+IR.VI.B.K4,VI,B,Precision Approach,Knowledge,"A stabilized approach, including energy management concepts.",required,IG09,
+IR.VI.B.R1,VI,B,Precision Approach,Risk Management,Deviating from the assigned approach procedure.,required,IG09,
+IR.VI.B.R2,VI,B,Precision Approach,Risk Management,Selecting a navigation frequency.,required,IG09,
+IR.VI.B.R3,VI,B,Precision Approach,Risk Management,Management of automated navigation and autoflight systems.,required,IG09,
+IR.VI.B.R4,VI,B,Precision Approach,Risk Management,Aircraft configuration during an approach and missed approach.,required,IG09,
+IR.VI.B.R5,VI,B,Precision Approach,Risk Management,"An unstable approach, including excessive descent rates.",required,IG09,
+IR.VI.B.R6,VI,B,Precision Approach,Risk Management,Deteriorating weather conditions on approach.,required,IG09,
+IR.VI.B.R7,VI,B,Precision Approach,Risk Management,Continuing to descend below the Decision Altitude (DA)/Decision Height (DH) when the required visual references are not visible.,required,IG09,
+IR.VI.B.S1,VI,B,Precision Approach,Skill,Accomplish the precision instrument approach(es) selected by the evaluator.,required,IG09,
+IR.VI.B.S2,VI,B,Precision Approach,Skill,"Establish two-way communications with air traffic control (ATC) appropriate for the phase of flight or approach segment, and use proper communication phraseology.",required,IG09,
+IR.VI.B.S3,VI,B,Precision Approach,Skill,"Select, tune, identify, and confirm the operational status of navigation equipment to be used for the approach.",required,IG09,
+IR.VI.B.S4,VI,B,Precision Approach,Skill,Comply with all clearances issued by ATC or the evaluator.,required,IG09,
+IR.VI.B.S5,VI,B,Precision Approach,Skill,"Recognize if any flight instrumentation is inaccurate or inoperative, and take appropriate action.",required,IG09,
+IR.VI.B.S6,VI,B,Precision Approach,Skill,Advise ATC or the evaluator if unable to comply with a clearance.,required,IG09,
+IR.VI.B.S7,VI,B,Precision Approach,Skill,Complete the appropriate checklist(s).,required,IG09,
+IR.VI.B.S8,VI,B,Precision Approach,Skill,Establish the appropriate aircraft configuration and airspeed considering meteorological and operating conditions.,required,IG09,
+IR.VI.B.S9,VI,B,Precision Approach,Skill,"Maintain altitude ±100 feet, selected heading ±10°, airspeed ±10 knots, no more than ¾ scale CDI deflection, and accurately track radials, courses, or bearings, prior to beginning the final approach segment.",required,IG09,
+IR.VI.B.S10,VI,B,Precision Approach,Skill,"Adjust the published DA/DH and visibility criteria for the aircraft approach category, as appropriate, to account for NOTAMS, inoperative aircraft or navigation equipment, or inoperative visual aids associated with the landing environment.",required,IG09,
+IR.VI.B.S11,VI,B,Precision Approach,Skill,"Establish a predetermined rate of descent at the point where vertical guidance begins, which approximates that required for the aircraft to follow the vertical guidance.",required,IG09,
+IR.VI.B.S12,VI,B,Precision Approach,Skill,"Maintain a stabilized final approach from the final approach fix (FAF) to DA/DH allowing no more than ¾-scale deflection of either the vertical or lateral guidance indications, and maintain the desired airspeed ±10 knots.",required,IG09,
+IR.VI.B.S13,VI,B,Precision Approach,Skill,"Immediately initiate the missed approach procedure when at the DA/DH, and the required visual references for the runway are not unmistakably visible and identifiable.",required,IG09,
+IR.VI.B.S14,VI,B,Precision Approach,Skill,Transition to a normal landing approach (missed approach for seaplanes) only when the airplane is in a position from which a descent to a landing on the runway can be made at a normal rate of descent using normal maneuvering.,required,IG09,
+IR.VI.B.S15,VI,B,Precision Approach,Skill,Maintain a stabilized visual flight path from the DA/DH to the runway aiming point where a normal landing may be accomplished within the touchdown zone.,required,IG09,
+IR.VI.B.S16,VI,B,Precision Approach,Skill,"Use a multi-function display (MFD) and other graphical navigation displays, if installed, to monitor position, track wind drift, and to maintain situational awareness.",required,IG09,
+IR.VI.B.S17,VI,B,Precision Approach,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG09,
+IR.VI.C.K1,VI,C,Missed Approach,Knowledge,"Elements related to missed approach procedures and limitations associated with standard instrument approaches, including while using a flight management system (FMS) or autopilot, if equipped.",required,IG09,
+IR.VI.C.R1,VI,C,Missed Approach,Risk Management,Deviations from prescribed procedures or ATC instructions.,required,IG09,
+IR.VI.C.R2,VI,C,Missed Approach,Risk Management,"Holding, diverting, or electing to fly the approach again.",required,IG09,
+IR.VI.C.R3,VI,C,Missed Approach,Risk Management,Aircraft configuration during an approach and missed approach.,required,IG09,
+IR.VI.C.R4,VI,C,Missed Approach,Risk Management,"Factors that might lead to executing a missed approach procedure before the MAP or to a go-around below DA, DH, or MDA, as applicable.",required,IG09,
+IR.VI.C.R5,VI,C,Missed Approach,Risk Management,Management of automated navigation and autoflight systems.,required,IG09,
+IR.VI.C.S1,VI,C,Missed Approach,Skill,Promptly initiate the missed approach procedure and report it to ATC.,required,IG09,
+IR.VI.C.S2,VI,C,Missed Approach,Skill,Apply the appropriate power setting for the flight condition and establish a pitch attitude necessary to obtain the desired performance.,required,IG09,
+IR.VI.C.S3,VI,C,Missed Approach,Skill,"Configure the airplane in accordance with airplane manufacturer’s instructions, establish a positive rate of climb, and accelerate to the appropriate airspeed, ±10 knots.",required,IG09,
+IR.VI.C.S4,VI,C,Missed Approach,Skill,Follow the recommended checklist items appropriate to the missed approach/go-around procedure.,required,IG09,
+IR.VI.C.S5,VI,C,Missed Approach,Skill,Comply with the published or alternate missed approach procedure.,required,IG09,
+IR.VI.C.S6,VI,C,Missed Approach,Skill,"Advise ATC or the evaluator if unable to comply with a clearance, restriction, or climb gradient.",required,IG09,
+IR.VI.C.S7,VI,C,Missed Approach,Skill,"Maintain the recommended airspeed ±10 knots; heading, course, or bearing ±10°; and altitude(s) ±100 feet during the missed approach procedure.",required,IG09,
+IR.VI.C.S8,VI,C,Missed Approach,Skill,"Use an MFD and other graphical navigation displays, if installed, to monitor position and track to help navigate the missed approach.",required,IG09,
+IR.VI.C.S9,VI,C,Missed Approach,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG09,
+IR.VI.C.S10,VI,C,Missed Approach,Skill,"Request ATC clearance to attempt another approach, proceed to the alternate airport, holding fix, or other clearance limit, as appropriate, or as directed by the evaluator.",required,IG09,
+IR.VI.D.K1,VI,D,Circling Approach,Knowledge,"Elements related to circling approach procedures and limitations, including approach categories and related airspeed restrictions.",required,IG09,
+IR.VI.D.R1,VI,D,Circling Approach,Risk Management,Prescribed circling approach procedures.,required,IG09,
+IR.VI.D.R2,VI,D,Circling Approach,Risk Management,Executing a circling approach at night or with marginal visibility.,required,IG09,
+IR.VI.D.R3,VI,D,Circling Approach,Risk Management,Losing visual contact with an identifiable part of the airport.,required,IG09,
+IR.VI.D.R4,VI,D,Circling Approach,Risk Management,Management of automated navigation and autoflight systems.,required,IG09,
+IR.VI.D.R5,VI,D,Circling Approach,Risk Management,"Management of altitude, airspeed, or distance while circling.",required,IG09,
+IR.VI.D.R6,VI,D,Circling Approach,Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",required,IG09,
+IR.VI.D.R7,VI,D,Circling Approach,Risk Management,Executing a missed approach after the MAP while circling.,required,IG09,
+IR.VI.D.S1,VI,D,Circling Approach,Skill,"Comply with the circling approach procedure considering turbulence, windshear, and the maneuvering capability and approach category of the aircraft.",required,IG09,
+IR.VI.D.S2,VI,D,Circling Approach,Skill,Confirm the direction of traffic and adhere to all restrictions and instructions issued by ATC or the evaluator.,required,IG09,
+IR.VI.D.S3,VI,D,Circling Approach,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG09,
+IR.VI.D.S4,VI,D,Circling Approach,Skill,"Establish the approach and landing configuration. Maintain a stabilized approach and a descent rate that ensures arrival at the MDA, or the preselected circling altitude above the MDA, prior to the missed approach point.",required,IG09,
+IR.VI.D.S5,VI,D,Circling Approach,Skill,"Maintain airspeed ±10 knots, desired heading/track ±10°, and altitude +100/-0 feet until descending below the MDA or the preselected circling altitude above the MDA.",required,IG09,
+IR.VI.D.S6,VI,D,Circling Approach,Skill,Visually maneuver to a base or downwind leg appropriate for the landing runway and environmental conditions.,required,IG09,
+IR.VI.D.S7,VI,D,Circling Approach,Skill,"If a missed approach occurs, turn in the appropriate direction using the correct procedure and appropriately configure the airplane.",required,IG09,
+IR.VI.D.S8,VI,D,Circling Approach,Skill,"If landing, initiate a stabilized descent. Touch down on the first one-third of the selected runway without excessive maneuvering, without exceeding the normal operating limits of the airplane, and without exceeding 30° of bank.",required,IG09,
+IR.VI.E.K1,VI,E,Landing from an Instrument Approach,Knowledge,"Elements related to the pilot’s responsibilities, and the environmental, operational, and meteorological factors that affect landing from a straight-in or circling approach.",required,IG09,
+IR.VI.E.K2,VI,E,Landing from an Instrument Approach,Knowledge,"Airport signs, markings, and lighting, including approach lighting systems.",required,IG09,
+IR.VI.E.K3,VI,E,Landing from an Instrument Approach,Knowledge,Appropriate landing profiles and aircraft configurations.,required,IG09,
+IR.VI.E.R1,VI,E,Landing from an Instrument Approach,Risk Management,Attempting to land from an unstable approach.,required,IG09,
+IR.VI.E.R2,VI,E,Landing from an Instrument Approach,Risk Management,Flying below the glidepath.,required,IG09,
+IR.VI.E.R3,VI,E,Landing from an Instrument Approach,Risk Management,Transitioning from instrument to visual references for landing.,required,IG09,
+IR.VI.E.R4,VI,E,Landing from an Instrument Approach,Risk Management,Aircraft configuration for landing.,required,IG09,
+IR.VI.E.S1,VI,E,Landing from an Instrument Approach,Skill,"Transition at the DA/DH, MDA, or visual descent point (VDP) to a visual flight condition, allowing for safe visual maneuvering and a normal landing.",required,IG09,
+IR.VI.E.S2,VI,E,Landing from an Instrument Approach,Skill,"Adhere to all ATC or evaluator advisories, such as NOTAMs, windshear, wake turbulence, runway surface, and other operational considerations.",required,IG09,
+IR.VI.E.S3,VI,E,Landing from an Instrument Approach,Skill,Complete the appropriate checklist(s).,required,IG09,
+IR.VI.E.S4,VI,E,Landing from an Instrument Approach,Skill,Maintain positive airplane control throughout the landing maneuver.,required,IG09,
+IR.VI.E.S5,VI,E,Landing from an Instrument Approach,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG09,
+IR.VII.A.K1,VII,A,Loss of Communications,Knowledge,"Procedures to follow in the event of lost communication during various phases of flight, including techniques for reestablishing communications, when it is acceptable to deviate from an instrument flight rules (IFR) clearance, and when to begin an approach at the destination.",required,IG05,G16
+IR.VII.A.R1,VII,A,Loss of Communications,Risk Management,Possible reasons for loss of communication.,required,IG05,G16
+IR.VII.A.R2,VII,A,Loss of Communications,Risk Management,Deviation from procedures for lost communications.,required,IG05,G16
+IR.VII.A.S1,VII,A,Loss of Communications,Skill,Recognize a simulated loss of communication.,required,IG05,G16
+IR.VII.A.S2,VII,A,Loss of Communications,Skill,Simulate actions to re-establish communication.,required,IG05,G16
+IR.VII.A.S3,VII,A,Loss of Communications,Skill,Determine whether to continue to flight plan destination or deviate.,required,IG05,G16
+IR.VII.A.S4,VII,A,Loss of Communications,Skill,Determine appropriate time to begin an approach.,required,IG05,G16
+IR.VII.A.S5,VII,A,Loss of Communications,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG05,G16
+IR.VII.B.K1,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Knowledge,Procedures used if engine failure occurs during straight-and-level flight and turns while on instruments.,n/a-class,,
+IR.VII.B.R1,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Risk Management,Identification of the inoperative engine.,n/a-class,,
+IR.VII.B.R2,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Risk Management,Inability to climb or maintain altitude with an inoperative engine.,n/a-class,,
+IR.VII.B.R3,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+IR.VII.B.R4,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+IR.VII.B.R5,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Risk Management,Fuel management during single-engine operation.,n/a-class,,
+IR.VII.B.R6,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Risk Management,Configuring the aircraft.,n/a-class,,
+IR.VII.B.S1,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,Promptly recognize an engine failure and maintain positive aircraft control.,n/a-class,,
+IR.VII.B.S2,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,"Set the engine controls, reduce drag, identify and verify the inoperative engine, and simulate feathering of the propeller on the inoperative engine (evaluator should then establish zero thrust on the inoperative engine).",n/a-class,,
+IR.VII.B.S3,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,Establish the best engine-inoperative airspeed and trim the airplane.,n/a-class,,
+IR.VII.B.S4,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,"Use flight controls in the proper combination as recommended by the manufacturer, or as required to maintain best performance, and trim as required.",n/a-class,,
+IR.VII.B.S5,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,Verify the prescribed checklist procedures used for securing the inoperative engine.,n/a-class,,
+IR.VII.B.S6,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,Attempt to determine and resolve the reason for the engine failure.,n/a-class,,
+IR.VII.B.S7,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,Monitor engine functions and make necessary adjustments.,n/a-class,,
+IR.VII.B.S8,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,"Maintain the specified altitude ±100 feet or minimum sink rate if applicable, airspeed ±10 knots, and the specified heading ±10°.",n/a-class,,
+IR.VII.B.S9,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,Assess the aircraft’s performance capability and decide an appropriate action to ensure a safe landing.,n/a-class,,
+IR.VII.B.S10,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,Maintain control and fly within the aircraft’s operating limitations.,n/a-class,,
+IR.VII.B.S11,VII,B,"One Engine Inoperative (Simulated) during Straight-and-Level Flight and Turns (AMEL, AMES)",Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",n/a-class,,
+IR.VII.C.K1,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Knowledge,Instrument approach procedures with one engine inoperative.,n/a-class,,
+IR.VII.C.R1,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,Potential engine failure during approach and landing.,n/a-class,,
+IR.VII.C.R2,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,[Archived],archived,,
+IR.VII.C.R3,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,Configuring the airplane.,n/a-class,,
+IR.VII.C.R4,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,"Low altitude maneuvering, including stall, spin, or controlled flight into terrain (CFIT).",n/a-class,,
+IR.VII.C.R5,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",n/a-class,,
+IR.VII.C.R6,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Risk Management,Performing a go-around/rejected landing with an engine failure.,n/a-class,,
+IR.VII.C.S1,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Promptly recognize an engine failure and maintain positive aircraft control.,n/a-class,,
+IR.VII.C.S2,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Set the engine controls, reduce drag, identify and verify the inoperative engine, and simulate feathering of the propeller on the inoperative engine (evaluator should then establish zero thrust on the inoperative engine).",n/a-class,,
+IR.VII.C.S3,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Use flight controls in the proper combination as recommended by the manufacturer, or as required to maintain best performance, and trim as required.",n/a-class,,
+IR.VII.C.S4,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Follow the manufacturer’s recommended emergency procedures and complete the appropriate checklist.,n/a-class,,
+IR.VII.C.S5,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Monitor the operating engine and aircraft systems and make adjustments as necessary.,n/a-class,,
+IR.VII.C.S6,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Request and follow an actual or a simulated air traffic control (ATC) clearance for an instrument approach.,n/a-class,,
+IR.VII.C.S7,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Maintain altitude ±100 feet or minimum sink rate if applicable, airspeed ±10 knots, and selected heading ±10°.",n/a-class,,
+IR.VII.C.S8,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Establish a rate of descent that ensures arrival at the minimum descent altitude (MDA) or decision altitude (DA)/decision height (DH) with the airplane in a position from which a descent to a landing on the intended runway can be made, either straight in or circling as appropriate.",n/a-class,,
+IR.VII.C.S9,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"On final approach segment, maintain vertical (as applicable) and lateral guidance within ¾-scale deflection.",n/a-class,,
+IR.VII.C.S10,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Maintain control and fly within the aircraft’s operating limitations.,n/a-class,,
+IR.VII.C.S11,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Comply with the published criteria for the aircraft approach category if circling.,n/a-class,,
+IR.VII.C.S12,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Execute a landing.,n/a-class,,
+IR.VII.C.S13,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,Complete the appropriate checklist(s).,n/a-class,,
+IR.VII.C.S14,VII,C,"Instrument Approach and Landing with an Inoperative Engine (Simulated) (AMEL, AMES)",Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",n/a-class,,
+IR.VII.D.K1,VII,D,Approach with Loss of Primary Flight Instrument Indicators,Knowledge,"Recognizing if primary flight instruments are inaccurate or inoperative, and advising ATC or the evaluator.",required,IG07,G05;G23
+IR.VII.D.K2,VII,D,Approach with Loss of Primary Flight Instrument Indicators,Knowledge,Possible failure modes of primary instruments and how to correct or minimize the effect of the loss.,required,IG07,G05;G23
+IR.VII.D.R1,VII,D,Approach with Loss of Primary Flight Instrument Indicators,Risk Management,Use of secondary flight displays when primary displays have failed.,required,IG07,G05;G23
+IR.VII.D.R2,VII,D,Approach with Loss of Primary Flight Instrument Indicators,Risk Management,Maintaining aircraft control.,required,IG07,G05;G23
+IR.VII.D.R3,VII,D,Approach with Loss of Primary Flight Instrument Indicators,Risk Management,"Distractions, task prioritization, loss of situational awareness, or disorientation.",required,IG07,G05;G23
+IR.VII.D.S1,VII,D,Approach with Loss of Primary Flight Instrument Indicators,Skill,Advise ATC or the evaluator if unable to comply with a clearance.,required,IG07,G05;G23
+IR.VII.D.S2,VII,D,Approach with Loss of Primary Flight Instrument Indicators,Skill,"Complete a non-precision instrument approach without the use of the primary flight instruments using the skill elements of the non-precision approach Task (see Area of Operation VI, Task A).",required,IG07,G05;G23
+IR.VII.D.S3,VII,D,Approach with Loss of Primary Flight Instrument Indicators,Skill,"Use single-pilot resource management (SRM) or crew resource management (CRM), as appropriate.",required,IG07,G05;G23
+IR.VIII.A.K1,VIII,A,Checking Instruments and Equipment,Knowledge,Procedures for documenting in-flight/postflight discrepancies.,required,IG10,G26;G27
+IR.VIII.A.R1,VIII,A,Checking Instruments and Equipment,Risk Management,Performance and documentation of postflight inspection and aircraft discrepancies.,required,IG10,G26;G27
+IR.VIII.A.S1,VIII,A,Checking Instruments and Equipment,Skill,"Conduct a postflight inspection and document discrepancies and servicing requirements, if any.",required,IG10,G26;G27
