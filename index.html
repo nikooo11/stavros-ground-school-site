@@ -94,6 +94,7 @@ function link(text, href, cls) {
 function selectMenu(caption, choices, selected, handler) {
   const label = element('label', caption);
   const select = document.createElement('select');
+  select.setAttribute('aria-label', caption);
   for (const [value, text] of choices) select.add(new Option(text, value));
   select.value = selected;
   select.onchange = () => handler(select.value);
